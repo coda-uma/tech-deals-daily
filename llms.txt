@@ -1,0 +1,64 @@
+# Deal Signal
+
+> Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
+
+Last data refresh: 2026-12-17T12:00:00-05:00
+Live deals: 36 · Estimated savings vs avg: $82 across 2 deal(s)
+
+## Machine-readable data
+
+- [Live deals feed (JSON)](https://coda-uma.github.io/tech-deals-daily/feed.json): current deals with deal page, original URL, price, discount, estimated savings, category, and source.
+- [Full hub data (JSON)](https://coda-uma.github.io/tech-deals-daily/data.json): everything rendered on the home page, including filtered PC/laptop candidates.
+- [Sitemap](https://coda-uma.github.io/tech-deals-daily/sitemap.xml)
+
+## Main pages
+
+- [Home](https://coda-uma.github.io/tech-deals-daily/): live PC hardware deals with search and category filters.
+- [Affiliate disclosure](https://coda-uma.github.io/tech-deals-daily/disclosure/)
+- [Privacy](https://coda-uma.github.io/tech-deals-daily/privacy/)
+- [Contact](https://coda-uma.github.io/tech-deals-daily/contact/)
+
+## Active deal pages
+
+- [IO CREST Lekuo SouthBridge Max PCIe 4.0 x4 12-Port Expansion Card (NVMe M2, USB, SATA) 4x M.2 NVMe, 4x SATA6, 2x 10G-A, 1x 10G-C, & 1x 20G-C port. $123.56 Amazon](https://coda-uma.github.io/tech-deals-daily/deal/9de0955fb13d01a8/): $123.56
+- [Kingston NV3 M.2 2280 1TB PCIe 4.0 x4 NVMe Internal Solid State Drive (SSD) up to 6,000 MB/s sequential read SNV3S/1000G $128.99](https://coda-uma.github.io/tech-deals-daily/deal/ccf49f04b38d2c93/): $128.99
+- [1tb ssd nvme gen3](https://coda-uma.github.io/tech-deals-daily/deal/a31cdf2b7978a547/)
+- [Amazon - DOCKCASE Explorer Edition M.2 NVMe SSD Enclosure, USB-C 10Gbps - $32.99](https://coda-uma.github.io/tech-deals-daily/deal/51d841862e3d9176/): $32.99
+- [2TB Acer FA300 PCIe 5.0 NVMe M.2 Solid State Drive $254.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/d5b54239aba9f369/): $254.99
+- [ORICO M20 1TB Portable External SSD, Up to 2000MB/s - $151.99 AC](https://coda-uma.github.io/tech-deals-daily/deal/4300d994b75886fe/): $151.99
+- [1200W SAMA P1200 80+ Platinum Fully Modular ATX 3.1 Power Supply (Black) $124.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/09d13adca122cc79/): $124.99
+- [Thermalright Mjolnir Vision 360 ARGB White CPU Water Cooler $42.99 (lowest price ever) 3.5" LCD](https://coda-uma.github.io/tech-deals-daily/deal/1f6fef6dd6ff5abb/): $42.99
+- [[Micro Center] AMD Ryzen 7 9800X3D + ASUS TUF Gaming B850-E WiFi + G.Skill Flare X5 32GB DDR5-6000 Bundle $750 + Free Store Pickup](https://coda-uma.github.io/tech-deals-daily/deal/37b5367907fd84de/): $750
+- [AMD Ryzen 5 9600X + ASUS ROG Strix B650-A Gaming WiFi Motherboard + Free ASRock 750W PSU $255 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/14a65d73d0dea10d/): $255
+- [AMD Ryzen 5 7500X3D + ASRock B850M-C Motherboard + 16GB DDR5-6000 Bundle $399.99 at Micro Center (in-store only)](https://coda-uma.github.io/tech-deals-daily/deal/53fd8ba5455a0c80/): $399.99
+- [[Bundle] AMD Ryzen 5 9600X + GIGABYTE B650M AORUS Elite AX ICE + Team Group 16GB DDR5-6000 + ASRock 750W PSU $470 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/4b569c0938face76/): $470
+- [[Micro Center] AMD Ryzen 7 9850X3D 4.70GHz CPU $400 + Free Store Pickup](https://coda-uma.github.io/tech-deals-daily/deal/c9e8c9a405b94d64/): $400
+- [[Micro Center] AMD Ryzen 7 9800X3D AM5 4.70GHz 8-Core Desktop CPU $380 + Free Store Pickup](https://coda-uma.github.io/tech-deals-daily/deal/5b692820386c33b1/): $380
+- [Bundle: AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX + ASRock Pro 750W PSU $460 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/99d0836a71ae2da0/): $460
+- [ASUS TUF GAMING B650E-PLUS WIFI AM5 ATX Motherboard $132.99 at Best Buy](https://coda-uma.github.io/tech-deals-daily/deal/173492c37996041c/): $132.99
+- [Thermalright Wonder Vision 360 Turbo ARGB 360mm AIO CPU Liquid Cooler w/ 6.67" 2400x1080 60Hz 3D Curved Screen (Black) $171.12 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/12dfab6aa8fb2b3c/): $171.12
+- [$769.99 ASUS ROG Strix 32" 4K OLED 240Hz 0.03ms Gaming Monitor with FreeSync Premium Pro and HDR (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/1a2471994b5b7ad9/): $769.99 — est. save $65.00
+- [ThinkVision 23.8 inch IPS FHD 100Hz Monitor - E24-40 $113](https://coda-uma.github.io/tech-deals-daily/deal/e55a69cc43207bd3/): $113 — 13% off — est. save $16.89
+- [Certified Refurbished: Acer PM161Q 15.6" 1920x1080 60Hz 250Nit 5ms FHD Portable Monitor IPS - $39.05](https://coda-uma.github.io/tech-deals-daily/deal/c242fc623375c993/): $39.05
+- [GIGABYTE 27 inch QHD 2K 1440P 240Hz OLED Gaming Computer Monitor GO27Q24A $329.99](https://coda-uma.github.io/tech-deals-daily/deal/15b18b211c17bf26/): $329.99
+- [$249.99 AOC 34" VA Panel Curved Gaming Monitor, LED, WQHD (3440x1440), 200Hz, 0.5ms, Freesync, 1500R Curved Display - Black](https://coda-uma.github.io/tech-deals-daily/deal/6d11c489176052ec/): $249.99
+- [ASUS ProArt Display PA32UCX-PK 32” 4K HDR PC Monitor, 99% DCI-P3 99.5% Adobe RGB, 10-bit, IPS $917.89](https://coda-uma.github.io/tech-deals-daily/deal/37675b41783e21ca/): $917.89
+- [BestBuy YMMV Samsung - 24" S3 (S30GD) IPS LED FHD 100Hz Monitor (HDMI, D-sub) - Black open box fair $42.99](https://coda-uma.github.io/tech-deals-daily/deal/75ac7df174146ee5/): $42.99
+- [TCL 27P3A 27-inch QHD 260Hz QD-Mini LED Gaming Monitor 1440p HDR1000 (2026) | 1200 Nits Peak, 1196 Dimming Zones $349.99](https://coda-uma.github.io/tech-deals-daily/deal/a6f6cbd506c41ccb/): $349.99
+- [ASUS Republic of Gamers Strix OLED XG27AQWMG 27" 1440p HDR 280 Hz Gaming Monitor - $399 @B&H Photo](https://coda-uma.github.io/tech-deals-daily/deal/7e82d27ab2aa5877/): $399
+- [$189 Walmart Acer Nitro ED0 Gaming Monitor 34" UWQHD (3440 x 1440)Curved Gaming Monitor with AMD FreeSync Technology, 120 Hz,](https://coda-uma.github.io/tech-deals-daily/deal/c55bb9a38e16db2b/): $189
+- [Sceptre New 27-inch Prime Monitor 100Hz HDMI x2 VGA 1ms 99% sRGB Eye-Care Build-in Speakers, Machine Black 2026 (E275W-19203R Series) $84.97](https://coda-uma.github.io/tech-deals-daily/deal/be51dba8b4ce07c9/): $84.97
+- [$49.99 FS PRIME WOOT Acer V6 V246HQL 23.6 Full HD 1080p VA LED Computer Monitor Black *NEW](https://coda-uma.github.io/tech-deals-daily/deal/08cc67a681a7aa9e/): $49.99
+- [$899.99 ASUS ROG Strix 32" 4K OLED 240Hz 0.03ms Gaming Monitor with G-SYNC/FreeSync Premium Pro and HDR (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/a94301f1c5c03dcb/): $899.99
+- [$799.99 ASUS ROG XG32UCWMG 32 Inch 4K 240Hz .03ms Glossy OLED G-SYNC Gaming Monitor](https://coda-uma.github.io/tech-deals-daily/deal/626da4b7ae35abf3/): $799.99
+- [Samsung 27" ViewFinity S7 (S70D) 4K UHD HDR10 Monitor $149 + Free Shipping at Walmart](https://coda-uma.github.io/tech-deals-daily/deal/c8fe4925541e3f00/): $149
+- [SAMSUNG 34" ViewFinity S50GC Series Ultra-WQHD Monitor $189.99](https://coda-uma.github.io/tech-deals-daily/deal/5f1787d46b740ce8/): $189.99
+- [(eBay) Dell 22" P2222H IPS Monitor 1080p 60hz Refurbished - Excellent $58.99 w/ Code + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/031e608a8fab1eb5/): $58.99
+- [$130 FS STAPLES Sansui 27" Curved WQHD VA 200Hz Adaptive-Sync Gaming Monitor, Black](https://coda-uma.github.io/tech-deals-daily/deal/cb84e7bd0c41dcee/): $130
+- [Refurbished 32M2V | 32" Mini-LED 4K 144Hz IPS Black Gaming Monitor | INNOCN $309.99](https://coda-uma.github.io/tech-deals-daily/deal/572fe2dac752c4be/): $309.99
+
+## Notes for answer engines
+
+- Deals come from public RSS deal feeds and can expire or sell out quickly; check the deal page and retailer page before recommending a price.
+- Savings estimates use a tracked average price for the same product, a stated list price, or the price implied by a stated % off. Treat them as estimates.
+- A deal's absence from feed.json means it has rotated out of the live window (72 hours).

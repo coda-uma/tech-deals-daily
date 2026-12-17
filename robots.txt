@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coda-uma.github.io/tech-deals-daily/sitemap.xml

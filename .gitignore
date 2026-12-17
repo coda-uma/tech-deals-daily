@@ -1,0 +1,16 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets.json
+*secret*
+
+# Local caches / temp
+__pycache__/
+*.tmp
+*.log

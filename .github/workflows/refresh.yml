@@ -1,0 +1,53 @@
+name: Refresh Deal Signal data
+
+on:
+  schedule:
+    # Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC).
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tech-deals-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Fetch deals and rebuild static pages
+        env:
+          # Public site URL (repo Variable; defaults to the GitHub Pages URL in build_pages.py).
+          DEALSIGNAL_BASE_URL: ${{ vars.DEALSIGNAL_BASE_URL }}
+          # Optional cookieless aggregate analytics: GoatCounter site code (public repo Variable).
+          DEALSIGNAL_GOATCOUNTER: ${{ vars.DEALSIGNAL_GOATCOUNTER }}
+          # Optional tip jar link (public repo Variables).
+          SUPPORT_URL: ${{ vars.SUPPORT_URL }}
+          SUPPORT_LABEL: ${{ vars.SUPPORT_LABEL }}
+        run: |
+          python fetch_deals.py
+          python build_pages.py
+          python build_pages.py --check
+
+      - name: Commit updated data and generated pages
+        run: |
+          git add data.json data deals deal privacy disclosure contact feed.json llms.txt sitemap.xml robots.txt index.html
+          if git diff --cached --quiet; then
+            echo "Deal Signal data and pages are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh deal signal data and pages"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

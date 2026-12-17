@@ -1,0 +1,17 @@
+{
+  "current_build": {
+    "label": "Ryzen 5 5600X / RTX 3070 / 24GB DDR4 / 1TB NVMe",
+    "cpu": "Ryzen 5 5600X",
+    "gpu": "RTX 3070",
+    "gpu_score": 100,
+    "cpu_score": 100,
+    "ram_gb": 24,
+    "storage_gb": 1000
+  },
+  "pc_rules": {
+    "min_gpu_score": 120,
+    "min_cpu_score": 105,
+    "laptop_gpu_factor": 0.72,
+    "price_caps": [[300, 3400], [200, 2200], [160, 1700], [140, 1400], [125, 1150], [110, 950]]
+  }
+}

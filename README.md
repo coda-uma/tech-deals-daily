@@ -1,0 +1,71 @@
+# Deal Signal — Daily PC Deals
+
+Static PC-deals roundup site: RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops. Deals come from public RSS feeds (Slickdeals), get filtered/classified by category, enriched with thumbnail + estimated savings, and published to GitHub Pages. A GitHub Actions workflow refreshes the data and rebuilds the site every 6 hours.
+
+- Live site (default): https://coda-uma.github.io/tech-deals-daily/
+- Repo: https://github.com/coda-uma/tech-deals-daily
+
+## Run locally
+
+Requires Python 3.10+ (Windows: use `py -3.12`, not `python`).
+
+```powershell
+py -3.12 fetch_deals.py      # fetch feeds, update data.json + daily roundup
+py -3.12 build_pages.py      # build deal pages, feed.json, llms.txt, sitemap, trust pages
+py -3.12 build_pages.py --check
+py -3.12 -m http.server 8765 --bind 127.0.0.1
+# open http://localhost:8765/
+```
+
+The home page fetches `data.json` with caching disabled, so re-running `fetch_deals.py` and refreshing shows new deals.
+
+## Files
+
+| Path | Purpose |
+| --- | --- |
+| `fetch_deals.py` | Fetch feeds + classify + dedupe + PC upgrade filter + atomic writes. |
+| `build_pages.py` | Generate `deal/<id>/`, trust pages, `feed.json`, `llms.txt`, `sitemap.xml`, `robots.txt`; sync `index.html` head (canonical/OG/JSON-LD/GoatCounter). Supports `--check`. |
+| `config.json` | Current build baseline + PC upgrade filter thresholds. |
+| `index.html` | Hub UI: New today / All tracked (72h), search, category chips, click tracking hook. |
+| `data.json` | Latest snapshot used by `index.html`. Backups live in `data/`. |
+| `deals/YYYY-MM-DD.md` | Daily Markdown roundup, new-today deals grouped by category. |
+| `deal/<id>/index.html` | Generated per-deal landing pages (active deals only). |
+| `privacy/`, `disclosure/`, `contact/` | Generated trust pages. |
+| `feed.json`, `llms.txt` | Machine-readable feed and answer-engine summary. |
+| `sitemap.xml`, `robots.txt`, `.nojekyll` | GitHub Pages SEO/static files. |
+| `data/seen.json`, `data/price_history.json` | First-seen dedupe index and 60-day price history. |
+| `.env.example` | Public build variables (copy to `.env` for local runs or set as repo Variables). |
+| `.github/workflows/refresh.yml` | 6-hour scheduled refresh + commit of data and generated pages. |
+
+## How it works
+
+1. **Fetch** all RSS feeds in `FEEDS` concurrently. Every request is guarded (`timeout=15`, all exceptions non-fatal, response capped at 2 MB).
+2. **Classify** each title with `categorize()` (first match wins): monitor -> PCs/laptops -> bundles -> GPU -> RAM kit -> storage -> CPU/mobo/PSU/cooling -> monitor by panel/size wording. Excluded/unmatched titles are dropped.
+3. **Enrich** each deal: RSS thumbnail, discount string, estimated savings vs tracked average / stated list price / implied regular price. Writes are validated first, previous snapshots backed up, then replaced atomically.
+4. **PC upgrade filter**: `pcs` deals are kept only if clearly better than the build in `config.json` at a don't-skip price. Rejected PCs stay visible in `filtered_pcs` with a reason.
+5. **Build pages**: `build_pages.py` reads `data.json`, writes one page per live deal, trust pages, `feed.json`, `llms.txt`, sitemap/robots, and injects into `index.html` between `<!-- SITE_HEAD_START -->` and `<!-- SITE_HEAD_END -->`: canonical, OG/Twitter meta, JSON-LD `ItemList`, and optional GoatCounter script. Inactive generated deal folders (16-hex ids) are pruned.
+6. **Track clicks**: `page_view`, `internal_click`, `outbound_click`, `affiliate_click`, `support_click` events with deal id/category/UTM props; events stay in `localStorage` key `ds_clicks_v1` (last 50), and are sent to GoatCounter when configured. On click, non-Amazon outbound links get `utm_source=dealsignal` (plus medium/campaign/content).
+
+## Deploy (GitHub Pages)
+
+1. Create the repo `coda-uma/tech-deals-daily` (public) and push `main`.
+2. Repo **Settings → Pages**: Source = **Deploy from a branch**, Branch = **main**, folder = **/ (root)**. Save.
+3. Wait for the first Pages build; the site is live at `https://coda-uma.github.io/tech-deals-daily/`.
+4. Actions run automatically every 6 hours (`0 */6 * * *`) and can be triggered manually via **Actions → Refresh Deal Signal data → Run workflow**.
+5. Optional custom domain: add it in **Settings → Pages → Custom domain** (GitHub writes `CNAME`), then set the repo Variable `DEALSIGNAL_BASE_URL=https://your-domain` so canonical/feed/sitemap links use it.
+
+### Optional repo Variables
+
+Set under **Settings → Secrets and variables → Actions → Variables** (all public values, never secrets):
+
+| Variable | Effect |
+| --- | --- |
+| `DEALSIGNAL_BASE_URL` | Canonical site URL for meta tags, feed, sitemap, deal pages. Defaults to the GitHub Pages URL. |
+| `DEALSIGNAL_GOATCOUNTER` | GoatCounter site code (e.g. `dealsignal`); injects cookieless aggregate analytics into hub + deal pages. |
+| `SUPPORT_URL` / `SUPPORT_LABEL` | Optional support/tip-jar link in footers (tracks `support_click`). |
+
+## Data sources and limits
+
+- MVP uses Slickdeals public RSS feeds (multiple hardware queries) — no hardcoded secrets, no direct scraping.
+- Community deal posts link to a deal thread; the retailer page linked from the post is the final word on price and availability. Savings figures are estimates and labeled as such on the site.
+- Future upgrade path: retailer affiliate feeds (Impact/Rakuten/Awin) once approved, keeping the same `data.json` schema so `build_pages.py` needs no changes.

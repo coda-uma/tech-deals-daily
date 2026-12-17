@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0c0d10"/>
+  <rect x="72" y="72" width="72" height="72" rx="16" fill="#eceef2"/>
+  <text x="108" y="124" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#0c0d10" text-anchor="middle">D</text>
+  <text x="168" y="124" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" fill="#eceef2">Deal<tspan fill="#8ab4f8">Signal</tspan></text>
+  <text x="72" y="300" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" fill="#eceef2">Daily PC hardware deals</text>
+  <text x="72" y="380" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#9aa1ae">RAM · GPU · CPU · SSD · Monitors · Prebuilt PCs</text>
+  <text x="72" y="540" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#5fd39a">Refreshed every 6 hours</text>
+</svg>

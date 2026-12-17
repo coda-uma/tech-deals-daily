@@ -1,0 +1,523 @@
+{
+ "acer nitro 85 desktop ryzen 7 8700f rtx": {
+  "title": "Acer Nitro 85 Desktop: Ryzen 7 8700F, RTX 5070, 16GB DDR5, 1TB SSD $1599 + Free S&H",
+  "prices": {
+   "1599.00": "2026-12-17"
+  }
+ },
+ "cert refurb msi crosshair a18 hx 18 qhd": {
+  "title": "Cert. Refurb: MSI Crosshair A18 HX: 18\" QHD+ IPS 240Hz, Ryzen 9 8940HX, RTX 5070, 32GB DDR5, 1TB SSD",
+  "prices": {
+   "1499.99": "2026-12-17"
+  }
+ },
+ "cert refurb msi vector a18 hx 18 qhd": {
+  "title": "Cert. Refurb: MSI Vector A18 HX: 18\" QHD+ 240Hz IPS, Ryzen 9 9955HX, RTX 5080, 64GB DDR5, 2TB SSD $2",
+  "prices": {
+   "2699.99": "2026-12-17"
+  }
+ },
+ "cert refurb msi crosshair 16 hx 16 qhd": {
+  "title": "Cert. Refurb: MSI Crosshair 16 HX: 16\" QHD+ IPS 240Hz, i9-14900HX, RTX 5070, 16GB DDR5, 512GB SSD $1",
+  "prices": {
+   "1299.99": "2026-12-17"
+  }
+ },
+ "cert refurb msi crosshair 16 max hx 16": {
+  "title": "Cert. Refurb: MSI Crosshair 16 Max HX: 16\" QHD+ OLED 165Hz, Intel Ultra 9 290HX Plus, RTX 5070, 32GB",
+  "prices": {
+   "1399.99": "2026-12-17"
+  }
+ },
+ "cert refurb msi raider 16 max hx 2026": {
+  "title": "Cert. Refurb: MSI Raider 16 Max HX (2026): 16\" QHD+ 240Hz OLED, Intel Ultra 9 290HX Plus, RTX 5070Ti",
+  "prices": {
+   "1849.99": "2026-12-17"
+  }
+ },
+ "cyberpowerpc gamer supreme gaming pc intel ultra 9": {
+  "title": "CyberPowerPC Gamer Supreme Gaming PC: Intel Ultra 9 285, RTX 5070 Ti, 32GB DDR5, 2TB SSD $2479.99",
+  "prices": {
+   "2479.99": "2026-12-17"
+  }
+ },
+ "alienware 18 area 51 18 wqxga ips 300hz": {
+  "title": "Alienware 18 Area-51: 18\" WQXGA IPS 300Hz, Intel Ultra 9 290HX Plus, RTX 5080, 32GB DDR5, 1TB SSD $2",
+  "prices": {
+   "2999.99": "2026-12-17"
+  }
+ },
+ "alienware aurora gaming pc intel ultra 7 265kf": {
+  "title": "Alienware Aurora Gaming PC: Intel Ultra 7 265KF, RTX 5070, 32GB DDR5, 1TB SSD $1799.99",
+  "prices": {
+   "1799.99": "2026-12-17"
+  }
+ },
+ "gigabyte gaming a16 16 fhd 165hz ryzen 7": {
+  "title": "GIGABYTE Gaming A16: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB DDR5, 1TB SSD $1139.99",
+  "prices": {
+   "1139.99": "2026-12-17"
+  }
+ },
+ "gigabyte gaming a16 laptop 165hz fhd amd ryzen": {
+  "title": "GIGABYTE Gaming A16 Laptop: 165Hz, FHD+, AMD Ryzen 7 260 , RTX 5070, 16GB DDR5, 1TB SSD $1139 @Best ",
+  "prices": {
+   "1139.00": "2026-12-17"
+  }
+ },
+ "lenovo ideapad slim 5i 16 fhd ips intel": {
+  "title": "Lenovo IdeaPad Slim 5i: 16\" FHD+ IPS, Intel Ultra 5 322, 16GB LPDDR5, 1TB SSD $699.99",
+  "prices": {
+   "699.99": "2026-12-17"
+  }
+ },
+ "lenovo ideapad slim 3 open boxes 15 3": {
+  "title": "YMMV: Lenovo IdeaPad Slim 3 (Open Boxes): 15.3\" FHD+ IPS Touch, Ryzen 7 170, 16GB DDR5, 512GB SSD $3",
+  "prices": {
+   "395.99": "2026-12-17"
+  }
+ },
+ "asus tuf gaming b650e wifi am5 atx motherboard": {
+  "title": "ASUS TUF GAMING B650E-PLUS WIFI AM5 ATX Motherboard $132.99 at Best Buy",
+  "prices": {
+   "132.99": "2026-12-17"
+  }
+ },
+ "bundle amd ryzen 7 7800x3d gigabyte b650m aorus": {
+  "title": "Bundle: AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX + ASRock Pro 750W PSU $460 + Free Shippi",
+  "prices": {
+   "460.00": "2026-12-17"
+  }
+ },
+ "micro center amd ryzen 7 9800x3d am5 4": {
+  "title": "[Micro Center] AMD Ryzen 7 9800X3D AM5 4.70GHz 8-Core Desktop CPU $380 + Free Store Pickup",
+  "prices": {
+   "380.00": "2026-12-17"
+  }
+ },
+ "micro center amd ryzen 7 9850x3d 4 70ghz": {
+  "title": "[Micro Center] AMD Ryzen 7 9850X3D 4.70GHz CPU $400 + Free Store Pickup",
+  "prices": {
+   "400.00": "2026-12-17"
+  }
+ },
+ "bundle amd ryzen 5 9600x gigabyte b650m aorus": {
+  "title": "[Bundle] AMD Ryzen 5 9600X + GIGABYTE B650M AORUS Elite AX ICE + Team Group 16GB DDR5-6000 + ASRock ",
+  "prices": {
+   "470.00": "2026-12-17"
+  }
+ },
+ "asus rog gaming desktop ryzen 9 9950x3d rx": {
+  "title": "ASUS ROG Gaming Desktop: Ryzen 9 9950X3D, RX 9070 XT (16GB), 64GB DDR5, 2TB SSD $2799.99",
+  "prices": {
+   "2799.99": "2026-12-17"
+  }
+ },
+ "legion pro 7i laptop 16 1600p oled ultra": {
+  "title": "Legion Pro 7i Laptop: 16\" 1600p OLED, Ultra 9 290HX, RTX 5090, 32GB, 1TB $3800 + Free S&H",
+  "prices": {
+   "3800.00": "2026-12-17"
+  }
+ },
+ "lenovo legion 5i 15 3 qhd oled 165hz": {
+  "title": "Lenovo Legion 5i: 15.3\" QHD+ OLED 165Hz, Intel Ultra 9 290HX Plus, RTX 5070, 16GB DDR5, 1TB SSD $179",
+  "prices": {
+   "1799.99": "2026-12-17"
+  }
+ },
+ "hp pro mini 400 g9 desktop computer jack": {
+  "title": "HP Pro Mini 400 G9 Desktop Computer, Jack Black | Intel Core i5 14th Gen i5-14500T, 16 GB DDR5 SDRAM",
+  "prices": {
+   "749.00": "2026-12-17"
+  }
+ },
+ "amd ryzen 5 7500x3d asrock b850m c motherboard": {
+  "title": "AMD Ryzen 5 7500X3D + ASRock B850M-C Motherboard + 16GB DDR5-6000 Bundle $399.99 at Micro Center (in",
+  "prices": {
+   "399.99": "2026-12-17"
+  }
+ },
+ "msi crosshair 16 16 qhd 240hz ips intel": {
+  "title": "MSI Crosshair 16: 16\" QHD+ 240Hz IPS, Intel Ultra 7 255HX, RTX 5070, 16GB DDR5, 1TB SSD $1319.31",
+  "prices": {
+   "1319.31": "2026-12-17"
+  }
+ },
+ "amd ryzen 5 9600x asus rog strix b650": {
+  "title": "AMD Ryzen 5 9600X + ASUS ROG Strix B650-A Gaming WiFi Motherboard + Free ASRock 750W PSU $255 + Free",
+  "prices": {
+   "255.00": "2026-12-17"
+  }
+ },
+ "gigabyte gaming a16 16 fhd ips 165hz rtx": {
+  "title": "GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5060, Ryzen 7 170, 16GB DDR5, 512GB SSD $979.99",
+  "prices": {
+   "979.99": "2026-12-17"
+  }
+ },
+ "2tb acer fa300 pcie 5 0 nvme m": {
+  "title": "2TB Acer FA300 PCIe 5.0 NVMe M.2 Solid State Drive $254.99 + Free Shipping",
+  "prices": {
+   "254.99": "2026-12-17"
+  }
+ },
+ "amazon dockcase explorer edition m 2 nvme ssd": {
+  "title": "Amazon - DOCKCASE Explorer Edition M.2 NVMe SSD Enclosure, USB-C 10Gbps - $32.99",
+  "prices": {
+   "32.99": "2026-12-17"
+  }
+ },
+ "stormcraft gaming pc viper intel core i5 14400f": {
+  "title": "STORMCRAFT Gaming PC VIPER INTEL Core i5-14400F NVIDIA GeForce RTX 5060 Ti- 8GB 1TB SSD 16GB DDR4 32",
+  "prices": {
+   "1299.99": "2026-12-17"
+  }
+ },
+ "acemagic g3a mini workstation intel core i9 13900f": {
+  "title": "ACEMAGIC ‎G3A Mini Workstation Intel® Core™ i9-13900F+NVIDIA RTX 2000Ada 32GB RAM+1TB SSD $1799",
+  "prices": {
+   "1799.00": "2026-12-17"
+  }
+ },
+ "kingston nv3 m 2 2280 1tb pcie 4": {
+  "title": "Kingston NV3 M.2 2280 1TB PCIe 4.0 x4 NVMe Internal Solid State Drive (SSD) up to 6,000 MB/s sequent",
+  "prices": {
+   "128.99": "2026-12-17"
+  }
+ },
+ "ibuypower slate gaming desktop pc intel core ultra": {
+  "title": "iBUYPOWER Slate Gaming Desktop PC w/ Intel Core Ultra 5 225F & Arc B580 $799.99 + Free Shipping",
+  "prices": {
+   "799.99": "2026-12-17"
+  }
+ },
+ "io crest lekuo southbridge max pcie 4 0": {
+  "title": "IO CREST Lekuo SouthBridge Max PCIe 4.0 x4 12-Port Expansion Card (NVMe M2, USB, SATA) 4x M.2 NVMe, ",
+  "prices": {
+   "123.56": "2026-12-17"
+  }
+ },
+ "hp omnibook 3 core 5 16 laptop": {
+  "title": "HP OmniBook 3 Core 5 16\" Laptop $429.99",
+  "prices": {
+   "429.99": "2026-12-17"
+  }
+ },
+ "ibuypower slate gaming desktop ultra 5 225f 16gb": {
+  "title": "iBUYPOWER Slate Gaming Desktop: Ultra 5 225F, 16GB RAM, 1TB SSD, Intel Arc B570 $800 + Free S&H",
+  "prices": {
+   "800.00": "2026-12-17"
+  }
+ },
+ "acer nitro 85 gaming desktop liquid cooled ryzen": {
+  "title": "Acer Nitro 85 Gaming Desktop Liquid Cooled: Ryzen 7 7800X3D, RTX 5070, 16GB DDR5, 1TB SSD $1899",
+  "prices": {
+   "1899.00": "2026-12-17"
+  }
+ },
+ "apple macbook pro 2026 14 m6 16gb ram": {
+  "title": "Apple MacBook Pro (2026): 14\", M6, 16GB RAM, 1TB SSD, w/ 96W Power Adapter $1719",
+  "prices": {
+   "1719.00": "2026-12-17"
+  }
+ },
+ "apple macbook pro 2026 14 2 m6 32gb": {
+  "title": "Apple MacBook Pro (2026): 14.2\", M6, 32GB RAM, 1TB SSD $2199",
+  "prices": {
+   "2199.00": "2026-12-17"
+  }
+ },
+ "open box apple macbook pro 14 m5 pro": {
+  "title": "Open Box Apple MacBook Pro 14\" M5 Pro 24GB 1TB 16-core GPU Space Black MGDR4LL/A $1949",
+  "prices": {
+   "1949.00": "2026-12-17"
+  }
+ },
+ "apple macbook neo laptop 13 2408x1506 a18 pro": {
+  "title": "Apple MacBook Neo Laptop: 13\" 2408x1506, A18 Pro Chip, 8GB RAM, 512GB SSD $649 + Free Shipping",
+  "prices": {
+   "649.00": "2026-12-17"
+  }
+ },
+ "apple 15 macbook air m5 chip 10 core": {
+  "title": "$1199 Apple 15\" MacBook Air with M5 chip, 10 core CPU / 10 core GPU, 16GB Memory, 512GB SSD",
+  "prices": {
+   "1199.00": "2026-12-17"
+  }
+ },
+ "apple mac studio 3 year applecare plan m4": {
+  "title": "Apple Mac Studio w/ 3 Year AppleCare+ Plan (M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD) $1999 + Free S",
+  "prices": {
+   "1999.00": "2026-12-17"
+  }
+ },
+ "costco m5 ultra mac studio 96gb memory 1tb": {
+  "title": "Costco: M5 Ultra Mac Studio with 96GB Memory + 1TB SSD $5349.99",
+  "prices": {
+   "5349.99": "2026-12-17"
+  }
+ },
+ "apple macbook air 13 6 laptop m5 24gb": {
+  "title": "Apple MacBook Air 13.6\" Laptop w/ M5, 24GB RAM & 1TB SSD (Silver) $1399.99 + Free Shipping",
+  "prices": {
+   "1399.99": "2026-12-17"
+  }
+ },
+ "apple m5 max 18 core cpu 64gb unified": {
+  "title": "Apple M5 Max 18-Core CPU; 64GB Unified Memory; 2TB Solid State Drive; 40-Core GPU Apple Mac Studio -",
+  "prices": {
+   "3799.99": "2026-12-17"
+  }
+ },
+ "thermalright mjolnir vision 360 argb white cpu water": {
+  "title": "Thermalright Mjolnir Vision 360 ARGB White CPU Water Cooler $42.99 (lowest price ever) 3.5\" LCD",
+  "prices": {
+   "42.99": "2026-12-17"
+  }
+ },
+ "1299 99 apple 15 macbook air m5 16gb": {
+  "title": "1299.99 Apple 15\" MacBook Air M5 16GB 512GB SSD (available in 3 colors) $1299.99",
+  "prices": {
+   "1299.99": "2026-12-17"
+  }
+ },
+ "hp omnibook 5 16 2k oled touchscreen copilot": {
+  "title": "HP OmniBook 5 16\" 2K OLED Touchscreen Copilot+ PC Laptop - Snapdragon X Plus - 16GB RAM - 1TB SSD - ",
+  "prices": {
+   "699.99": "2026-12-17"
+  }
+ },
+ "15 6 msi cyborg 144hz fhd gaming laptop": {
+  "title": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: Ryzen 7 260, RTX 5070, 16GB RAM, 1TB SSD (2026) $1199 @Wal",
+  "prices": {
+   "1199.00": "2026-12-17"
+  }
+ },
+ "16 msi crosshair qhd 240hz gaming laptop intel": {
+  "title": "16\" MSI Crosshair QHD 240Hz Gaming Laptop: Intel i7-14650HX, RTX 5070, 16GB RAM, 512GB SSD (2026) $1",
+  "prices": {
+   "1199.00": "2026-12-17"
+  }
+ },
+ "hp omnibook 3 16 laptop copilot pc snapdragon": {
+  "title": "HP OmniBook 3 16\" Laptop, Copilot+ PC, Snapdragon X (2025), 16GB RAM, 512GB SSD, +33 Hour Battery, W",
+  "prices": {
+   "549.99": "2026-12-17"
+  }
+ },
+ "kamrui e1 amd ryzen 5 3500u up to": {
+  "title": "PRIME: KAMRUI E1 AMD Ryzen 5 3500U Up to 3.7GHz 8GB DDR4 RAM 256GB M.2 SSD $220.99 AC",
+  "prices": {
+   "220.99": "2026-12-17"
+  }
+ },
+ "lenovo v15 gen 4 laptop 15 6 1080p": {
+  "title": "Lenovo V15 Gen 4 Laptop: 15.6\" 1080p, Ryzen 5 5625U, 16GB RAM, 512GB SSD $499 + Free S/H",
+  "prices": {
+   "499.00": "2026-12-17"
+  }
+ },
+ "acemagic k1 mini pc amd ryzen 5 7430u": {
+  "title": "ACEMAGIC K1 Mini PC AMD Ryzen 5 7430U 16GB DDR4 RAM 1TB SSD $395.58 AC",
+  "prices": {
+   "395.58": "2026-12-17"
+  }
+ },
+ "acer swift lite ai 16 fhd ips touch": {
+  "title": "Acer Swift Lite AI: 16\" FHD+ IPS Touch, Ryzen AI 330, 16GB LPDDR5, 512GB SSD $599.99",
+  "prices": {
+   "599.99": "2026-12-17"
+  }
+ },
+ "1724 99 alienware 15 3 2k gaming laptop": {
+  "title": "1724.99 Alienware 15.3\" 2K Gaming Laptop AMD Ryzen 7 260 32GB RAM 1TB SSD NVIDIA GeForce RTX 5060 8G",
+  "prices": {
+   "1724.99": "2026-12-17"
+  }
+ },
+ "orico m20 1tb portable external ssd up to": {
+  "title": "ORICO M20 1TB Portable External SSD, Up to 2000MB/s - $151.99 AC",
+  "prices": {
+   "151.99": "2026-12-17"
+  }
+ },
+ "lg gram pro 17 inch lightweight laptop computer": {
+  "title": "LG gram Pro 17-inch Lightweight Laptop Computer, Intel Evo Edition Powered by Intel Core Ultra7 255H",
+  "prices": {
+   "1899.99": "2026-12-17"
+  }
+ },
+ "msi cyborg 15 max 15 6 fhd 144hz": {
+  "title": "MSI Cyborg 15 Max 15.6\" FHD 144Hz Gaming Laptop w/ Core 7 240H, RTX 5070, 16GB RAM & 512GB SSD $1249",
+  "prices": {
+   "1249.00": "2026-12-17"
+  }
+ },
+ "lenovo slim 7i aura edition laptop 14 1200p": {
+  "title": "Lenovo Slim 7i Aura Edition Laptop: 14\" 1200p OLED touchscreen, Ultra 7 355, 16GB RAM, 512GB SSD $80",
+  "prices": {
+   "800.00": "2026-12-17"
+  }
+ },
+ "lenovo yoga 7a 2 1 laptop 14 1200p": {
+  "title": "Lenovo Yoga 7a 2-in-1 Laptop: 14\" 1200p OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB SSD $800 + Free S/",
+  "prices": {
+   "800.00": "2026-12-17"
+  }
+ },
+ "asus expertbook b5 14 qhd ips intel ultra": {
+  "title": "ASUS ExpertBook B5: 14\" QHD+ IPS, Intel Ultra 7 155H, 16GB DDR5, 512GB SSD, Win 11 Pro $699.99",
+  "prices": {
+   "699.99": "2026-12-17"
+  }
+ },
+ "acer nitro 85 gaming desktop computer ryzen 9": {
+  "title": "Acer Nitro 85 Gaming Desktop Computer: Ryzen 9 9900X, RX 9070XT, 16GB DDR5, 1TB SSD $1899.99",
+  "prices": {
+   "1899.99": "2026-12-17"
+  }
+ },
+ "asus rog g700 2025 gaming desktop pc intel": {
+  "title": "ASUS ROG G700 (2025) Gaming Desktop PC: Intel Ultra 7 265KF, RTX 5060, 32GB DDR5, 1TB SSD $1399",
+  "prices": {
+   "1399.00": "2026-12-17"
+  }
+ },
+ "thermalright wonder vision 360 turbo argb 360mm aio": {
+  "title": "Thermalright Wonder Vision 360 Turbo ARGB 360mm AIO CPU Liquid Cooler w/ 6.67\" 2400x1080 60Hz 3D Cur",
+  "prices": {
+   "171.12": "2026-12-17"
+  }
+ },
+ "micro center amd ryzen 7 9800x3d asus tuf": {
+  "title": "[Micro Center] AMD Ryzen 7 9800X3D + ASUS TUF Gaming B850-E WiFi + G.Skill Flare X5 32GB DDR5-6000 B",
+  "prices": {
+   "750.00": "2026-12-17"
+  }
+ },
+ "hp omnibook 3 16 2k touchscreen laptop amd": {
+  "title": "HP - OmniBook 3 - 16\" 2K Touchscreen Laptop - AMD Ryzen 5 40 (2025) - 16GB Memory - 256GB Storage - ",
+  "prices": {
+   "479.99": "2026-12-17"
+  }
+ },
+ "1200w sama p1200 80 platinum fully modular atx": {
+  "title": "1200W SAMA P1200 80+ Platinum Fully Modular ATX 3.1 Power Supply (Black) $124.99 + Free Shipping",
+  "prices": {
+   "124.99": "2026-12-17"
+  }
+ },
+ "refurbished 32m2v 32 mini led 4k 144hz ips": {
+  "title": "Refurbished 32M2V | 32\" Mini-LED 4K 144Hz IPS Black Gaming Monitor | INNOCN $309.99",
+  "prices": {
+   "309.99": "2026-12-17"
+  }
+ },
+ "fs staples sansui 27 curved wqhd va 200hz": {
+  "title": "$130 FS STAPLES Sansui 27\" Curved WQHD VA 200Hz Adaptive-Sync Gaming Monitor, Black",
+  "prices": {
+   "130.00": "2026-12-17"
+  }
+ },
+ "ebay dell 22 p2222h ips monitor 1080p 60hz": {
+  "title": "(eBay) Dell 22\" P2222H IPS Monitor 1080p 60hz Refurbished - Excellent $58.99 w/ Code + Free Shipping",
+  "prices": {
+   "58.99": "2026-12-17"
+  }
+ },
+ "samsung 34 viewfinity s50gc series ultra wqhd monitor": {
+  "title": "SAMSUNG 34\" ViewFinity S50GC Series Ultra-WQHD Monitor $189.99",
+  "prices": {
+   "189.99": "2026-12-17"
+  }
+ },
+ "samsung 27 viewfinity s7 s70d 4k uhd hdr10": {
+  "title": "Samsung 27\" ViewFinity S7 (S70D) 4K UHD HDR10 Monitor $149 + Free Shipping at Walmart",
+  "prices": {
+   "149.00": "2026-12-17"
+  }
+ },
+ "asus rog strix 32 4k oled 240hz 0": {
+  "title": "$899.99 ASUS ROG Strix 32\" 4K OLED 240Hz 0.03ms Gaming Monitor with G-SYNC/FreeSync Premium Pro and ",
+  "prices": {
+   "769.99": "2026-12-17",
+   "899.99": "2026-12-17"
+  }
+ },
+ "asus rog xg32ucwmg 32 inch 4k 240hz 03ms": {
+  "title": "$799.99 ASUS ROG XG32UCWMG 32 Inch 4K 240Hz .03ms Glossy OLED G-SYNC Gaming Monitor",
+  "prices": {
+   "799.99": "2026-12-17"
+  }
+ },
+ "fs woot acer v6 v246hql 23 6 full": {
+  "title": "$49.99 FS PRIME WOOT Acer V6 V246HQL 23.6 Full HD 1080p VA LED Computer Monitor Black *NEW",
+  "prices": {
+   "49.99": "2026-12-17"
+  }
+ },
+ "sceptre 27 inch monitor 100hz hdmi x2 vga": {
+  "title": "Sceptre New 27-inch Prime Monitor 100Hz HDMI x2 VGA 1ms 99% sRGB Eye-Care Build-in Speakers, Machine",
+  "prices": {
+   "84.97": "2026-12-17"
+  }
+ },
+ "walmart acer nitro ed0 gaming monitor 34 uwqhd": {
+  "title": "$189 Walmart Acer Nitro ED0 Gaming Monitor 34\" UWQHD (3440 x 1440)Curved Gaming Monitor with AMD Fre",
+  "prices": {
+   "189.00": "2026-12-17"
+  }
+ },
+ "asus republic of gamers strix oled xg27aqwmg 27": {
+  "title": "ASUS Republic of Gamers Strix OLED XG27AQWMG 27\" 1440p HDR 280 Hz Gaming Monitor - $399 @B&H Photo",
+  "prices": {
+   "399.00": "2026-12-17"
+  }
+ },
+ "tcl 27p3a 27 inch qhd 260hz qd mini": {
+  "title": "TCL 27P3A 27-inch QHD 260Hz QD-Mini LED Gaming Monitor 1440p HDR1000 (2026) | 1200 Nits Peak, 1196 D",
+  "prices": {
+   "349.99": "2026-12-17"
+  }
+ },
+ "bestbuy samsung 24 s3 s30gd ips led fhd": {
+  "title": "BestBuy YMMV Samsung - 24\" S3 (S30GD) IPS LED FHD 100Hz Monitor (HDMI, D-sub) - Black open box fair ",
+  "prices": {
+   "42.99": "2026-12-17"
+  }
+ },
+ "asus proart display pa32ucx pk 32 4k hdr": {
+  "title": "ASUS ProArt Display PA32UCX-PK 32” 4K HDR PC Monitor, 99% DCI-P3 99.5% Adobe RGB, 10-bit, IPS $917.8",
+  "prices": {
+   "917.89": "2026-12-17"
+  }
+ },
+ "aoc 34 va panel curved gaming monitor led": {
+  "title": "$249.99 AOC 34\" VA Panel Curved Gaming Monitor, LED, WQHD (3440x1440), 200Hz, 0.5ms, Freesync, 1500R",
+  "prices": {
+   "249.99": "2026-12-17"
+  }
+ },
+ "gigabyte 27 inch qhd 2k 1440p 240hz oled": {
+  "title": "GIGABYTE 27 inch QHD 2K 1440P 240Hz OLED Gaming Computer Monitor GO27Q24A $329.99",
+  "prices": {
+   "329.99": "2026-12-17"
+  }
+ },
+ "thinkvision 23 8 inch ips fhd 100hz monitor": {
+  "title": "ThinkVision 23.8 inch IPS FHD 100Hz Monitor - E24-40 $113",
+  "prices": {
+   "113.00": "2026-12-17"
+  }
+ },
+ "certified refurbished acer pm161q 15 6 1920x1080 60hz": {
+  "title": "Certified Refurbished: Acer PM161Q 15.6\" 1920x1080 60Hz 250Nit 5ms FHD Portable Monitor IPS - $39.05",
+  "prices": {
+   "39.05": "2026-12-17"
+  }
+ },
+ "1tb ssd nvme gen3": {
+  "title": "1tb ssd nvme gen3",
+  "prices": {}
+ }
+}
