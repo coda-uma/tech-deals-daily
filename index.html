@@ -117,6 +117,12 @@
   footer a{color:var(--dim)}
   footer .foot-links{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;padding:0;margin:10px 0 0}
   footer code{color:var(--dim)}
+  #alertsCta:empty{display:none}
+  .alerts-cta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:16px 0 0;padding:12px 14px;border:1px solid rgba(138,180,248,.35);background:rgba(138,180,248,.08);border-radius:12px}
+  .alerts-cta .ac-text{font-size:13px;color:var(--dim);line-height:1.5}
+  .alerts-cta .ac-text b{color:var(--txt);font-weight:650}
+  .alerts-cta .ac-btn{flex:0 0 auto;display:inline-block;padding:9px 14px;border-radius:9px;background:var(--accent);color:#0c0d10;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap}
+  .alerts-cta .ac-btn:hover{filter:brightness(1.08)}
 
   @media (max-width:720px){
     header{padding-top:28px}
@@ -136,6 +142,7 @@
   </div>
   <div class="sub" id="sub">Loading deals…</div>
   <div class="stats" id="stats"></div>
+  <div id="alertsCta"><!-- ALERTS_CTA_START --><!-- ALERTS_CTA_END --></div>
   <div class="toolbar">
     <label class="search">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>

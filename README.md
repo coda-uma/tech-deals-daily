@@ -65,7 +65,7 @@ Set under **Settings → Secrets and variables → Actions → Variables** (all 
 | `DEALSIGNAL_BASE_URL` | Canonical site URL for meta tags, feed, sitemap, deal pages. Defaults to the GitHub Pages URL. |
 | `DEALSIGNAL_GOATCOUNTER` | GoatCounter site code (e.g. `dealsignal`); injects cookieless aggregate analytics into hub + deal pages. |
 | `SUPPORT_URL` / `SUPPORT_LABEL` | Optional support/tip-jar link in footers (tracks `support_click`). |
-| `ALERTS_URL` / `ALERTS_LABEL` | Optional "get deal alerts" link in footers (e.g. a Telegram or Discord invite URL). |
+| `ALERTS_URL` / `ALERTS_LABEL` | Optional alert-channel link (e.g. a Telegram or Discord invite URL): adds a prominent "Get instant deal alerts" banner to the hub + deal pages and a footer link. |
 
 ### Alert channels (optional, repo Secrets)
 

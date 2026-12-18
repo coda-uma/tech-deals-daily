@@ -49,6 +49,8 @@ HEAD_START = "<!-- SITE_HEAD_START -->"
 HEAD_END = "<!-- SITE_HEAD_END -->"
 SUPPORT_START = "<!-- SUPPORT_LINK_START -->"
 SUPPORT_END = "<!-- SUPPORT_LINK_END -->"
+ALERTS_CTA_START = "<!-- ALERTS_CTA_START -->"
+ALERTS_CTA_END = "<!-- ALERTS_CTA_END -->"
 ID_RE = re.compile(r"^[0-9a-f]{16}$")
 GC_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,40}$")
 
@@ -108,6 +110,27 @@ def alerts_link() -> str:
     return (
         f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer" '
         f'data-track="internal" data-label="alerts">{esc(label)}</a>'
+    )
+
+
+def alerts_cta_html(page: str) -> str:
+    """Prominent alert-channel banner; renders only when ALERTS_URL is set."""
+    url = os.environ.get("ALERTS_URL", "").strip()
+    if not re.match(r"^https?://", url):
+        return ""
+    label = os.environ.get("ALERTS_LABEL", "").strip() or "Get instant deal alerts"
+    copy = (
+        "Want deals like this the moment they drop?"
+        if page == "deal"
+        else "Never miss a real PC deal again."
+    )
+    return (
+        f'<div class="alerts-cta">'
+        f'<span class="ac-text"><b>{esc(copy)}</b> New qualifying PC deals hit the alert channel '
+        f'right after each 6-hour check.</span>'
+        f'<a class="ac-btn" href="{esc(url)}" target="_blank" rel="noopener noreferrer" '
+        f'data-track="internal" data-label="alerts_cta">{esc(label)} <span aria-hidden="true">→</span></a>'
+        f'</div>'
     )
 
 
@@ -224,6 +247,11 @@ h1{margin:0 0 12px;font-size:24px;line-height:1.3;letter-spacing:-.015em}
 footer{border-top:1px solid var(--line);margin-top:34px;padding:24px 0 40px;color:var(--muted);font-size:12px;line-height:1.75}
 footer a{color:var(--dim)}
 .foot-links{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;padding:0;margin:10px 0 0}
+.alerts-cta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:16px 0 0;padding:12px 14px;border:1px solid rgba(138,180,248,.35);background:rgba(138,180,248,.08);border-radius:12px}
+.alerts-cta .ac-text{font-size:13px;color:var(--dim);line-height:1.5}
+.alerts-cta .ac-text b{color:var(--txt);font-weight:650}
+.alerts-cta .ac-btn{flex:0 0 auto;display:inline-block;padding:9px 14px;border-radius:9px;background:var(--accent);color:#0c0d10;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap}
+.alerts-cta .ac-btn:hover{filter:brightness(1.08)}
 @media (max-width:760px){.deal{grid-template-columns:1fr;padding:16px}.wrap{padding:0 18px}.facts{grid-template-columns:1fr}.tag{text-align:left}h1{font-size:20px}}
 """
 
@@ -424,6 +452,7 @@ def render_deal_page(deal: dict, slug: str, updated_at: str) -> str:
     </div>
     <a class="cta" href="{esc(link)}" target="_blank" rel="{rel}" data-track="{'affiliate' if deal.get('affiliate') else 'outbound'}" data-label="primary_cta">Open deal on {esc(host or "Slickdeals")} <span aria-hidden="true">→</span></a>
     <p class="cta-note">Opens the deal post on {esc(host or source)} in a new tab. The linked retailer page is the final word on price and availability.</p>
+    {alerts_cta_html("deal")}
     <div class="facts">{facts_html}</div>
     <ul class="trust">
       <li><span><b>Checked every 6 hours</b> — last checked {esc(fmt_checked(updated_at))}. Deals can expire or sell out at any time.</span></li>
@@ -663,6 +692,9 @@ def sync_index(deals: list[dict]) -> bool:
     if SUPPORT_START in out and SUPPORT_END in out:
         sp = re.compile(re.escape(SUPPORT_START) + r".*?" + re.escape(SUPPORT_END), re.S)
         out = sp.sub(lambda _m: f"{SUPPORT_START}{alerts_html}{support}{SUPPORT_END}", out, count=1)
+    if ALERTS_CTA_START in out and ALERTS_CTA_END in out:
+        cp = re.compile(re.escape(ALERTS_CTA_START) + r".*?" + re.escape(ALERTS_CTA_END), re.S)
+        out = cp.sub(lambda _m: f"{ALERTS_CTA_START}{alerts_cta_html('hub')}{ALERTS_CTA_END}", out, count=1)
     if out != src:
         return write_text(INDEX_FILE, out)
     return False
