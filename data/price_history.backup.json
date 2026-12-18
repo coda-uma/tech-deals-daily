@@ -699,10 +699,6 @@
    "749.99": "2026-12-18"
   }
  },
- "1tb ssd nvme gen3": {
-  "title": "1tb ssd nvme gen3",
-  "prices": {}
- },
  "hp omnibook x 16 2026 16 fhd oled": {
   "title": "HP OmniBook X 16 (2026): 16\" FHD+ OLED Touch, Snapdragon X2 Elite, 24GB LPDDR5, 512GB SSD $749.99",
   "prices": {
@@ -749,6 +745,84 @@
   "title": "$159.99: Samsung 27\" Odyssey G5 G50F QHD 180Hz Fast IPS Gaming Monitor at Best Buy",
   "prices": {
    "159.99": "2026-12-18"
+  }
+ },
+ "asus zenbook a14 2026 14 fhd oled snapdragon": {
+  "title": "ASUS ZenBook A14 (2026): 14” FHD+ OLED, Snapdragon X2 Elite X2E-88-100, 16GB LPDDR5-9600, 512GB SSD ",
+  "prices": {
+   "799.99": "2026-12-18"
+  }
+ },
+ "asus vm501 desktop ryzen 7 260 16gb ddr5": {
+  "title": "ASUS VM501 Desktop: Ryzen 7 260, 16GB DDR5, 512GB SSD $599.99",
+  "prices": {
+   "599.99": "2026-12-18"
+  }
+ },
+ "open boxes gigabyte gaming a16 16 fhd ips": {
+  "title": "Open Boxes: GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5050, Ryzen 7 170, 16GB DDR5, 512GB SSD $80",
+  "prices": {
+   "808.99": "2026-12-18"
+  }
+ },
+ "asus v16 16 2k gaming laptop intel core": {
+  "title": "ASUS - V16 16\" 2K Gaming Laptop - Intel Core 7 Processor 240H with NVIDIA GeForce RTX 5050 - 8GB, 51",
+  "prices": {
+   "900.00": "2026-12-18"
+  }
+ },
+ "apple macbook air m5 laptop 13 6 16gb": {
+  "title": "Apple Macbook Air M5 Laptop: 13.6\" 16GB Memory, 512GB SSD $999 & More @Best buy",
+  "prices": {
+   "999.00": "2026-12-18"
+  }
+ },
+ "asus vivobook go 15 15 6 fhd laptop": {
+  "title": "ASUS Vivobook Go 15 15.6\" FHD Laptop : AMD Ryzen 5 40 , 16GB RAM, 512GB SSD $399.99",
+  "prices": {
+   "399.99": "2026-12-18"
+  }
+ },
+ "acer predator orion gaming desktop intel core ultra": {
+  "title": "Acer - Predator Orion Gaming Desktop - Intel Core Ultra 7 265KF 2024 - GeForce RTX 5060 Ti - 16GB DD",
+  "prices": {
+   "1279.99": "2026-12-18"
+  }
+ },
+ "asus rog strix 27 4k oled 240hz 0": {
+  "title": "$649 ASUS ROG Strix 27\" 4K OLED 240Hz 0.03ms Gaming Monitor with FreeSync Premium Pro and HDR (Displ",
+  "prices": {
+   "649.00": "2026-12-18"
+  }
+ },
+ "samsung 27 odyssey g5 g53f 1440p 200hz ips": {
+  "title": "Samsung 27” Odyssey G5 G53F 1440p 200Hz IPS Gaming Monitor $149",
+  "prices": {
+   "149.00": "2026-12-18"
+  }
+ },
+ "asus tuf gaming 27 fhd ips 200hz 0": {
+  "title": "$129.99 ASUS TUF Gaming 27\" FHD IPS 200Hz 0.3ms Gaming Monitor with G-SYNC/FreeSync Premium and HDR ",
+  "prices": {
+   "129.99": "2026-12-18"
+  }
+ },
+ "15 6 aoc 1080p 60hz portable ips monitor": {
+  "title": "$59.99* | 15.6\" AOC 1080p 60Hz Portable IPS Monitor w/ USB-C, Mini HDMI & Built-In Speakers at Amazo",
+  "prices": {
+   "59.99": "2026-12-18"
+  }
+ },
+ "cooler master mwe v2 850w 80 gold full": {
+  "title": "[AC] $79.35* | Cooler Master MWE V2 850W 80+ Gold Full Modular ATX Power Supply at Amazon",
+  "prices": {
+   "79.35": "2026-12-18"
+  }
+ },
+ "asus vivobook 16 162k laptop amd ryzen 5": {
+  "title": "ASUS - Vivobook 16 162K Laptop - AMD Ryzen 5 3501U - 8GB, 256GB $330",
+  "prices": {
+   "330.00": "2026-12-18"
   }
  }
 }
