@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2026-12-17T13:02:52-05:00
-Live deals: 37 · Estimated savings vs avg: $122 across 3 deal(s)
+Last data refresh: 2026-12-17T23:39:47-05:00
+Live deals: 51 · Estimated savings vs avg: $235 across 5 deal(s)
 
 ## Machine-readable data
 
@@ -26,11 +26,10 @@ Live deals: 37 · Estimated savings vs avg: $122 across 3 deal(s)
 - [Amazon - DOCKCASE Explorer Edition M.2 NVMe SSD Enclosure, USB-C 10Gbps - $32.99](https://coda-uma.github.io/tech-deals-daily/deal/51d841862e3d9176/): $32.99
 - [2TB Acer FA300 PCIe 5.0 NVMe M.2 Solid State Drive $254.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/d5b54239aba9f369/): $254.99
 - [ORICO M20 1TB Portable External SSD, Up to 2000MB/s - $151.99 AC](https://coda-uma.github.io/tech-deals-daily/deal/4300d994b75886fe/): $151.99
+- [[Bundle] Ryzen 7 5800X3D CPU + Gigabyte B550 Eagle WIFI6 MB + 240mm AIO $370 + $5.99 Shipping](https://coda-uma.github.io/tech-deals-daily/deal/621408fcbd549e85/): $370 — est. save $105
 - [TerraMaster New Release: F4-213 4-Bay NAS, DDR5 4G, ARM 8-Core CPU, 10% off, $359.99 Delivered](https://coda-uma.github.io/tech-deals-daily/deal/71c893c7e10bd6a5/): $359.99 — 10% off — est. save $40.00
-- [1200W SAMA P1200 80+ Platinum Fully Modular ATX 3.1 Power Supply (Black) $124.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/09d13adca122cc79/): $124.99
+- [[Bundle] Ryzen 7 9800X3D CPU + Gigabyte X870 AORUS ELITE WIFI7 MB + 240mm AIO $519 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/de1b8178b22bb021/): $519 — est. save $5.00
 - [Thermalright Mjolnir Vision 360 ARGB White CPU Water Cooler $42.99 (lowest price ever) 3.5" LCD](https://coda-uma.github.io/tech-deals-daily/deal/1f6fef6dd6ff5abb/): $42.99
-- [[Micro Center] AMD Ryzen 7 9800X3D + ASUS TUF Gaming B850-E WiFi + G.Skill Flare X5 32GB DDR5-6000 Bundle $750 + Free Store Pickup](https://coda-uma.github.io/tech-deals-daily/deal/37b5367907fd84de/): $750
-- [AMD Ryzen 5 9600X + ASUS ROG Strix B650-A Gaming WiFi Motherboard + Free ASRock 750W PSU $255 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/14a65d73d0dea10d/): $255
 - [AMD Ryzen 5 7500X3D + ASRock B850M-C Motherboard + 16GB DDR5-6000 Bundle $399.99 at Micro Center (in-store only)](https://coda-uma.github.io/tech-deals-daily/deal/53fd8ba5455a0c80/): $399.99
 - [[Bundle] AMD Ryzen 5 9600X + GIGABYTE B650M AORUS Elite AX ICE + Team Group 16GB DDR5-6000 + ASRock 750W PSU $470 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/4b569c0938face76/): $470
 - [[Micro Center] AMD Ryzen 7 9850X3D 4.70GHz CPU $400 + Free Store Pickup](https://coda-uma.github.io/tech-deals-daily/deal/c9e8c9a405b94d64/): $400
@@ -38,17 +37,30 @@ Live deals: 37 · Estimated savings vs avg: $122 across 3 deal(s)
 - [Bundle: AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX + ASRock Pro 750W PSU $460 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/99d0836a71ae2da0/): $460
 - [ASUS TUF GAMING B650E-PLUS WIFI AM5 ATX Motherboard $132.99 at Best Buy](https://coda-uma.github.io/tech-deals-daily/deal/173492c37996041c/): $132.99
 - [Thermalright Wonder Vision 360 Turbo ARGB 360mm AIO CPU Liquid Cooler w/ 6.67" 2400x1080 60Hz 3D Curved Screen (Black) $171.12 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/12dfab6aa8fb2b3c/): $171.12
+- [[Bundle] Ryzen 5 5500F CPU + ASUS TUF B550-PLUS WIFI II MB + H&R Block Deluxe + State $170 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/35c8c6f42c413bc1/): $170
+- [[Bundle] Ryzen 5 9600X CPU + ASUS TUF B850M-E WiFi MB + 750W PSU $275 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/6629f53ece3351a9/): $275
+- [[Bundle] Ryzen 7 9800X3D CPU + Gigabyte X870 AORUS ELITE WIFI7 ICE MB + 240mm AIO $529 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/086aca66a76923f6/): $529
+- [[Bundle] Ryzen 7 9800X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $659 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/5617de4157a861b9/): $659
+- [[Bundle] Ryzen 7 9800X3D CPU + Gigabyte B850 AORUS ELITE WIFI7 ICE MB + 240mm AIO $499 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/7623168c1eed230f/): $499
+- [[Bundle] Ryzen 7 9800X3D CPU + ASUS TUF X870E-PLUS WIFI7 MB + 240mm AIO $559 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/46c9e2816734f25b/): $559
+- [[Bundle] Ryzen 7 9800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 240mm AIO $513 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/01df72f96addfa5f/): $513
+- [[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M K MB + 750W PSU $370 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/07b39c1c7c17f642/): $370
+- [[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M AORUS ELITE AX ICE MB + 750W PSU $410 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/012a564846a253d1/): $410
+- [[Bundle] Ryzen 7 7800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 32GB V-Color RAM + 750W PSU $895 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/2b845fa4e464d4f0/): $895
+- [[Bundle] Ryzen 9 9950X3D2 CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $989 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/ccee1347cffce783/): $989
+- [[Bundle] Ryzen 9 9950X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $799 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/ce2da3e3a35d9821/): $799
+- [[Bundle] Ryzen 7 5800X3D CPU + Gigabyte B550 Eagle WIFI6 MB + 32GB Team DDR4 RAM + 240mm AIO $580 + $5.99 Shipping](https://coda-uma.github.io/tech-deals-daily/deal/87230be1c737c994/): $580
+- [[Bundle] Ryzen 5 5600X CPU + Gigabyte B550 Eagle WIFI6 MB + 32GB Team DDR4 RAM + H&R Block 2026 Deluxe $379 + $5.99 Shipping](https://coda-uma.github.io/tech-deals-daily/deal/0201bc887311f548/): $379
+- [[Bundle] Ryzen 5 5600X CPU + ASUS TUF Gaming B550-PLUS WIFI II MB + 32GB Team DDR4 RAM + H&R Block 2026 Deluxe $419 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/4e5c782c8ef7c95e/): $419
+- [[Bundle] Ryzen 7 5800X3D CPU + ASUS TUF Gaming B550-PLUS WIFI II MB + 32GB Team DDR4 RAM + 240mm AIO $615 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/3ef5500d08aed0bb/): $615
+- [OEM: AMD Ryzen 7 7800X3D | 8-Core 4.2GHz AM5 3D V-Cache CPU OEM and Bonus 2 Gram Thermal Compound $299.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/769b437a697b8352/): $299.99
 - [$769.99 ASUS ROG Strix 32" 4K OLED 240Hz 0.03ms Gaming Monitor with FreeSync Premium Pro and HDR (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/1a2471994b5b7ad9/): $769.99 — est. save $65.00
-- [ThinkVision 23.8 inch IPS FHD 100Hz Monitor - E24-40 $113](https://coda-uma.github.io/tech-deals-daily/deal/e55a69cc43207bd3/): $113 — 13% off — est. save $16.89
-- [GIGABYTE 27 inch QHD 2K 1440P 240Hz OLED Gaming Computer Monitor GO27Q24A $329.99](https://coda-uma.github.io/tech-deals-daily/deal/15b18b211c17bf26/): $329.99
-- [$249.99 AOC 34" VA Panel Curved Gaming Monitor, LED, WQHD (3440x1440), 200Hz, 0.5ms, Freesync, 1500R Curved Display - Black](https://coda-uma.github.io/tech-deals-daily/deal/6d11c489176052ec/): $249.99
-- [ASUS ProArt Display PA32UCX-PK 32” 4K HDR PC Monitor, 99% DCI-P3 99.5% Adobe RGB, 10-bit, IPS $917.89](https://coda-uma.github.io/tech-deals-daily/deal/37675b41783e21ca/): $917.89
+- [34" Z-Edge 3440x1440 UWQHD 165Hz Curved VA Gaming Monitor $189.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/ce43ab9ef851316b/): $189.99 — $20 off — est. save $20.00
 - [BestBuy YMMV Samsung - 24" S3 (S30GD) IPS LED FHD 100Hz Monitor (HDMI, D-sub) - Black open box fair $42.99](https://coda-uma.github.io/tech-deals-daily/deal/75ac7df174146ee5/): $42.99
 - [TCL 27P3A 27-inch QHD 260Hz QD-Mini LED Gaming Monitor 1440p HDR1000 (2026) | 1200 Nits Peak, 1196 Dimming Zones $349.99](https://coda-uma.github.io/tech-deals-daily/deal/a6f6cbd506c41ccb/): $349.99
 - [ASUS Republic of Gamers Strix OLED XG27AQWMG 27" 1440p HDR 280 Hz Gaming Monitor - $399 @B&H Photo](https://coda-uma.github.io/tech-deals-daily/deal/7e82d27ab2aa5877/): $399
 - [$189 Walmart Acer Nitro ED0 Gaming Monitor 34" UWQHD (3440 x 1440)Curved Gaming Monitor with AMD FreeSync Technology, 120 Hz,](https://coda-uma.github.io/tech-deals-daily/deal/c55bb9a38e16db2b/): $189
 - [Sceptre New 27-inch Prime Monitor 100Hz HDMI x2 VGA 1ms 99% sRGB Eye-Care Build-in Speakers, Machine Black 2026 (E275W-19203R Series) $84.97](https://coda-uma.github.io/tech-deals-daily/deal/be51dba8b4ce07c9/): $84.97
-- [$49.99 FS PRIME WOOT Acer V6 V246HQL 23.6 Full HD 1080p VA LED Computer Monitor Black *NEW](https://coda-uma.github.io/tech-deals-daily/deal/08cc67a681a7aa9e/): $49.99
 - [$899.99 ASUS ROG Strix 32" 4K OLED 240Hz 0.03ms Gaming Monitor with G-SYNC/FreeSync Premium Pro and HDR (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/a94301f1c5c03dcb/): $899.99
 - [$799.99 ASUS ROG XG32UCWMG 32 Inch 4K 240Hz .03ms Glossy OLED G-SYNC Gaming Monitor](https://coda-uma.github.io/tech-deals-daily/deal/626da4b7ae35abf3/): $799.99
 - [Samsung 27" ViewFinity S7 (S70D) 4K UHD HDR10 Monitor $149 + Free Shipping at Walmart](https://coda-uma.github.io/tech-deals-daily/deal/c8fe4925541e3f00/): $149
@@ -57,6 +69,8 @@ Live deals: 37 · Estimated savings vs avg: $122 across 3 deal(s)
 - [$130 FS STAPLES Sansui 27" Curved WQHD VA 200Hz Adaptive-Sync Gaming Monitor, Black](https://coda-uma.github.io/tech-deals-daily/deal/cb84e7bd0c41dcee/): $130
 - [Refurbished 32M2V | 32" Mini-LED 4K 144Hz IPS Black Gaming Monitor | INNOCN $309.99](https://coda-uma.github.io/tech-deals-daily/deal/572fe2dac752c4be/): $309.99
 - [MSI MAG 321UPXW 32" 4K 165Hz QD-OLED Gaming Monitor $599.99](https://coda-uma.github.io/tech-deals-daily/deal/b37c420a3d9d3336/): $599.99
+- [$560 AMZ 34" Alienware AW3425DW 240Hz 3440x1440 Ultrawide QD-OLED Curved Gaming Monitor](https://coda-uma.github.io/tech-deals-daily/deal/29e7939db26a6a89/): $560
+- [Lenovo Ultrawide 34" 3440 x 1440 QHD VA 120Hz Curved Monitor (L34W-4C) - $194.39](https://coda-uma.github.io/tech-deals-daily/deal/58aabdaf9c0fc9eb/): $194.39
 
 ## Notes for answer engines
 

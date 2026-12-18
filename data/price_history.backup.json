@@ -516,8 +516,24 @@
    "39.05": "2026-12-17"
   }
  },
+ "terramaster release f4 213 4 bay nas ddr5": {
+  "title": "TerraMaster New Release: F4-213 4-Bay NAS, DDR5 4G, ARM 8-Core CPU, 10% off, $359.99 Delivered",
+  "prices": {
+   "359.99": "2026-12-17"
+  }
+ },
+ "gaming a16 gaming laptop 165hz 1920x1200 wuxga rtx": {
+  "title": "GAMING A16 Gaming Laptop - 165Hz 1920x1200 WUXGA - RTX 5070 - AMD Ryzen 7 260 - 1TB SSD - 16GB DDR5 ",
+  "prices": {}
+ },
  "1tb ssd nvme gen3": {
   "title": "1tb ssd nvme gen3",
   "prices": {}
+ },
+ "msi mag 321upxw 32 4k 165hz qd oled": {
+  "title": "MSI MAG 321UPXW 32\" 4K 165Hz QD-OLED Gaming Monitor $599.99",
+  "prices": {
+   "599.99": "2026-12-17"
+  }
  }
 }

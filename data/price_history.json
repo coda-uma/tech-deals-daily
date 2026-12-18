@@ -522,18 +522,178 @@
    "359.99": "2026-12-17"
   }
  },
- "gaming a16 gaming laptop 165hz 1920x1200 wuxga rtx": {
-  "title": "GAMING A16 Gaming Laptop - 165Hz 1920x1200 WUXGA - RTX 5070 - AMD Ryzen 7 260 - 1TB SSD - 16GB DDR5 ",
-  "prices": {}
+ "msi mag 321upxw 32 4k 165hz qd oled": {
+  "title": "MSI MAG 321UPXW 32\" 4K 165Hz QD-OLED Gaming Monitor $599.99",
+  "prices": {
+   "599.99": "2026-12-17"
+  }
+ },
+ "msi stealth a18 ai 18 uhd 120hz mini": {
+  "title": "MSI Stealth A18 AI+: 18\" UHD+ 120Hz Mini-LED, RTX 5090, Ryzen AI 9 HX 370, 64GB DDR5, 2TB SSD $3749",
+  "prices": {
+   "3749.00": "2026-12-17"
+  }
+ },
+ "msi refurbished laptop modern 15 ai c1mog 275": {
+  "title": "MSI Refurbished Laptop Modern 15 H AI C1MOG-275 | Intel Core Ultra 5 125H | 15.6” FHD 60Hz IPS-Level",
+  "prices": {
+   "599.00": "2026-12-17"
+  }
+ },
+ "gigabyte a16 laptop 16 fhd 165hz ryzen 7": {
+  "title": "GIGABYTE A16 Laptop: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB RAM, 1TB SSD $1140 + Free S&H",
+  "prices": {
+   "1140.00": "2026-12-17"
+  }
+ },
+ "dell 15 3 2k touchscreen laptop intel core": {
+  "title": "$479.99 Dell 15.3\" 2K Touchscreen Laptop Intel Core 5 320 8GB RAM 256GB SSD - Celestial Blue",
+  "prices": {
+   "479.99": "2026-12-17"
+  }
+ },
+ "dell 14 laptop intel core 7 150u 16gb": {
+  "title": "$599.99 Dell 14\" Laptop Intel Core 7 150U 16GB RAM 512GB SSD",
+  "prices": {
+   "599.99": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 5800x3d cpu asus tuf gaming": {
+  "title": "[Bundle] Ryzen 7 5800X3D CPU + ASUS TUF Gaming B550-PLUS WIFI II MB + 32GB Team DDR4 RAM + 240mm AIO",
+  "prices": {
+   "615.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 5 5600x cpu asus tuf gaming": {
+  "title": "[Bundle] Ryzen 5 5600X CPU + ASUS TUF Gaming B550-PLUS WIFI II MB + 32GB Team DDR4 RAM + H&R Block 2",
+  "prices": {
+   "419.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 5 5600x cpu gigabyte b550 eagle": {
+  "title": "[Bundle] Ryzen 5 5600X CPU + Gigabyte B550 Eagle WIFI6 MB + 32GB Team DDR4 RAM + H&R Block 2026 Delu",
+  "prices": {
+   "379.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 5800x3d cpu gigabyte b550 eagle": {
+  "title": "[Bundle] Ryzen 7 5800X3D CPU + Gigabyte B550 Eagle WIFI6 MB + 240mm AIO $370 + $5.99 Shipping",
+  "prices": {
+   "580.00": "2026-12-17",
+   "370.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 5 5500f cpu asus tuf b550": {
+  "title": "[Bundle] Ryzen 5 5500F CPU + ASUS TUF B550-PLUS WIFI II MB + H&R Block Deluxe + State $170 + Free Sh",
+  "prices": {
+   "170.00": "2026-12-17"
+  }
+ },
+ "oem amd ryzen 7 7800x3d 8 core 4": {
+  "title": "OEM: AMD Ryzen 7 7800X3D | 8-Core 4.2GHz AM5 3D V-Cache CPU OEM and Bonus 2 Gram Thermal Compound $2",
+  "prices": {
+   "299.99": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 7800x3d cpu msi mag x870e": {
+  "title": "[Bundle] Ryzen 7 7800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 32GB V-Color RAM + 750W PSU $895 +",
+  "prices": {
+   "895.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 9800x3d cpu msi mag x870e": {
+  "title": "[Bundle] Ryzen 7 9800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 240mm AIO $513 + Free Shipping",
+  "prices": {
+   "513.00": "2026-12-17"
+  }
  },
  "1tb ssd nvme gen3": {
   "title": "1tb ssd nvme gen3",
   "prices": {}
  },
- "msi mag 321upxw 32 4k 165hz qd oled": {
-  "title": "MSI MAG 321UPXW 32\" 4K 165Hz QD-OLED Gaming Monitor $599.99",
+ "gamdias atx 3 1 pcie 5 1 850w": {
+  "title": "GAMDIAS ATX 3.1 & PCIe 5.1 850W Bronze PSU, 850W Gaming Power Supply, 80+ Bronze ATX Gold 12V Power ",
   "prices": {
-   "599.99": "2026-12-17"
+   "35.00": "2026-12-17"
+  }
+ },
+ "sword of sea pc game": {
+  "title": "Sword of the Sea (PC Game) $17.99",
+  "prices": {
+   "17.99": "2026-12-17"
+  }
+ },
+ "bundle ryzen 9 9950x3d cpu asus rog strix": {
+  "title": "[Bundle] Ryzen 9 9950X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $799 + Free Shippin",
+  "prices": {
+   "799.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 9 9950x3d2 cpu asus rog strix": {
+  "title": "[Bundle] Ryzen 9 9950X3D2 CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $989 + Free Shippi",
+  "prices": {
+   "989.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 7800x3d cpu gigabyte b650m aorus": {
+  "title": "[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M AORUS ELITE AX ICE MB + 750W PSU $410 + Free Shipping",
+  "prices": {
+   "410.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 7800x3d cpu gigabyte b650m k": {
+  "title": "[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M K MB + 750W PSU $370 + Free Shipping",
+  "prices": {
+   "370.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 9800x3d cpu asus tuf x870e": {
+  "title": "[Bundle] Ryzen 7 9800X3D CPU + ASUS TUF X870E-PLUS WIFI7 MB + 240mm AIO $559 + Free Shipping",
+  "prices": {
+   "559.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 9800x3d cpu gigabyte b850 aorus": {
+  "title": "[Bundle] Ryzen 7 9800X3D CPU + Gigabyte B850 AORUS ELITE WIFI7 ICE MB + 240mm AIO $499 + Free Shippi",
+  "prices": {
+   "499.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 9800x3d cpu asus rog strix": {
+  "title": "[Bundle] Ryzen 7 9800X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $659 + Free Shippin",
+  "prices": {
+   "659.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 9800x3d cpu gigabyte x870 aorus": {
+  "title": "[Bundle] Ryzen 7 9800X3D CPU + Gigabyte X870 AORUS ELITE WIFI7 MB + 240mm AIO $519 + Free Shipping",
+  "prices": {
+   "529.00": "2026-12-17",
+   "519.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 5 9600x cpu asus tuf b850m": {
+  "title": "[Bundle] Ryzen 5 9600X CPU + ASUS TUF B850M-E WiFi MB + 750W PSU $275 + Free Shipping",
+  "prices": {
+   "275.00": "2026-12-17"
+  }
+ },
+ "lenovo ultrawide 34 3440 x 1440 qhd va": {
+  "title": "Lenovo Ultrawide 34\" 3440 x 1440 QHD VA 120Hz Curved Monitor (L34W-4C) - $194.39",
+  "prices": {
+   "194.39": "2026-12-17"
+  }
+ },
+ "amz 34 alienware aw3425dw 240hz 3440x1440 ultrawide qd": {
+  "title": "$560 AMZ 34\" Alienware AW3425DW 240Hz 3440x1440 Ultrawide QD-OLED Curved Gaming Monitor",
+  "prices": {
+   "560.00": "2026-12-17"
+  }
+ },
+ "34 z edge 3440x1440 uwqhd 165hz curved va": {
+  "title": "34\" Z-Edge 3440x1440 UWQHD 165Hz Curved VA Gaming Monitor $189.99 + Free Shipping",
+  "prices": {
+   "189.99": "2026-12-17"
   }
  }
 }
