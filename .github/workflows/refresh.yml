@@ -35,10 +35,23 @@ jobs:
           # Optional tip jar link (public repo Variables).
           SUPPORT_URL: ${{ vars.SUPPORT_URL }}
           SUPPORT_LABEL: ${{ vars.SUPPORT_LABEL }}
+          # Optional "get deal alerts" channel link shown in footers (public repo Variables).
+          ALERTS_URL: ${{ vars.ALERTS_URL }}
+          ALERTS_LABEL: ${{ vars.ALERTS_LABEL }}
         run: |
           python fetch_deals.py
           python build_pages.py
           python build_pages.py --check
+
+      - name: Post new deals to alert channels
+        env:
+          # Public site URL for deal-page links (repo Variable).
+          DEALSIGNAL_BASE_URL: ${{ vars.DEALSIGNAL_BASE_URL }}
+          # Optional alert channels (repo Secrets; unset ones are skipped).
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python publish_alerts.py
 
       - name: Commit updated data and generated pages
         run: |

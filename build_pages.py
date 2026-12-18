@@ -13,6 +13,7 @@ Environment (all optional, public values):
     DEALSIGNAL_BASE_URL   canonical site URL (default GitHub Pages URL)
     DEALSIGNAL_GOATCOUNTER  GoatCounter site code (e.g. dealsignal)
     SUPPORT_URL / SUPPORT_LABEL  optional tip-jar link
+ALERTS_URL / ALERTS_LABEL    optional "get deal alerts" channel link
 
 Usage:
     py build_pages.py
@@ -96,6 +97,17 @@ def support_link() -> str:
     return (
         f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer" '
         f'data-track="support" data-label="tip_jar">{esc(label)}</a>'
+    )
+
+
+def alerts_link() -> str:
+    url = os.environ.get("ALERTS_URL", "").strip()
+    if not re.match(r"^https?://", url):
+        return ""
+    label = os.environ.get("ALERTS_LABEL", "").strip() or "Get instant deal alerts"
+    return (
+        f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer" '
+        f'data-track="internal" data-label="alerts">{esc(label)}</a>'
     )
 
 
@@ -314,6 +326,8 @@ def footer_html(page: str) -> str:
     home = f"{base}?utm_source=dealsignal&utm_medium=footer&utm_campaign={page}"
     support = support_link()
     support_li = f"<li>{support}</li>" if support else ""
+    alerts = alerts_link()
+    alerts_li = f"<li>{alerts}</li>" if alerts else ""
     year = dt.datetime.now(dt.timezone.utc).year
     return f"""<footer><div class="wrap">
   <p><b>What is {BRAND}?</b> An independent roundup of PC hardware deals — RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops — collected from public deal feeds and refreshed every 6 hours. Links go to the deal post and retailer; prices and availability can change.</p>
@@ -323,6 +337,7 @@ def footer_html(page: str) -> str:
     <li><a href="{esc(base)}disclosure/">Affiliate disclosure</a></li>
     <li><a href="{esc(base)}privacy/">Privacy</a></li>
     <li><a href="{esc(base)}contact/">Contact</a></li>
+    {alerts_li}
     {support_li}
   </ul>
   <p style="margin:10px 0 0">© {year} {BRAND}</p>
@@ -643,9 +658,11 @@ def sync_index(deals: list[dict]) -> bool:
     pattern = re.compile(re.escape(HEAD_START) + r".*?" + re.escape(HEAD_END), re.S)
     out = pattern.sub(lambda _m: f"{HEAD_START}\n{block}\n{HEAD_END}", src, count=1)
     support = support_link()
+    alerts = alerts_link()
+    alerts_html = f"<li>{alerts}</li>" if alerts else ""
     if SUPPORT_START in out and SUPPORT_END in out:
         sp = re.compile(re.escape(SUPPORT_START) + r".*?" + re.escape(SUPPORT_END), re.S)
-        out = sp.sub(lambda _m: f"{SUPPORT_START}{support}{SUPPORT_END}", out, count=1)
+        out = sp.sub(lambda _m: f"{SUPPORT_START}{alerts_html}{support}{SUPPORT_END}", out, count=1)
     if out != src:
         return write_text(INDEX_FILE, out)
     return False

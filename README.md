@@ -34,6 +34,8 @@ The home page fetches `data.json` with caching disabled, so re-running `fetch_de
 | `feed.json`, `llms.txt` | Machine-readable feed and answer-engine summary. |
 | `sitemap.xml`, `robots.txt`, `.nojekyll` | GitHub Pages SEO/static files. |
 | `data/seen.json`, `data/price_history.json` | First-seen dedupe index and 60-day price history. |
+| `publish_alerts.py` | Posts new qualifying deals to Telegram and/or Discord (once per deal; state in `data/alerts_sent.json`). |
+| `data/alerts_sent.json` | Delivery ledger for alert posts (auto-created after the first successful post). |
 | `.env.example` | Public build variables (copy to `.env` for local runs or set as repo Variables). |
 | `.github/workflows/refresh.yml` | 6-hour scheduled refresh + commit of data and generated pages. |
 
@@ -63,6 +65,19 @@ Set under **Settings → Secrets and variables → Actions → Variables** (all 
 | `DEALSIGNAL_BASE_URL` | Canonical site URL for meta tags, feed, sitemap, deal pages. Defaults to the GitHub Pages URL. |
 | `DEALSIGNAL_GOATCOUNTER` | GoatCounter site code (e.g. `dealsignal`); injects cookieless aggregate analytics into hub + deal pages. |
 | `SUPPORT_URL` / `SUPPORT_LABEL` | Optional support/tip-jar link in footers (tracks `support_click`). |
+| `ALERTS_URL` / `ALERTS_LABEL` | Optional "get deal alerts" link in footers (e.g. a Telegram or Discord invite URL). |
+
+### Alert channels (optional, repo Secrets)
+
+`publish_alerts.py` runs after each 6-hour refresh and posts newly seen deals that are worth flagging: every kept PC/laptop deal (already upgrade-filtered), plus any deal with estimated savings >= $15 or >= 10%. Each deal posts once (state: `data/alerts_sent.json`); at most 4 per run. If no channel is configured the step exits cleanly.
+
+| Secret | What it is |
+| --- | --- |
+| `TELEGRAM_BOT_TOKEN` | Bot token from @BotFather. |
+| `TELEGRAM_CHAT_ID` | Target channel/group id (e.g. `-1001234567890`). Add the bot as a channel admin. |
+| `DISCORD_WEBHOOK_URL` | Channel webhook URL (Server Settings -> Integrations -> Webhooks). |
+
+Optional tuning (repo Variables): `ALERTS_MIN_SAVINGS` (default 15), `ALERTS_MIN_PCT` (default 10), `ALERTS_MAX_PER_RUN` (default 4). Dry-run locally with `py -3.12 publish_alerts.py --dry-run`.
 
 ## Data sources and limits
 
