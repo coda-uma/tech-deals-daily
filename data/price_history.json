@@ -540,6 +540,24 @@
    "599.00": "2026-12-17"
   }
  },
+ "oem amd ryzen 7 7800x3d 8 core 4": {
+  "title": "OEM: AMD Ryzen 7 7800X3D | 8-Core 4.2GHz AM5 3D V-Cache CPU OEM and Bonus 2 Gram Thermal Compound $2",
+  "prices": {
+   "299.99": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 7800x3d cpu msi mag x870e": {
+  "title": "[Bundle] Ryzen 7 7800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 32GB V-Color RAM + 750W PSU $895 +",
+  "prices": {
+   "895.00": "2026-12-17"
+  }
+ },
+ "bundle ryzen 7 9800x3d cpu msi mag x870e": {
+  "title": "[Bundle] Ryzen 7 9800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 240mm AIO $513 + Free Shipping",
+  "prices": {
+   "513.00": "2026-12-17"
+  }
+ },
  "gigabyte a16 laptop 16 fhd 165hz ryzen 7": {
   "title": "GIGABYTE A16 Laptop: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB RAM, 1TB SSD $1140 + Free S&H",
   "prices": {
@@ -557,6 +575,10 @@
   "prices": {
    "599.99": "2026-12-17"
   }
+ },
+ "1tb ssd nvme gen3": {
+  "title": "1tb ssd nvme gen3",
+  "prices": {}
  },
  "bundle ryzen 7 5800x3d cpu asus tuf gaming": {
   "title": "[Bundle] Ryzen 7 5800X3D CPU + ASUS TUF Gaming B550-PLUS WIFI II MB + 32GB Team DDR4 RAM + 240mm AIO",
@@ -589,28 +611,6 @@
    "170.00": "2026-12-17"
   }
  },
- "oem amd ryzen 7 7800x3d 8 core 4": {
-  "title": "OEM: AMD Ryzen 7 7800X3D | 8-Core 4.2GHz AM5 3D V-Cache CPU OEM and Bonus 2 Gram Thermal Compound $2",
-  "prices": {
-   "299.99": "2026-12-17"
-  }
- },
- "bundle ryzen 7 7800x3d cpu msi mag x870e": {
-  "title": "[Bundle] Ryzen 7 7800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 32GB V-Color RAM + 750W PSU $895 +",
-  "prices": {
-   "895.00": "2026-12-17"
-  }
- },
- "bundle ryzen 7 9800x3d cpu msi mag x870e": {
-  "title": "[Bundle] Ryzen 7 9800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 240mm AIO $513 + Free Shipping",
-  "prices": {
-   "513.00": "2026-12-17"
-  }
- },
- "1tb ssd nvme gen3": {
-  "title": "1tb ssd nvme gen3",
-  "prices": {}
- },
  "gamdias atx 3 1 pcie 5 1 850w": {
   "title": "GAMDIAS ATX 3.1 & PCIe 5.1 850W Bronze PSU, 850W Gaming Power Supply, 80+ Bronze ATX Gold 12V Power ",
   "prices": {
@@ -621,6 +621,24 @@
   "title": "Sword of the Sea (PC Game) $17.99",
   "prices": {
    "17.99": "2026-12-17"
+  }
+ },
+ "lenovo ultrawide 34 3440 x 1440 qhd va": {
+  "title": "Lenovo Ultrawide 34\" 3440 x 1440 QHD VA 120Hz Curved Monitor (L34W-4C) - $194.39",
+  "prices": {
+   "194.39": "2026-12-17"
+  }
+ },
+ "amz 34 alienware aw3425dw 240hz 3440x1440 ultrawide qd": {
+  "title": "$560 AMZ 34\" Alienware AW3425DW 240Hz 3440x1440 Ultrawide QD-OLED Curved Gaming Monitor",
+  "prices": {
+   "560.00": "2026-12-17"
+  }
+ },
+ "34 z edge 3440x1440 uwqhd 165hz curved va": {
+  "title": "34\" Z-Edge 3440x1440 UWQHD 165Hz Curved VA Gaming Monitor $189.99 + Free Shipping",
+  "prices": {
+   "189.99": "2026-12-17"
   }
  },
  "bundle ryzen 9 9950x3d cpu asus rog strix": {
@@ -676,24 +694,6 @@
   "title": "[Bundle] Ryzen 5 9600X CPU + ASUS TUF B850M-E WiFi MB + 750W PSU $275 + Free Shipping",
   "prices": {
    "275.00": "2026-12-17"
-  }
- },
- "lenovo ultrawide 34 3440 x 1440 qhd va": {
-  "title": "Lenovo Ultrawide 34\" 3440 x 1440 QHD VA 120Hz Curved Monitor (L34W-4C) - $194.39",
-  "prices": {
-   "194.39": "2026-12-17"
-  }
- },
- "amz 34 alienware aw3425dw 240hz 3440x1440 ultrawide qd": {
-  "title": "$560 AMZ 34\" Alienware AW3425DW 240Hz 3440x1440 Ultrawide QD-OLED Curved Gaming Monitor",
-  "prices": {
-   "560.00": "2026-12-17"
-  }
- },
- "34 z edge 3440x1440 uwqhd 165hz curved va": {
-  "title": "34\" Z-Edge 3440x1440 UWQHD 165Hz Curved VA Gaming Monitor $189.99 + Free Shipping",
-  "prices": {
-   "189.99": "2026-12-17"
   }
  }
 }

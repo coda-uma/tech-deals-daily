@@ -68,9 +68,9 @@ CATEGORY_LABELS = {
 FAVICON = (
     "data:image/svg+xml,"
     "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E"
-    "%3Crect width='64' height='64' rx='14' fill='%230c0d10'/%3E"
-    "%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='34' "
-    "font-weight='800' fill='%23eceef2' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E"
+    "%3Crect width='64' height='64' rx='15' fill='%238ce8b2'/%3E"
+    "%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='36' "
+    "font-weight='800' fill='%2306130b' text-anchor='middle'%3ED%3C/text%3E%3C/svg%3E"
 )
 
 
@@ -204,55 +204,67 @@ def money(value) -> str:
 
 
 CSS = """
-:root{color-scheme:dark;--bg:#0c0d10;--surface:#14161b;--surface2:#1a1d24;--line:#23262e;--line2:#30343f;--txt:#eceef2;--dim:#9aa1ae;--muted:#6b7280;--accent:#8ab4f8;--save:#5fd39a}
+:root{color-scheme:dark;--bg:#080a0d;--surface:#11161d;--surface2:#161c25;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.16);--txt:#f3f6fa;--dim:#a8b2c2;--muted:#778294;--accent:#8ce8b2;--accent-2:#ffbf69;--save:#84e6b0;--font:ui-sans-serif,system-ui,"Segoe UI Variable Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--bg);color:var(--txt);font:14.5px/1.55 ui-sans-serif,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--txt);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased;background:radial-gradient(1000px 560px at 12% -8%,rgba(126,226,173,.12),transparent 62%),radial-gradient(800px 480px at 92% 0%,rgba(255,170,90,.09),transparent 60%),var(--bg)}
 a{color:inherit}
-.wrap{max-width:980px;margin:0 auto;padding:0 24px}
-.top{padding:22px 0;border-bottom:1px solid var(--line)}
-.top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:18px;letter-spacing:-.01em;text-decoration:none}
-.brand span{color:var(--accent)}
-.tag{color:var(--muted);font-size:12px;line-height:1.5;text-align:right}
-.deal{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:26px;margin:34px 0 10px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
-.media img{width:100%;height:auto;max-height:320px;object-fit:contain;background:#f3f4f6;border-radius:10px;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.top{position:relative;padding:22px 0;border-bottom:1px solid var(--line);background:rgba(8,10,13,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:800;font-size:19px;letter-spacing:-.03em;text-decoration:none;color:var(--txt)}
+.mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;background:linear-gradient(135deg,#b3f6cf,#5fd898);color:#06130b;font-weight:850;font-size:16px;box-shadow:0 8px 22px -10px rgba(124,232,176,.55)}
+.brand .sig{color:var(--accent)}
+.tag{color:var(--muted);font-size:12px;line-height:1.55;text-align:right}
+.deal{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:34px;margin:40px 0 10px;background:linear-gradient(165deg,var(--surface2),var(--surface) 68%);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 28px 70px -42px rgba(0,0,0,.95)}
+.media{position:relative;align-self:start;border-radius:18px;overflow:hidden;background:linear-gradient(155deg,#fbfcfd 0%,#eef2f6 55%,#e4eaf1 100%)}
+.media img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;padding:24px;display:block;mix-blend-mode:multiply}
 .media:empty{display:none}
-.deal:has(.media:empty){grid-template-columns:1fr}
-.kicker-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
-.kicker{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
-.badge{font-size:11.5px;font-weight:700;color:var(--save);background:rgba(95,211,154,.12);border-radius:6px;padding:3px 7px}
-h1{margin:0 0 12px;font-size:24px;line-height:1.3;letter-spacing:-.015em}
-.price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:10px 0 14px}
-.price{font-size:28px;font-weight:750;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.deal:has(.media:empty){grid-template-columns:1fr;max-width:780px;margin-left:auto;margin-right:auto}
+.kicker-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.kicker{font-size:10.5px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:7px;padding:4px 8px;line-height:1.2}
+.badge{font-size:10.5px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:rgba(140,232,178,.1);border:1px solid rgba(140,232,178,.18);border-radius:7px;padding:4px 8px;line-height:1.2}
+h1{margin:0 0 16px;font-size:clamp(1.4rem,2.5vw,1.85rem);line-height:1.24;letter-spacing:-.03em;font-weight:800}
+.price-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.price{font-size:40px;font-weight:820;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
 .was{color:var(--muted);font-size:13px;text-decoration:line-through;font-variant-numeric:tabular-nums}
-.save{color:var(--save);font-size:14px;font-weight:650;font-variant-numeric:tabular-nums}
-.cta{display:inline-flex;align-items:center;gap:8px;background:var(--txt);color:#0c0d10;text-decoration:none;font-weight:700;font-size:14px;border-radius:9px;padding:11px 16px;margin-top:4px}
-.cta:hover{opacity:.9}
-.cta-note{color:var(--muted);font-size:12px;margin:8px 0 0}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:18px 0 0;padding-top:14px;border-top:1px solid var(--line)}
-.facts div{display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.save{color:#062115;background:linear-gradient(135deg,#a5f3c6,#6fe0a4);font-size:12.5px;font-weight:750;border-radius:999px;padding:6px 11px;font-variant-numeric:tabular-nums;box-shadow:0 10px 22px -12px rgba(111,224,164,.55)}
+.cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#aef5cb,#72e2a7);color:#06130b;text-decoration:none;font-weight:750;font-size:14px;border-radius:12px;padding:13px 18px;box-shadow:0 14px 30px -16px rgba(114,226,167,.65);transition:transform .15s,filter .15s}
+.cta:hover{transform:translateY(-1px);filter:brightness(1.05)}
+.cta-note{color:var(--muted);font-size:12px;margin:10px 0 0;line-height:1.6}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin:22px 0 0;padding-top:6px;border-top:1px solid var(--line)}
+.facts div{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)}
 .fk{color:var(--muted);margin:0}
-.fv{text-align:right;font-weight:550}
-.trust{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
-.trust li{color:var(--dim);font-size:12.5px;line-height:1.5;padding-left:16px;position:relative}
-.trust li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--save)}
-.more{display:inline-block;margin-top:16px;color:var(--accent);font-size:13px;font-weight:600;text-decoration:none}
-.simple{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;margin:30px 0 10px;line-height:1.7}
-.simple h1{margin-bottom:14px}
-.simple h2{font-size:15px;margin:22px 0 8px}
+.fv{text-align:right;font-weight:600;color:var(--txt)}
+.trust{list-style:none;padding:14px 16px;margin:20px 0 0;display:grid;gap:9px;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:14px}
+.trust li{color:var(--dim);font-size:12.5px;line-height:1.55;padding-left:16px;position:relative}
+.trust li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.trust a{color:var(--accent)}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:18px;color:var(--accent);font-size:13.5px;font-weight:650;text-decoration:none}
+.more:hover{text-decoration:underline}
+.simple{background:linear-gradient(165deg,var(--surface2),var(--surface) 68%);border:1px solid var(--line);border-radius:24px;padding:34px;margin:40px 0 10px;line-height:1.75;box-shadow:0 28px 70px -42px rgba(0,0,0,.95)}
+.simple h1{margin-bottom:16px;font-size:clamp(1.6rem,3vw,2rem)}
+.simple h2{font-size:15px;margin:26px 0 8px;letter-spacing:-.01em}
 .simple p,.simple li{color:var(--dim);font-size:14px}
 .simple ul{padding-left:20px}
 .simple a,.more{color:var(--accent)}
-.apart{display:inline-block;margin-top:14px;color:var(--accent);font-size:13px;text-decoration:none}
-footer{border-top:1px solid var(--line);margin-top:34px;padding:24px 0 40px;color:var(--muted);font-size:12px;line-height:1.75}
-footer a{color:var(--dim)}
-.foot-links{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;padding:0;margin:10px 0 0}
-.alerts-cta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:16px 0 0;padding:12px 14px;border:1px solid rgba(138,180,248,.35);background:rgba(138,180,248,.08);border-radius:12px}
-.alerts-cta .ac-text{font-size:13px;color:var(--dim);line-height:1.5}
+.simple code{color:var(--txt);background:rgba(255,255,255,.06);border-radius:5px;padding:1px 5px;font-size:12.5px}
+.apart{display:inline-flex;align-items:center;gap:6px;margin-top:16px;color:var(--accent);font-size:13.5px;font-weight:650;text-decoration:none}
+.apart:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 36px;color:var(--muted);font-size:12.5px;line-height:1.7;background:rgba(6,8,11,.5)}
+footer p{margin:0 0 8px;max-width:860px}
+footer b{color:var(--txt)}
+footer a{color:var(--dim);text-decoration:none}
+footer a:hover{color:var(--txt)}
+.foot-links{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding:0;margin:14px 0 0}
+.foot-copy{margin:14px 0 0!important;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted)}
+.alerts-cta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between;margin:18px 0 0;padding:14px 16px;border:1px solid rgba(140,232,178,.25);background:linear-gradient(135deg,rgba(140,232,178,.1),rgba(140,232,178,.04));border-radius:14px}
+.alerts-cta .ac-text{font-size:13px;color:var(--dim);line-height:1.55}
 .alerts-cta .ac-text b{color:var(--txt);font-weight:650}
-.alerts-cta .ac-btn{flex:0 0 auto;display:inline-block;padding:9px 14px;border-radius:9px;background:var(--accent);color:#0c0d10;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap}
-.alerts-cta .ac-btn:hover{filter:brightness(1.08)}
-@media (max-width:760px){.deal{grid-template-columns:1fr;padding:16px}.wrap{padding:0 18px}.facts{grid-template-columns:1fr}.tag{text-align:left}h1{font-size:20px}}
+.alerts-cta .ac-btn{flex:0 0 auto;display:inline-block;padding:10px 15px;border-radius:10px;background:linear-gradient(135deg,#aef5cb,#72e2a7);color:#06130b;font-weight:750;font-size:13px;text-decoration:none;white-space:nowrap}
+.alerts-cta .ac-btn:hover{filter:brightness(1.06)}
+@media (max-width:820px){.deal{grid-template-columns:1fr;padding:18px;gap:22px}.wrap{padding:0 18px}.facts{grid-template-columns:1fr}.tag{text-align:left}.simple{padding:24px;margin-top:28px}.price{font-size:34px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 """
 
 TRACK_JS = r"""
@@ -328,7 +340,7 @@ def head_html(title: str, desc: str, canonical: str, og_title: str, og_image: st
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0c0d10">
+<meta name="theme-color" content="#080a0d">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(canonical)}">
@@ -359,7 +371,7 @@ def footer_html(page: str) -> str:
     year = dt.datetime.now(dt.timezone.utc).year
     return f"""<footer><div class="wrap">
   <p><b>What is {BRAND}?</b> An independent roundup of PC hardware deals — RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops — collected from public deal feeds and refreshed every 6 hours. Links go to the deal post and retailer; prices and availability can change.</p>
-  <p style="margin:6px 0 0">Some outbound links may be affiliate links; if you buy through them we may earn a commission at no extra cost to you. {BRAND} is not affiliated with Slickdeals, Amazon, Newegg, Best Buy, or any retailer listed.</p>
+  <p>Some outbound links may be affiliate links; if you buy through them we may earn a commission at no extra cost to you. {BRAND} is not affiliated with Slickdeals, Amazon, Newegg, Best Buy, or any retailer listed.</p>
   <ul class="foot-links">
     <li><a href="{esc(home)}" data-track="internal" data-label="all_deals">All live deals</a></li>
     <li><a href="{esc(base)}disclosure/">Affiliate disclosure</a></li>
@@ -368,7 +380,7 @@ def footer_html(page: str) -> str:
     {alerts_li}
     {support_li}
   </ul>
-  <p style="margin:10px 0 0">© {year} {BRAND}</p>
+  <p class="foot-copy">© {year} {BRAND}</p>
 </div></footer>"""
 
 
@@ -436,7 +448,7 @@ def render_deal_page(deal: dict, slug: str, updated_at: str) -> str:
     return f"""{head_html(f"{title} — {price + ' | ' if price else ''}{BRAND}", desc, canonical, og_title, og_image, f"{title} deal on {BRAND}", jsonld=jsonld)}
 <body>
 <header class="top"><div class="wrap top-in">
-  <a class="brand" href="{esc(home)}" data-track="internal" data-label="brand">Deal<span>Signal</span></a>
+  <a class="brand" href="{esc(home)}" data-track="internal" data-label="brand"><span class="mark" aria-hidden="true">D</span>Deal<span class="sig">Signal</span></a>
   <span class="tag">PC hardware deals · RAM · GPU · CPU · SSD · Monitors<br>Checked every 6 hours</span>
 </div></header>
 <main class="wrap">
@@ -478,7 +490,7 @@ def render_simple_page(slug: str, title: str, body_html: str) -> str:
     return f"""{head_html(f"{title} — {BRAND}", desc, canonical, f"{title} — {BRAND}", f"{base}og-image.svg", BRAND)}
 <body>
 <header class="top"><div class="wrap top-in">
-  <a class="brand" href="{esc(home)}" data-track="internal" data-label="brand">Deal<span>Signal</span></a>
+  <a class="brand" href="{esc(home)}" data-track="internal" data-label="brand"><span class="mark" aria-hidden="true">D</span>Deal<span class="sig">Signal</span></a>
   <span class="tag">PC hardware deals · RAM · GPU · CPU · SSD · Monitors<br>Checked every 6 hours</span>
 </div></header>
 <main class="wrap">
@@ -659,19 +671,20 @@ def hub_head_block(deals: list[dict]) -> str:
     base = site_slash()
     desc = (
         "Live PC hardware deals — RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops. "
-        "Filtered from public deal feeds and checked every 6 hours."
+        "Ranked by Deal Heat and refreshed every 6 hours."
     )
+    title = f"{BRAND} — Daily PC Deals, Ranked by Heat"
     jsonld = build_itemlist(deals)
     return "\n".join([
         f'<link rel="canonical" href="{esc(base)}">',
         f'<meta property="og:type" content="website">',
         f'<meta property="og:site_name" content="{esc(BRAND)}">',
-        f'<meta property="og:title" content="{esc(BRAND)} — Daily PC Deals">',
+        f'<meta property="og:title" content="{esc(title)}">',
         f'<meta property="og:description" content="{esc(desc)}">',
         f'<meta property="og:url" content="{esc(base)}">',
         f'<meta property="og:image" content="{esc(base)}og-image.svg">',
         f'<meta name="twitter:card" content="summary_large_image">',
-        f'<meta name="twitter:title" content="{esc(BRAND)} — Daily PC Deals">',
+        f'<meta name="twitter:title" content="{esc(title)}">',
         f'<meta name="twitter:description" content="{esc(desc)}">',
         f'<meta name="twitter:image" content="{esc(base)}og-image.svg">',
         goatcounter_html().lstrip("\n"),

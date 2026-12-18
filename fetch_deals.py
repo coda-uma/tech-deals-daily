@@ -701,8 +701,10 @@ def main() -> int:
             d["savings"] = save
             d["savings_pct"] = round(save / avg * 100)
 
-    # 4b) PCs & Laptops: keep only clear upgrades over the current build at a
-    #     don't-skip price (see config.json + pc_verdict()).
+    # 4b) PCs & Laptops: score every PC against the personal build in
+    #     config.json (pc_verdict()). All PCs stay in the public deals list;
+    #     rejected ones are ALSO copied to filtered_pcs with a reason so the
+    #     hub can hide them only in the owner's personal view.
     cfg = load_config()
     pc_kept, pc_dropped, pc_reasons = 0, 0, {}
     filtered_pcs: list[dict] = []
@@ -715,10 +717,9 @@ def main() -> int:
             pc_dropped += 1
             key = "over price cap" if " over $" in reason else re.sub(r"\d+GB|\d+", "", reason).strip()
             pc_reasons[key] = pc_reasons.get(key, 0) + 1
-            # Keep rejected PCs viewable (not counted as upgrade deals).
-            d["pc_reject"] = reason
-            filtered_pcs.append(d)
-            del deals[did]
+            rejected = dict(d)
+            rejected["pc_reject"] = reason
+            filtered_pcs.append(rejected)
     filtered_pcs.sort(key=lambda d: (-d["savings"], d["title"].lower()))
 
     # 5) Build snapshot.
@@ -780,8 +781,8 @@ def main() -> int:
         f"{snapshot['total']} tracked in the last {MAX_AGE_HOURS}h. "
         f"Est. savings vs avg: ${snapshot['total_savings']:,.0f} across {snapshot['savings_count']} deal(s)._",
         "",
-        f"_PCs & Laptops: only builds clearly better than {snapshot['pc_filter']['build']} at don't-skip prices "
-        f"({pc_kept} kept, {pc_dropped} dropped today)._",
+        f"_Personal PC upgrade filter: builds must beat {snapshot['pc_filter']['build']} at don't-skip prices "
+        f"({pc_kept} kept, {pc_dropped} filtered out today; owner view only)._",
         "",
     ]
     for cat in CATEGORY_ORDER:
@@ -801,7 +802,7 @@ def main() -> int:
         lines += ["## PCs & Laptops (0)", "",
                   "_No PC/laptop deal today beats the current build at a price worth jumping on._", ""]
     if filtered_pcs:
-        lines += [f"### Filtered PCs & Laptops — below upgrade bar ({len(filtered_pcs)})", ""]
+        lines += [f"### Personal filter — PCs & Laptops below upgrade bar ({len(filtered_pcs)})", ""]
         for d in filtered_pcs[:10]:
             bits = " / ".join(b for b in (d["price"], d["pc_reject"]) if b)
             lines.append(f"- [{d['title']}]({d['url']}) - {bits}")

@@ -3,6 +3,7 @@
 
 Runs after fetch_deals.py + build_pages.py in the 6-hour refresh workflow.
 Each deal is posted at most once; delivery state lives in data/alerts_sent.json.
+PCs/laptops rejected by the personal upgrade filter are never alerted.
 
 Environment (all optional - any unset channel is skipped):
   TELEGRAM_BOT_TOKEN   Bot API token from @BotFather (secret)
@@ -89,7 +90,7 @@ def qualifies(deal: dict, min_savings: float, min_pct: float) -> bool:
     if not deal.get("title") or not deal.get("url") or not deal.get("id"):
         return False
     if deal.get("category") == "pcs":
-        # PCs/laptops in `deals` already passed the upgrade + price-cap filter.
+        # Kept PCs/laptops qualify; rejected ones are skipped via filtered_pcs.
         return True
     try:
         savings = float(deal.get("savings") or 0)
@@ -192,12 +193,14 @@ def discord_sender():
 
 
 def pick_candidates(deals: list[dict], sent: dict, first_run: bool,
-                    min_savings: float, min_pct: float, limit: int) -> list[dict]:
+                    min_savings: float, min_pct: float, limit: int,
+                    filtered_ids: set[str] | None = None) -> list[dict]:
+    filtered_ids = filtered_ids or set()
     pool = []
     for deal in deals:
         if not isinstance(deal, dict):
             continue
-        if deal.get("id") in sent:
+        if deal.get("id") in sent or deal.get("id") in filtered_ids:
             continue
         if first_run and not deal.get("is_new"):
             continue
@@ -263,7 +266,12 @@ def main() -> int:
     min_savings = env_float("ALERTS_MIN_SAVINGS", MIN_SAVINGS_DEFAULT)
     min_pct = env_float("ALERTS_MIN_PCT", MIN_PCT_DEFAULT)
     limit = env_int("ALERTS_MAX_PER_RUN", MAX_PER_RUN_DEFAULT)
-    candidates = pick_candidates(deals, sent, first_run, min_savings, min_pct, limit)
+    filtered = data.get("filtered_pcs") if isinstance(data, dict) else None
+    filtered_ids = {
+        str(d.get("id")) for d in (filtered or [])
+        if isinstance(d, dict) and d.get("id")
+    }
+    candidates = pick_candidates(deals, sent, first_run, min_savings, min_pct, limit, filtered_ids)
 
     if not candidates:
         log("No new qualifying deals.")

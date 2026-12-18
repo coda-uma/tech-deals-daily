@@ -1,9 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#0c0d10"/>
-  <rect x="72" y="72" width="72" height="72" rx="16" fill="#eceef2"/>
-  <text x="108" y="124" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#0c0d10" text-anchor="middle">D</text>
-  <text x="168" y="124" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" fill="#eceef2">Deal<tspan fill="#8ab4f8">Signal</tspan></text>
-  <text x="72" y="300" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" fill="#eceef2">Daily PC hardware deals</text>
-  <text x="72" y="380" font-family="Arial, Helvetica, sans-serif" font-size="36" fill="#9aa1ae">RAM · GPU · CPU · SSD · Monitors · Prebuilt PCs</text>
-  <text x="72" y="540" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#5fd39a">Refreshed every 6 hours</text>
+  <defs>
+    <radialGradient id="glow-green" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 20) rotate(38) scale(660 420)">
+      <stop offset="0" stop-color="#8ce8b2" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#8ce8b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-warm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1110 70) rotate(140) scale(560 360)">
+      <stop offset="0" stop-color="#ffae5c" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffae5c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b3f6cf"/>
+      <stop offset="1" stop-color="#5fd898"/>
+    </linearGradient>
+    <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a9f5c8"/>
+      <stop offset="1" stop-color="#ffd48a"/>
+    </linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#080a0d"/>
+  <rect width="1200" height="630" fill="url(#glow-green)"/>
+  <rect width="1200" height="630" fill="url(#glow-warm)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <rect x="72" y="62" width="64" height="64" rx="18" fill="url(#mark)"/>
+  <text x="104" y="107" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800" fill="#06130b" text-anchor="middle">D</text>
+  <text x="156" y="108" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#f3f6fa">Deal<tspan fill="#8ce8b2">Signal</tspan></text>
+
+  <rect x="72" y="192" width="292" height="44" rx="22" fill="#8ce8b2" fill-opacity=".08" stroke="#8ce8b2" stroke-opacity=".25"/>
+  <circle cx="98" cy="214" r="5" fill="#8ce8b2"/>
+  <text x="114" y="220" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#8ce8b2">RANKED BY DEAL HEAT</text>
+
+  <text x="72" y="320" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="-2.5" fill="#f3f6fa">The most tempting PC deals,</text>
+  <text x="72" y="398" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing="-2.5" fill="url(#headline)">ranked first.</text>
+  <text x="72" y="466" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#a8b2c2">RAM · GPU · CPU · SSD · Monitors · Prebuilt PCs</text>
+
+  <circle cx="84" cy="548" r="6" fill="#8ce8b2"/>
+  <text x="102" y="555" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#a8b2c2">Checked every 6 hours</text>
+  <text x="1128" y="555" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#778294" text-anchor="end">coda-uma.github.io/tech-deals-daily</text>
 </svg>
