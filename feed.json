@@ -1,27 +1,153 @@
 {
   "name": "Deal Signal",
   "url": "https://coda-uma.github.io/tech-deals-daily/",
-  "updatedAt": "2026-12-17T23:54:30-05:00",
+  "updatedAt": "2026-12-18T01:31:10-05:00",
   "checkedEveryHours": 6,
   "currency": "USD",
   "disclaimer": "Prices and availability can change; the retailer page is always the final word. Some outbound links may be affiliate links. Savings are estimates.",
   "deals": [
     {
-      "id": "f366f0a49f7852d6",
-      "title": "HP OmniBook 3 Core 5 16\" Laptop $429.99",
+      "id": "8ed025be8637a631",
+      "title": "MSI Refurbished Laptop Modern 15 H AI C1MOG-275 | Intel Core Ultra 5 125H | 15.6” FHD 60Hz IPS-Level | Intel Arc™ Graphics | 32GB (16GBx2) DDR5 1TB NVMe SSD - $600",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
       "source": "Slickdeals NVMe",
-      "url": "https://slickdeals.net/f/20534709-hp-omnibook-3-core-5-16-laptop-429-99",
-      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/f366f0a49f7852d6/",
-      "price": "$429.99",
+      "url": "https://slickdeals.net/f/20551092-msi-refurbished-laptop-modern-15-h-ai-c1mog-275-intel-core-ultra-5-125h-15-6-fhd-60hz-ips-level-intel-arc-graphics-32gb-16gbx2-ddr5-1tb-nvme-ssd-600",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/8ed025be8637a631/",
+      "price": "$600",
       "discount": "",
       "avgPrice": null,
       "savings": 0,
       "savingsPct": 0,
-      "image": "https://static.slickdealscdn.com/attachment/3/3/2/8/0/4/4/7/300x300/22935303.thumb",
-      "postedAt": "2026-12-15T06:53:02+00:00",
-      "firstSeen": "2026-12-17",
+      "image": "https://static.slickdealscdn.com/attachment/1/6/8/2/5/2/0/300x300/22980609.thumb",
+      "postedAt": "2026-12-17T23:46:46+00:00",
+      "firstSeen": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "id": "3e7f9b5ebf2fdea7",
+      "title": "ASUS Zenbook 14 Laptop: Snapdragon X1-26-100, WUXGA OLED, 16GB LPDDR5X, 256GB SSD $549.99 + Free S&H",
+      "category": "pcs",
+      "categoryLabel": "PCs & Laptops",
+      "source": "Slickdeals SSD",
+      "url": "https://slickdeals.net/f/20552199-asus-zenbook-14-laptop-snapdragon-x1-26-100-wuxga-oled-16gb-lpddr5x-256gb-ssd-549-99-free-s-h",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/3e7f9b5ebf2fdea7/",
+      "price": "$549.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "https://static.slickdealscdn.com/attachment/3/0/3/6/3/4/6/300x300/22983162.thumb",
+      "postedAt": "2026-12-18T06:00:14+00:00",
+      "firstSeen": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "id": "1eade3c27b5bff14",
+      "title": "Microsoft - Surface Pro - Copilot+ PC - 13” Touchscreen - Snapdragon X Plus - 16GB Memory - 512GB SSD - Device with Keyboard - Black $949.99",
+      "category": "pcs",
+      "categoryLabel": "PCs & Laptops",
+      "source": "Slickdeals SSD",
+      "url": "https://slickdeals.net/f/20552214-microsoft-surface-pro-copilot-pc-13-touchscreen-snapdragon-x-plus-16gb-memory-512gb-ssd-device-with-keyboard-black-949-99",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/1eade3c27b5bff14/",
+      "price": "$949.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "",
+      "postedAt": "2026-12-18T06:01:13+00:00",
+      "firstSeen": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "id": "72ca1c6e2d40ac4a",
+      "title": "HP OmniBook X 16\" 1920x1200 OLED Touchscreen Laptop w/ Snapdragon X2 Elite, 24GB RAM & 512GB SSD (Deep Espresso) $749.99 + Free Shipping",
+      "category": "pcs",
+      "categoryLabel": "PCs & Laptops",
+      "source": "Slickdeals NVMe",
+      "url": "https://slickdeals.net/f/20552223-hp-omnibook-x-16-1920x1200-oled-touchscreen-laptop-w-snapdragon-x2-elite-24gb-ram-512gb-ssd-deep-espresso-749-99-free-shipping",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/72ca1c6e2d40ac4a/",
+      "price": "$749.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22983183.thumb",
+      "postedAt": "2026-12-18T06:01:39+00:00",
+      "firstSeen": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "id": "9c3ab759d372d583",
+      "title": "ASUS ZenBook 14 (2026): 14\" FHD+ OLED, Snapdragon X1-26-100, 8GB LPDDR5, 256GB SSD $449.99",
+      "category": "pcs",
+      "categoryLabel": "PCs & Laptops",
+      "source": "Slickdeals SSD",
+      "url": "https://slickdeals.net/f/20552226-asus-zenbook-14-2026-14-fhd-oled-snapdragon-x1-26-100-8gb-lpddr5-256gb-ssd-449-99",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/9c3ab759d372d583/",
+      "price": "$449.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22983201.thumb",
+      "postedAt": "2026-12-18T06:01:40+00:00",
+      "firstSeen": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "id": "c7ed19ecbc002a7e",
+      "title": "Lenovo Yoga 7i 2-in-1: 16\" FHD+ IPS Touch, Intel Core Ultra 7 266V, 16GB LPDDR5, 512GB SSD $799.99",
+      "category": "pcs",
+      "categoryLabel": "PCs & Laptops",
+      "source": "Slickdeals SSD",
+      "url": "https://slickdeals.net/f/20552247-lenovo-yoga-7i-2-in-1-16-fhd-ips-touch-intel-core-ultra-7-266v-16gb-lpddr5-512gb-ssd-799-99",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/c7ed19ecbc002a7e/",
+      "price": "$799.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22983315.thumb",
+      "postedAt": "2026-12-18T06:03:00+00:00",
+      "firstSeen": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "id": "cdd55a6f51785c54",
+      "title": "iBUYPOWER - Trace Gaming Desktop PC Intel Core Ultra 7 265F 2025 NVIDIA GeForce RTX 5060Ti 16GB 32GB DDR5 1TB SSD Storage - Black $1899.99",
+      "category": "pcs",
+      "categoryLabel": "PCs & Laptops",
+      "source": "Slickdeals SSD",
+      "url": "https://slickdeals.net/f/20552292-ibuypower-trace-gaming-desktop-pc-intel-core-ultra-7-265f-2025-nvidia-geforce-rtx-5060ti-16gb-32gb-ddr5-1tb-ssd-storage-black-1899-99",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/cdd55a6f51785c54/",
+      "price": "$1899.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/22983309.thumb",
+      "postedAt": "2026-12-18T06:06:16+00:00",
+      "firstSeen": "2026-12-18",
+      "isNew": true
+    },
+    {
+      "id": "0b01eb02e9009127",
+      "title": "HP OmniBook X 16 (2026): 16\" FHD+ OLED Touch, Snapdragon X2 Elite, 24GB LPDDR5, 512GB SSD $749.99",
+      "category": "pcs",
+      "categoryLabel": "PCs & Laptops",
+      "source": "Slickdeals SSD",
+      "url": "https://slickdeals.net/f/20552382-hp-omnibook-x-16-2026-16-fhd-oled-touch-snapdragon-x2-elite-24gb-lpddr5-512gb-ssd-749-99",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/0b01eb02e9009127/",
+      "price": "$749.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22983468.thumb",
+      "postedAt": "2026-12-18T06:25:45+00:00",
+      "firstSeen": "2026-12-18",
       "isNew": true
     },
     {
@@ -40,7 +166,7 @@
       "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22936125.thumb",
       "postedAt": "2026-12-15T09:16:28+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2caabfd2edce2886",
@@ -58,14 +184,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22936476.thumb",
       "postedAt": "2026-12-15T10:25:07+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5514ea80cf8238e8",
       "title": "ACEMAGIC ‎G3A Mini Workstation Intel® Core™ i9-13900F+NVIDIA RTX 2000Ada 32GB RAM+1TB SSD $1799",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals NVMe",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20535834-acemagic-g3a-mini-workstation-intel-core-i9-13900f-nvidia-rtx-2000ada-32gb-ram-1tb-ssd-1799",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/5514ea80cf8238e8/",
       "price": "$1799",
@@ -76,7 +202,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/7/8/3/1/2/4/300x300/22938288.thumb",
       "postedAt": "2026-12-15T13:50:38+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f92199f34fa0273c",
@@ -94,7 +220,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22941687.thumb",
       "postedAt": "2026-12-15T16:06:34+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f8b74cf705c579f0",
@@ -112,7 +238,7 @@
       "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22942026.thumb",
       "postedAt": "2026-12-15T16:17:26+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9d805d6206e30bd3",
@@ -130,7 +256,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/2/2/4/8/8/300x300/22942239.thumb",
       "postedAt": "2026-12-15T16:27:15+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2d82aab3bf4d29b4",
@@ -148,7 +274,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22942584.thumb",
       "postedAt": "2026-12-15T16:43:28+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d28a6f5721da9608",
@@ -166,14 +292,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/3/9/9/7/3/300x300/22944552.thumb",
       "postedAt": "2026-12-15T18:39:30+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "00b747ef04abb562",
       "title": "STORMCRAFT Gaming PC VIPER INTEL Core i5-14400F NVIDIA GeForce RTX 5060 Ti- 8GB 1TB SSD 16GB DDR4 3200MHz RGB Windows 11 Home - VI1440FBB-56TN1 $1299.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals NVMe",
+      "source": "Slickdeals DDR4",
       "url": "https://slickdeals.net/f/20538150-stormcraft-gaming-pc-viper-intel-core-i5-14400f-nvidia-geforce-rtx-5060-ti-8gb-1tb-ssd-16gb-ddr4-3200mhz-rgb-windows-11-home-vi1440fbb-56tn1-1299-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/00b747ef04abb562/",
       "price": "$1299.99",
@@ -184,7 +310,7 @@
       "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22945887.thumb",
       "postedAt": "2026-12-15T20:19:10+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "38a94a7aa24b1a13",
@@ -202,7 +328,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22947003.thumb",
       "postedAt": "2026-12-15T21:21:08+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "f836bd20b5857ef0",
@@ -220,14 +346,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22947447.thumb",
       "postedAt": "2026-12-15T21:57:03+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "8e05778fd7fe61a3",
       "title": "Lenovo Legion 5i: 15.3\" QHD+ OLED 165Hz, Intel Ultra 9 290HX Plus, RTX 5070, 16GB DDR5, 1TB SSD $1799.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20540475-lenovo-legion-5i-15-3-qhd-oled-165hz-intel-ultra-9-290hx-plus-rtx-5070-16gb-ddr5-1tb-ssd-1799-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/8e05778fd7fe61a3/",
       "price": "$1799.99",
@@ -238,7 +364,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22954371.thumb",
       "postedAt": "2026-12-16T05:08:16+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e170049db9644121",
@@ -256,14 +382,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22954368.thumb",
       "postedAt": "2026-12-16T05:10:14+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "fd297b35e697af99",
       "title": "ASUS ROG Gaming Desktop: Ryzen 9 9950X3D, RX 9070 XT (16GB), 64GB DDR5, 2TB SSD $2799.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20540502-asus-rog-gaming-desktop-ryzen-9-9950x3d-rx-9070-xt-16gb-64gb-ddr5-2tb-ssd-2799-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/fd297b35e697af99/",
       "price": "$2799.99",
@@ -274,7 +400,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22952292.thumb",
       "postedAt": "2026-12-16T05:15:52+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6fc574d15d7e8c74",
@@ -292,50 +418,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22954074.thumb",
       "postedAt": "2026-12-16T09:52:30+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
-    },
-    {
-      "id": "070536262ba758a9",
-      "title": "$599.99 Dell 14\" Laptop Intel Core 7 150U 16GB RAM 512GB SSD",
-      "category": "pcs",
-      "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
-      "url": "https://slickdeals.net/f/20541684-599-99-dell-14-laptop-intel-core-7-150u-16gb-ram-512gb-ssd",
-      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/070536262ba758a9/",
-      "price": "$599.99",
-      "discount": "",
-      "avgPrice": null,
-      "savings": 0,
-      "savingsPct": 0,
-      "image": "",
-      "postedAt": "2026-12-16T11:21:35+00:00",
-      "firstSeen": "2026-12-17",
-      "isNew": true
-    },
-    {
-      "id": "b117061b19663112",
-      "title": "$479.99 Dell 15.3\" 2K Touchscreen Laptop Intel Core 5 320 8GB RAM 256GB SSD - Celestial Blue",
-      "category": "pcs",
-      "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
-      "url": "https://slickdeals.net/f/20541948-479-99-dell-15-3-2k-touchscreen-laptop-intel-core-5-320-8gb-ram-256gb-ssd-celestial-blue",
-      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/b117061b19663112/",
-      "price": "$479.99",
-      "discount": "",
-      "avgPrice": null,
-      "savings": 0,
-      "savingsPct": 0,
-      "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22955292.thumb",
-      "postedAt": "2026-12-16T12:49:42+00:00",
-      "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "62bdafdefc5a1654",
       "title": "Lenovo V15 Gen 4 Laptop: 15.6\" 1080p, Ryzen 5 5625U, 16GB RAM, 512GB SSD $499 + Free S/H",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
+      "source": "Slickdeals DDR4",
       "url": "https://slickdeals.net/f/20542392-lenovo-v15-gen-4-laptop-15-6-1080p-ryzen-5-5625u-16gb-ram-512gb-ssd-499-free-s-h",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/62bdafdefc5a1654/",
       "price": "$499",
@@ -346,14 +436,14 @@
       "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22956699.thumb",
       "postedAt": "2026-12-16T14:10:10+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6bfe967e9e19e6ee",
       "title": "Lenovo Yoga 7a 2-in-1 Laptop: 14\" 1200p OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB SSD $800 + Free S/H",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
+      "source": "Slickdeals Graphics Card",
       "url": "https://slickdeals.net/f/20543016-lenovo-yoga-7a-2-in-1-laptop-14-1200p-oled-touch-ryzen-ai-5-430-16gb-ram-1tb-ssd-800-free-s-h",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/6bfe967e9e19e6ee/",
       "price": "$800",
@@ -364,14 +454,14 @@
       "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22959045.thumb",
       "postedAt": "2026-12-16T15:42:21+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4daa5a3b67e56a14",
       "title": "Lenovo Slim 7i Aura Edition Laptop: 14\" 1200p OLED touchscreen, Ultra 7 355, 16GB RAM, 512GB SSD $800 + Free S/H",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
+      "source": "Slickdeals Graphics Card",
       "url": "https://slickdeals.net/f/20543112-lenovo-slim-7i-aura-edition-laptop-14-1200p-oled-touchscreen-ultra-7-355-16gb-ram-512gb-ssd-800-free-s-h",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/4daa5a3b67e56a14/",
       "price": "$800",
@@ -382,7 +472,7 @@
       "image": "https://static.slickdealscdn.com/attachment/9/5/3/2/3/300x300/22959363.thumb",
       "postedAt": "2026-12-16T15:57:36+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bbae5ec9b5d09b7c",
@@ -400,32 +490,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22962447.thumb",
       "postedAt": "2026-12-16T19:01:16+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
-    },
-    {
-      "id": "0f32cb7368fb68d7",
-      "title": "MSI Cyborg 15 Max 15.6\" FHD 144Hz Gaming Laptop w/ Core 7 240H, RTX 5070, 16GB RAM & 512GB SSD $1249 + Free Shipping w/ Walmart+ or on $35+",
-      "category": "pcs",
-      "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
-      "url": "https://slickdeals.net/f/20544726-msi-cyborg-15-max-15-6-fhd-144hz-gaming-laptop-w-core-7-240h-rtx-5070-16gb-ram-512gb-ssd-1249-free-shipping-w-walmart-or-on-35",
-      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/0f32cb7368fb68d7/",
-      "price": "$1249",
-      "discount": "",
-      "avgPrice": null,
-      "savings": 0,
-      "savingsPct": 0,
-      "image": "https://static.slickdealscdn.com/attachment/3/0/4/6/9/4/2/0/300x300/22963812.thumb",
-      "postedAt": "2026-12-16T20:37:49+00:00",
-      "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a2ab05aac954679b",
       "title": "YMMV: Lenovo IdeaPad Slim 3 (Open Boxes): 15.3\" FHD+ IPS Touch, Ryzen 7 170, 16GB DDR5, 512GB SSD $395.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20545692-ymmv-lenovo-ideapad-slim-3-open-boxes-15-3-fhd-ips-touch-ryzen-7-170-16gb-ddr5-512gb-ssd-395-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/a2ab05aac954679b/",
       "price": "$395.99",
@@ -436,7 +508,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22966476.thumb",
       "postedAt": "2026-12-17T01:21:54+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9f667541657bf451",
@@ -454,14 +526,14 @@
       "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22966761.thumb",
       "postedAt": "2026-12-17T01:50:32+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1cc5039896db4b5d",
       "title": "PRIME: KAMRUI E1 AMD Ryzen 5 3500U Up to 3.7GHz 8GB DDR4 RAM 256GB M.2 SSD $220.99 AC",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
+      "source": "Slickdeals DDR4",
       "url": "https://slickdeals.net/f/20545848-prime-kamrui-e1-amd-ryzen-5-3500u-up-to-3-7ghz-8gb-ddr4-ram-256gb-m-2-ssd-220-99-ac",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/1cc5039896db4b5d/",
       "price": "$220.99",
@@ -472,14 +544,14 @@
       "image": "https://static.slickdealscdn.com/attachment/6/7/9/8/5/300x300/22966824.thumb",
       "postedAt": "2026-12-17T02:01:10+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d45873dffab6918e",
       "title": "Lenovo IdeaPad Slim 5i: 16\" FHD+ IPS, Intel Ultra 5 322, 16GB LPDDR5, 1TB SSD $699.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20546406-lenovo-ideapad-slim-5i-16-fhd-ips-intel-ultra-5-322-16gb-lpddr5-1tb-ssd-699-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/d45873dffab6918e/",
       "price": "$699.99",
@@ -490,14 +562,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22968225.thumb",
       "postedAt": "2026-12-17T05:16:32+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "bedbdf277ef82f58",
       "title": "Apple MacBook Pro (2026): 14.2\", M6, 32GB RAM, 1TB SSD $2199",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20546436-apple-macbook-pro-2026-14-2-m6-32gb-ram-1tb-ssd-2199",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/bedbdf277ef82f58/",
       "price": "$2199",
@@ -508,14 +580,14 @@
       "image": "",
       "postedAt": "2026-12-17T05:25:40+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9823aba1ec354754",
       "title": "Apple MacBook Pro (2026): 14\", M6, 16GB RAM, 1TB SSD, w/ 96W Power Adapter $1719",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals SSD",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20546478-apple-macbook-pro-2026-14-m6-16gb-ram-1tb-ssd-w-96w-power-adapter-1719",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/9823aba1ec354754/",
       "price": "$1719",
@@ -526,14 +598,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22968363.thumb",
       "postedAt": "2026-12-17T05:34:14+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26e2f42b17d70a36",
       "title": "GIGABYTE A16 Laptop: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB RAM, 1TB SSD $1140 + Free S&H",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20546643-gigabyte-a16-laptop-16-fhd-165hz-ryzen-7-260-rtx-5070-16gb-ram-1tb-ssd-1140-free-s-h",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/26e2f42b17d70a36/",
       "price": "$1140",
@@ -544,14 +616,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/5/0/7/0/1/0/300x300/22968747.thumb",
       "postedAt": "2026-12-17T06:02:10+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "df79ec34959411ef",
       "title": "GIGABYTE Gaming A16: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB DDR5, 1TB SSD $1139.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20546823-gigabyte-gaming-a16-16-fhd-165hz-ryzen-7-260-rtx-5070-16gb-ddr5-1tb-ssd-1139-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/df79ec34959411ef/",
       "price": "$1139.99",
@@ -562,7 +634,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22969071.thumb",
       "postedAt": "2026-12-17T06:53:04+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "9d5da094d20b0202",
@@ -580,7 +652,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22970076.thumb",
       "postedAt": "2026-12-17T09:21:32+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "60de26fefe4dec1d",
@@ -598,14 +670,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22971048.thumb",
       "postedAt": "2026-12-17T11:57:16+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "65b18cac832c1cd4",
       "title": "Alienware 18 Area-51: 18\" WQXGA IPS 300Hz, Intel Ultra 9 290HX Plus, RTX 5080, 32GB DDR5, 1TB SSD $2999.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20547555-alienware-18-area-51-18-wqxga-ips-300hz-intel-ultra-9-290hx-plus-rtx-5080-32gb-ddr5-1tb-ssd-2999-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/65b18cac832c1cd4/",
       "price": "$2999.99",
@@ -616,7 +688,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22971105.thumb",
       "postedAt": "2026-12-17T12:13:21+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c1ae37ac6f4adf26",
@@ -634,7 +706,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22971375.thumb",
       "postedAt": "2026-12-17T13:02:48+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "96c9e3b58183d277",
@@ -652,14 +724,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22971909.thumb",
       "postedAt": "2026-12-17T13:54:45+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "53b1bd11eb05b4bd",
       "title": "Cert. Refurb: MSI Raider 16 Max HX (2026): 16\" QHD+ 240Hz OLED, Intel Ultra 9 290HX Plus, RTX 5070Ti, 32GB DDR5, 1TB SSD $1849.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20547957-cert-refurb-msi-raider-16-max-hx-2026-16-qhd-240hz-oled-intel-ultra-9-290hx-plus-rtx-5070ti-32gb-ddr5-1tb-ssd-1849-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/53b1bd11eb05b4bd/",
       "price": "$1849.99",
@@ -670,14 +742,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22971978.thumb",
       "postedAt": "2026-12-17T13:56:29+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7a70e1204e02b3db",
       "title": "Cert. Refurb: MSI Crosshair 16 Max HX: 16\" QHD+ OLED 165Hz, Intel Ultra 9 290HX Plus, RTX 5070, 32GB DDR5, 1TB SSD $1399.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20547987-cert-refurb-msi-crosshair-16-max-hx-16-qhd-oled-165hz-intel-ultra-9-290hx-plus-rtx-5070-32gb-ddr5-1tb-ssd-1399-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/7a70e1204e02b3db/",
       "price": "$1399.99",
@@ -688,14 +760,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22972077.thumb",
       "postedAt": "2026-12-17T13:59:04+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7fcd3b8fa53d0737",
       "title": "Cert. Refurb: MSI Crosshair 16 HX: 16\" QHD+ IPS 240Hz, i9-14900HX, RTX 5070, 16GB DDR5, 512GB SSD $1299.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20547996-cert-refurb-msi-crosshair-16-hx-16-qhd-ips-240hz-i9-14900hx-rtx-5070-16gb-ddr5-512gb-ssd-1299-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/7fcd3b8fa53d0737/",
       "price": "$1299.99",
@@ -706,14 +778,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22972101.thumb",
       "postedAt": "2026-12-17T14:00:33+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "23ca1fbf7003936b",
       "title": "Cert. Refurb: MSI Vector A18 HX: 18\" QHD+ 240Hz IPS, Ryzen 9 9955HX, RTX 5080, 64GB DDR5, 2TB SSD $2699.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20548008-cert-refurb-msi-vector-a18-hx-18-qhd-240hz-ips-ryzen-9-9955hx-rtx-5080-64gb-ddr5-2tb-ssd-2699-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/23ca1fbf7003936b/",
       "price": "$2699.99",
@@ -724,14 +796,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22972125.thumb",
       "postedAt": "2026-12-17T14:02:15+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6256baf56b9f316a",
       "title": "Cert. Refurb: MSI Crosshair A18 HX: 18\" QHD+ IPS 240Hz, Ryzen 9 8940HX, RTX 5070, 32GB DDR5, 1TB SSD $1499.99",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20548029-cert-refurb-msi-crosshair-a18-hx-18-qhd-ips-240hz-ryzen-9-8940hx-rtx-5070-32gb-ddr5-1tb-ssd-1499-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/6256baf56b9f316a/",
       "price": "$1499.99",
@@ -742,7 +814,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22972182.thumb",
       "postedAt": "2026-12-17T14:05:57+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "06bf0c2f0f4f7453",
@@ -760,32 +832,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22979487.thumb",
       "postedAt": "2026-12-17T21:53:39+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
-    },
-    {
-      "id": "6651cfef07879a17",
-      "title": "MSI Refurbished Laptop Modern 15 H AI C1MOG-275 | Intel Core Ultra 5 125H | 15.6” FHD 60Hz IPS-Level | Intel Arc™ Graphics | 32GB (16GBx2) DDR5 1TB NVMe SSD - $599",
-      "category": "pcs",
-      "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
-      "url": "https://slickdeals.net/f/20551092-msi-refurbished-laptop-modern-15-h-ai-c1mog-275-intel-core-ultra-5-125h-15-6-fhd-60hz-ips-level-intel-arc-graphics-32gb-16gbx2-ddr5-1tb-nvme-ssd-599",
-      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/6651cfef07879a17/",
-      "price": "$599",
-      "discount": "",
-      "avgPrice": null,
-      "savings": 0,
-      "savingsPct": 0,
-      "image": "https://static.slickdealscdn.com/attachment/1/6/8/2/5/2/0/300x300/22980609.thumb",
-      "postedAt": "2026-12-17T23:46:46+00:00",
-      "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a94d32d467a775d5",
       "title": "MSI Stealth A18 AI+: 18\" UHD+ 120Hz Mini-LED, RTX 5090, Ryzen AI 9 HX 370, 64GB DDR5, 2TB SSD $3749",
       "category": "pcs",
       "categoryLabel": "PCs & Laptops",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20551443-msi-stealth-a18-ai-18-uhd-120hz-mini-led-rtx-5090-ryzen-ai-9-hx-370-64gb-ddr5-2tb-ssd-3749",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/a94d32d467a775d5/",
       "price": "$3749",
@@ -796,7 +850,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/6/8/0/6/1/2/1/300x300/22981344.thumb",
       "postedAt": "2026-12-18T01:28:31+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "e9a572194640358a",
@@ -814,6 +868,24 @@
       "image": "https://static.slickdealscdn.com/attachment/5/0/3/9/3/8/5/300x300/22982157.thumb",
       "postedAt": "2026-12-18T03:36:55+00:00",
       "firstSeen": "2026-12-17",
+      "isNew": false
+    },
+    {
+      "id": "e796b5301add2f9a",
+      "title": "Sandisk Extreme Go Portable SSD, 2TB $359.99 free shipping Costco.com",
+      "category": "storage",
+      "categoryLabel": "Storage",
+      "source": "Slickdeals SSD",
+      "url": "https://slickdeals.net/f/20552022-sandisk-extreme-go-portable-ssd-2tb-359-99-free-shipping-costco-com",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/e796b5301add2f9a/",
+      "price": "$359.99",
+      "discount": "$20 off",
+      "avgPrice": 379.99,
+      "savings": 20.0,
+      "savingsPct": 5,
+      "image": "https://static.slickdealscdn.com/attachment/1/8/2/8/3/4/300x300/22982865.thumb",
+      "postedAt": "2026-12-18T04:56:40+00:00",
+      "firstSeen": "2026-12-18",
       "isNew": true
     },
     {
@@ -821,7 +893,7 @@
       "title": "IO CREST Lekuo SouthBridge Max PCIe 4.0 x4 12-Port Expansion Card (NVMe M2, USB, SATA) 4x M.2 NVMe, 4x SATA6, 2x 10G-A, 1x 10G-C, & 1x 20G-C port. $123.56 Amazon",
       "category": "storage",
       "categoryLabel": "Storage",
-      "source": "Slickdeals NVMe",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20534715-io-crest-lekuo-southbridge-max-pcie-4-0-x4-12-port-expansion-card-nvme-m2-usb-sata-4x-m-2-nvme-4x-sata6-2x-10g-a-1x-10g-c-1x-20g-c-port-123-56-amazon",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/9de0955fb13d01a8/",
       "price": "$123.56",
@@ -832,7 +904,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/7/0/5/8/6/300x300/22935342.thumb",
       "postedAt": "2026-12-15T06:55:37+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ccf49f04b38d2c93",
@@ -850,7 +922,7 @@
       "image": "https://static.slickdealscdn.com/attachment/3/6/1/9/5/4/2/0/300x300/22936332.thumb",
       "postedAt": "2026-12-15T10:11:13+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a31cdf2b7978a547",
@@ -868,14 +940,14 @@
       "image": "https://static.slickdealscdn.com/attachment/3/1/2/8/9/7/9/1/300x300/22936578.thumb",
       "postedAt": "2026-12-15T10:32:41+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "51d841862e3d9176",
       "title": "Amazon - DOCKCASE Explorer Edition M.2 NVMe SSD Enclosure, USB-C 10Gbps - $32.99",
       "category": "storage",
       "categoryLabel": "Storage",
-      "source": "Slickdeals SSD",
+      "source": "Slickdeals NVMe",
       "url": "https://slickdeals.net/f/20542215-amazon-dockcase-explorer-edition-m-2-nvme-ssd-enclosure-usb-c-10gbps-32-99",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/51d841862e3d9176/",
       "price": "$32.99",
@@ -886,7 +958,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/8/9/8/9/5/2/300x300/22956093.thumb",
       "postedAt": "2026-12-16T13:36:36+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "d5b54239aba9f369",
@@ -904,7 +976,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22957965.thumb",
       "postedAt": "2026-12-16T15:07:44+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4300d994b75886fe",
@@ -922,7 +994,7 @@
       "image": "https://static.slickdealscdn.com/attachment/4/2/9/6/9/300x300/22970646.thumb",
       "postedAt": "2026-12-17T11:17:24+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "621408fcbd549e85",
@@ -940,7 +1012,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978800.thumb",
       "postedAt": "2026-12-17T20:39:03+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "71c893c7e10bd6a5",
@@ -958,14 +1030,14 @@
       "image": "https://static.slickdealscdn.com/attachment/2/5/6/3/5/2/6/300x300/22975518.thumb",
       "postedAt": "2026-12-17T17:30:01+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "de1b8178b22bb021",
       "title": "[Bundle] Ryzen 7 9800X3D CPU + Gigabyte X870 AORUS ELITE WIFI7 MB + 240mm AIO $519 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20549952-bundle-ryzen-7-9800x3d-cpu-gigabyte-x870-aorus-elite-wifi7-mb-240mm-aio-519-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/de1b8178b22bb021/",
       "price": "$519",
@@ -976,7 +1048,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22977756.thumb",
       "postedAt": "2026-12-17T19:49:53+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "1f6fef6dd6ff5abb",
@@ -994,7 +1066,7 @@
       "image": "https://static.slickdealscdn.com/attachment/4/3/4/7/1/300x300/22950501.thumb",
       "postedAt": "2026-12-15T15:48:17+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "53fd8ba5455a0c80",
@@ -1012,7 +1084,7 @@
       "image": "https://static.slickdealscdn.com/attachment/3/2/7/7/8/7/4/9/300x300/22944741.thumb",
       "postedAt": "2026-12-15T18:42:54+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4b569c0938face76",
@@ -1030,7 +1102,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22959996.thumb",
       "postedAt": "2026-12-16T16:24:10+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c9e8c9a405b94d64",
@@ -1048,7 +1120,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/0/6/6/9/4/300x300/22967403.thumb",
       "postedAt": "2026-12-16T16:34:35+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5b692820386c33b1",
@@ -1066,14 +1138,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22960218.thumb",
       "postedAt": "2026-12-16T16:36:47+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "99d0836a71ae2da0",
       "title": "Bundle: AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX + ASRock Pro 750W PSU $460 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals DDR5",
+      "source": "Slickdeals GPU",
       "url": "https://slickdeals.net/f/20543940-bundle-amd-ryzen-7-7800x3d-gigabyte-b650m-aorus-elite-ax-asrock-pro-750w-psu-460-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/99d0836a71ae2da0/",
       "price": "$460",
@@ -1084,7 +1156,7 @@
       "image": "https://static.slickdealscdn.com/attachment/3/0/6/6/3/5/5/9/300x300/22961667.thumb",
       "postedAt": "2026-12-16T18:07:28+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "173492c37996041c",
@@ -1102,7 +1174,7 @@
       "image": "https://static.slickdealscdn.com/attachment/3/2/7/7/8/7/4/9/300x300/22961799.thumb",
       "postedAt": "2026-12-16T18:12:01+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "12dfab6aa8fb2b3c",
@@ -1120,7 +1192,7 @@
       "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/22969356.thumb",
       "postedAt": "2026-12-17T07:07:18+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "35c8c6f42c413bc1",
@@ -1138,14 +1210,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22976217.thumb",
       "postedAt": "2026-12-17T18:15:35+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "6629f53ece3351a9",
       "title": "[Bundle] Ryzen 5 9600X CPU + ASUS TUF B850M-E WiFi MB + 750W PSU $275 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20549931-bundle-ryzen-5-9600x-cpu-asus-tuf-b850m-e-wifi-mb-750w-psu-275-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/6629f53ece3351a9/",
       "price": "$275",
@@ -1156,14 +1228,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22977672.thumb",
       "postedAt": "2026-12-17T19:45:58+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "086aca66a76923f6",
       "title": "[Bundle] Ryzen 7 9800X3D CPU + Gigabyte X870 AORUS ELITE WIFI7 ICE MB + 240mm AIO $529 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20549967-bundle-ryzen-7-9800x3d-cpu-gigabyte-x870-aorus-elite-wifi7-ice-mb-240mm-aio-529-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/086aca66a76923f6/",
       "price": "$529",
@@ -1174,14 +1246,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22977867.thumb",
       "postedAt": "2026-12-17T19:52:53+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5617de4157a861b9",
       "title": "[Bundle] Ryzen 7 9800X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $659 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20549988-bundle-ryzen-7-9800x3d-cpu-asus-rog-strix-x870e-e-gaming-wifi-mb-240mm-aio-659-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/5617de4157a861b9/",
       "price": "$659",
@@ -1192,14 +1264,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978026.thumb",
       "postedAt": "2026-12-17T19:58:42+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7623168c1eed230f",
       "title": "[Bundle] Ryzen 7 9800X3D CPU + Gigabyte B850 AORUS ELITE WIFI7 ICE MB + 240mm AIO $499 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20550003-bundle-ryzen-7-9800x3d-cpu-gigabyte-b850-aorus-elite-wifi7-ice-mb-240mm-aio-499-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/7623168c1eed230f/",
       "price": "$499",
@@ -1210,14 +1282,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978173.thumb",
       "postedAt": "2026-12-17T20:00:49+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "46c9e2816734f25b",
       "title": "[Bundle] Ryzen 7 9800X3D CPU + ASUS TUF X870E-PLUS WIFI7 MB + 240mm AIO $559 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20550024-bundle-ryzen-7-9800x3d-cpu-asus-tuf-x870e-plus-wifi7-mb-240mm-aio-559-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/46c9e2816734f25b/",
       "price": "$559",
@@ -1228,7 +1300,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978212.thumb",
       "postedAt": "2026-12-17T20:04:35+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "01df72f96addfa5f",
@@ -1246,14 +1318,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978287.thumb",
       "postedAt": "2026-12-17T20:08:27+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "07b39c1c7c17f642",
       "title": "[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M K MB + 750W PSU $370 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20550108-bundle-ryzen-7-7800x3d-cpu-gigabyte-b650m-k-mb-750w-psu-370-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/07b39c1c7c17f642/",
       "price": "$370",
@@ -1264,14 +1336,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978395.thumb",
       "postedAt": "2026-12-17T20:16:13+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "012a564846a253d1",
       "title": "[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M AORUS ELITE AX ICE MB + 750W PSU $410 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20550150-bundle-ryzen-7-7800x3d-cpu-gigabyte-b650m-aorus-elite-ax-ice-mb-750w-psu-410-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/012a564846a253d1/",
       "price": "$410",
@@ -1282,7 +1354,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978467.thumb",
       "postedAt": "2026-12-17T20:18:57+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "2b845fa4e464d4f0",
@@ -1300,14 +1372,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978614.thumb",
       "postedAt": "2026-12-17T20:24:06+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ccee1347cffce783",
       "title": "[Bundle] Ryzen 9 9950X3D2 CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $989 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20550243-bundle-ryzen-9-9950x3d2-cpu-asus-rog-strix-x870e-e-gaming-wifi-mb-240mm-aio-989-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/ccee1347cffce783/",
       "price": "$989",
@@ -1318,14 +1390,14 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978695.thumb",
       "postedAt": "2026-12-17T20:28:24+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ce2da3e3a35d9821",
       "title": "[Bundle] Ryzen 9 9950X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $799 + Free Shipping",
       "category": "cpu",
       "categoryLabel": "CPU / Mobo / PSU / Cooling",
-      "source": "Slickdeals Ryzen",
+      "source": "Slickdeals Motherboard",
       "url": "https://slickdeals.net/f/20550252-bundle-ryzen-9-9950x3d-cpu-asus-rog-strix-x870e-e-gaming-wifi-mb-240mm-aio-799-free-shipping",
       "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/ce2da3e3a35d9821/",
       "price": "$799",
@@ -1336,7 +1408,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22978731.thumb",
       "postedAt": "2026-12-17T20:31:31+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "87230be1c737c994",
@@ -1354,7 +1426,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22979112.thumb",
       "postedAt": "2026-12-17T21:11:04+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "0201bc887311f548",
@@ -1372,7 +1444,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22979262.thumb",
       "postedAt": "2026-12-17T21:22:01+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "4e5c782c8ef7c95e",
@@ -1390,7 +1462,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22979295.thumb",
       "postedAt": "2026-12-17T21:24:50+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "3ef5500d08aed0bb",
@@ -1408,7 +1480,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22979325.thumb",
       "postedAt": "2026-12-17T21:28:12+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "769b437a697b8352",
@@ -1426,6 +1498,24 @@
       "image": "https://static.slickdealscdn.com/attachment/3/3/7/7/0/1/3/7/300x300/22979286.thumb",
       "postedAt": "2026-12-17T21:38:34+00:00",
       "firstSeen": "2026-12-17",
+      "isNew": false
+    },
+    {
+      "id": "ff0fe46dc46f0435",
+      "title": "$159.99: Samsung 27\" Odyssey G5 G50F QHD 180Hz Fast IPS Gaming Monitor at Best Buy",
+      "category": "monitor",
+      "categoryLabel": "Monitors",
+      "source": "Slickdeals Monitor",
+      "url": "https://slickdeals.net/f/20552334-159-99-samsung-27-odyssey-g5-g50f-qhd-180hz-fast-ips-gaming-monitor-at-best-buy",
+      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/ff0fe46dc46f0435/",
+      "price": "$159.99",
+      "discount": "",
+      "avgPrice": null,
+      "savings": 0,
+      "savingsPct": 0,
+      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22983375.thumb",
+      "postedAt": "2026-12-18T06:13:24+00:00",
+      "firstSeen": "2026-12-18",
       "isNew": true
     },
     {
@@ -1444,7 +1534,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22957218.thumb",
       "postedAt": "2026-12-16T14:29:46+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "ce43ab9ef851316b",
@@ -1462,7 +1552,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/6/8/2/2/0/300x300/22976502.thumb",
       "postedAt": "2026-12-17T18:27:26+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "75ac7df174146ee5",
@@ -1480,7 +1570,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/7/2/0/4/4/8/300x300/22947189.thumb",
       "postedAt": "2026-12-15T21:27:49+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a6f6cbd506c41ccb",
@@ -1498,7 +1588,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22947216.thumb",
       "postedAt": "2026-12-15T21:29:42+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "7e82d27ab2aa5877",
@@ -1516,7 +1606,7 @@
       "image": "https://static.slickdealscdn.com/attachment/4/3/4/7/1/300x300/22950741.thumb",
       "postedAt": "2026-12-16T00:14:51+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c55bb9a38e16db2b",
@@ -1534,7 +1624,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22951344.thumb",
       "postedAt": "2026-12-16T03:11:54+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "be51dba8b4ce07c9",
@@ -1552,7 +1642,7 @@
       "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22951779.thumb",
       "postedAt": "2026-12-16T04:23:48+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "a94301f1c5c03dcb",
@@ -1570,7 +1660,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22956963.thumb",
       "postedAt": "2026-12-16T14:20:10+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "626da4b7ae35abf3",
@@ -1588,7 +1678,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/22957164.thumb",
       "postedAt": "2026-12-16T14:27:49+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "c8fe4925541e3f00",
@@ -1606,7 +1696,7 @@
       "image": "https://static.slickdealscdn.com/attachment/2/7/3/2/8/0/9/4/300x300/22958583.thumb",
       "postedAt": "2026-12-16T15:21:43+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "5f1787d46b740ce8",
@@ -1624,7 +1714,7 @@
       "image": "https://static.slickdealscdn.com/attachment/3/5/7/5/0/9/1/3/300x300/22959828.thumb",
       "postedAt": "2026-12-16T16:22:46+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "031e608a8fab1eb5",
@@ -1642,7 +1732,7 @@
       "image": "https://static.slickdealscdn.com/attachment/5/5/3/7/1/1/9/300x300/22964097.thumb",
       "postedAt": "2026-12-16T21:11:31+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "cb84e7bd0c41dcee",
@@ -1660,7 +1750,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22966611.thumb",
       "postedAt": "2026-12-17T01:34:51+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "572fe2dac752c4be",
@@ -1678,7 +1768,7 @@
       "image": "https://static.slickdealscdn.com/attachment/1/5/3/4/7/0/300x300/22973535.thumb",
       "postedAt": "2026-12-17T15:42:10+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "b37c420a3d9d3336",
@@ -1696,25 +1786,7 @@
       "image": "https://static.slickdealscdn.com/attachment/3/2/7/7/8/7/4/9/300x300/22975938.thumb",
       "postedAt": "2026-12-17T17:58:34+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
-    },
-    {
-      "id": "29e7939db26a6a89",
-      "title": "$560 AMZ 34\" Alienware AW3425DW 240Hz 3440x1440 Ultrawide QD-OLED Curved Gaming Monitor",
-      "category": "monitor",
-      "categoryLabel": "Monitors",
-      "source": "Slickdeals Monitor",
-      "url": "https://slickdeals.net/f/20551278-560-amz-34-alienware-aw3425dw-240hz-3440x1440-ultrawide-qd-oled-curved-gaming-monitor",
-      "dealUrl": "https://coda-uma.github.io/tech-deals-daily/deal/29e7939db26a6a89/",
-      "price": "$560",
-      "discount": "",
-      "avgPrice": null,
-      "savings": 0,
-      "savingsPct": 0,
-      "image": "https://static.slickdealscdn.com/attachment/1/2/8/0/9/4/300x300/22980993.thumb",
-      "postedAt": "2026-12-18T00:27:53+00:00",
-      "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "58aabdaf9c0fc9eb",
@@ -1732,7 +1804,7 @@
       "image": "https://static.slickdealscdn.com/attachment/3/0/7/6/7/8/0/6/300x300/22981257.thumb",
       "postedAt": "2026-12-18T01:16:36+00:00",
       "firstSeen": "2026-12-17",
-      "isNew": true
+      "isNew": false
     }
   ]
 }
