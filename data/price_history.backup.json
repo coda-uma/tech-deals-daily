@@ -56,7 +56,8 @@
  "gigabyte gaming a16 16 fhd 165hz ryzen 7": {
   "title": "GIGABYTE Gaming A16: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB DDR5, 1TB SSD $1139.99",
   "prices": {
-   "1139.99": "2026-12-18"
+   "1139.99": "2026-12-18",
+   "1199.99": "2026-12-18"
   }
  },
  "gigabyte gaming a16 laptop 165hz fhd amd ryzen": {
@@ -288,9 +289,10 @@
   }
  },
  "15 6 msi cyborg 144hz fhd gaming laptop": {
-  "title": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: Ryzen 7 260, RTX 5070, 16GB RAM, 1TB SSD (2026) $1199 @Wal",
+  "title": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: AMD Ryzen 7 260, RTX 5050, 16GB RAM, 512GB SSD $899 @Walma",
   "prices": {
-   "1199.00": "2026-12-17"
+   "1199.00": "2026-12-17",
+   "899.00": "2026-12-18"
   }
  },
  "16 msi crosshair qhd 240hz gaming laptop intel": {
@@ -823,6 +825,96 @@
   "title": "ASUS - Vivobook 16 162K Laptop - AMD Ryzen 5 3501U - 8GB, 256GB $330",
   "prices": {
    "330.00": "2026-12-18"
+  }
+ },
+ "apple macbook air laptop m5 chip 2026 13": {
+  "title": "Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6\", 16GB RAM, 512GB SSD $999 & More + Free S&H",
+  "prices": {
+   "999.00": "2026-12-18"
+  }
+ },
+ "acer predator orion gaming pc ultra 7 265kf": {
+  "title": "Acer Predator Orion Gaming PC: Ultra 7 265KF, 16GB DDR5, RTX 5060 Ti, 1TB SSD $1280 + Free S&H",
+  "prices": {
+   "1280.00": "2026-12-18"
+  }
+ },
+ "14 lenovo yoga 7a 2 1 laptop fhd": {
+  "title": "14\" Lenovo Yoga 7a 2-in-1 Laptop: FHD+ OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB $800 + Free S&H",
+  "prices": {
+   "800.00": "2026-12-18"
+  }
+ },
+ "msi cyborg 15 6 fhd ips 144hz intel": {
+  "title": "MSI Cyborg: 15.6\" FHD IPS 144Hz, Intel Core 7 240H, RTX 5060, 16GB DDR5, 1TB SSD $999",
+  "prices": {
+   "999.00": "2026-12-18"
+  }
+ },
+ "msi crosshair laptop 16 qhd 240hz ryzen 7": {
+  "title": "MSI Crosshair Laptop: 16\" QHD+ 240Hz, Ryzen 7 8840HX, 5060, 16GB DDR5, 1TB SSD $1099 @Walmart",
+  "prices": {
+   "1099.00": "2026-12-18"
+  }
+ },
+ "b m micro center intel core ultra 5": {
+  "title": "B&M Micro Center Intel Core Ultra 5 32gb DDR5 ASUS B860M $499.99 CPU RAM MOTHERBOARD BUNDLE",
+  "prices": {
+   "499.99": "2026-12-18"
+  }
+ },
+ "certified refurbished dell latitude 5440 14 fhd laptop": {
+  "title": "Certified Refurbished: Dell Latitude 5440 14\" FHD Laptop, Intel Core i7-1365U, 32GB RAM, 256GB SSD, ",
+  "prices": {
+   "500.00": "2026-12-18"
+  }
+ },
+ "asus a32 atx gaming pc case 4 argb": {
+  "title": "$89.99: ASUS A32 Plus ATX Gaming PC Case w/ 4 ARGB Fans 360mm Radiator & 420mm GPU Support – Black /",
+  "prices": {
+   "89.99": "2026-12-18"
+  }
+ },
+ "hp omnibook 3 refurb 14 fhd ips touch": {
+  "title": "HP OmniBook 3 (Refurb): 14\" FHD+ IPS Touch, Snapdragon X Processor; 16GB LPDDR5, 512GB SSD $399.99",
+  "prices": {
+   "399.99": "2026-12-18"
+  }
+ },
+ "apple mac studio desktop 2026 m5 max 36gb": {
+  "title": "Apple Mac Studio Desktop (2026): M5 Max, 36GB RAM, 512GB SSD $1999.99",
+  "prices": {
+   "1999.99": "2026-12-18"
+  }
+ },
+ "15 3 lenovo legion 5a wqxga gaming laptop": {
+  "title": "15.3\" Lenovo Legion 5a WQXGA Gaming Laptop: 165Hz, OLED, Ryzen 7 250, GTX 5070, 16GB RAM, 512GB SSD ",
+  "prices": {
+   "1299.00": "2026-12-18"
+  }
+ },
+ "lenovo yoga 7i 2 1 16 2k touchscreen": {
+  "title": "$749.99 Lenovo Yoga 7i 2-in-1 16\" 2K Touchscreen Laptop Core Ultra 7 256V 16GB RAM 512GB SSD- Copilo",
+  "prices": {
+   "749.99": "2026-12-18"
+  }
+ },
+ "lenovo yoga mini desktop core ultra 5 325": {
+  "title": "Lenovo Yoga Mini Desktop: Core Ultra 5 325 (2026), 16GB RAM, 512GB SSD $599.99 @Best Buy",
+  "prices": {
+   "599.99": "2026-12-18"
+  }
+ },
+ "6 1 orico 10gbps magnetic usb c hub": {
+  "title": "6-in-1 ORICO 10Gbps Magnetic USB-C HUB & M.2 2230 NVMe Enclosure w/ 100W PD (3 Colors) $26.39 + Free",
+  "prices": {
+   "26.39": "2026-12-18"
+  }
+ },
+ "msi mag 341cqp qd oled x28 34 2": {
+  "title": "MSI MAG 341CQP QD-OLED X28 34.2\" 2K WQHD (3440 x 1440) 280Hz Curved Screen UltaWide Gaming Monitor $",
+  "prices": {
+   "579.99": "2026-12-18"
   }
  }
 }

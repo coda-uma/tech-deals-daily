@@ -786,7 +786,7 @@
   }
  },
  "acer predator orion gaming desktop intel core ultra": {
-  "title": "Acer - Predator Orion Gaming Desktop - Intel Core Ultra 7 265KF 2024 - GeForce RTX 5060 Ti - 16GB DD",
+  "title": "Acer - Predator Orion Gaming Desktop - Intel Core Ultra 7 265KF 2024 - GeForce RTX 5060 Ti (16gb vra",
   "prices": {
    "1279.99": "2026-12-18"
   }
@@ -888,7 +888,7 @@
   }
  },
  "15 3 lenovo legion 5a wqxga gaming laptop": {
-  "title": "15.3\" Lenovo Legion 5a WQXGA Gaming Laptop: 165Hz, OLED, Ryzen 7 250, GTX 5070, 16GB RAM, 512GB SSD ",
+  "title": "15.3\" Lenovo Legion 5a WQXGA Gaming Laptop: 165Hz, OLED, Ryzen 7 250, RTX 5070, 16GB RAM, 512GB SSD ",
   "prices": {
    "1299.00": "2026-12-18"
   }
@@ -916,5 +916,67 @@
   "prices": {
    "579.99": "2026-12-18"
   }
+ },
+ "apple macbook air 15 3 laptop m5 chip": {
+  "title": "Apple MacBook Air 15.3\" Laptop w/ M5 Chip, 16GB RAM & 1TB SSD (Blue or Black) $1399.99 + Free Shippi",
+  "prices": {
+   "1399.99": "2026-12-18"
+  }
+ },
+ "refurbished hp omnibook 5 14 he00 2k touch": {
+  "title": "Refurbished: HP OmniBook 5, 14-he00 (2K) Touch, Snapdragon X Plus, 16GB RAM 512GB Storage W11H $479.",
+  "prices": {
+   "479.99": "2026-12-18"
+  }
+ },
+ "16 msi crosshair max qhd 240hz laptop core": {
+  "title": "16\" MSI Crosshair Max QHD+ 240Hz Laptop: Core Ultra 7 255HX, RTX 5060, 16GB RAM, 1TB SSD (2026) $114",
+  "prices": {
+   "1149.00": "2026-12-18"
+  }
+ },
+ "hp omnibook 3 laptop snapdragon x1 26 100": {
+  "title": "HP OmniBook 3 Laptop: Snapdragon X1-26-100, 14\" 1200p OLED, 16GB DDR5, 256GB SSD - Open Box $355",
+  "prices": {
+   "355.00": "2026-12-18"
+  }
+ },
+ "gmktec k15 mini pc intel core ultra 5": {
+  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
+  "prices": {}
+ },
+ "cyberpowerpc gaming desktop intel core ultra 7 265f": {
+  "title": "CyberPowerPC Gaming Desktop: Intel Core Ultra 7 265F, RTX 5070, 32GB DDR5, 2TB SSD $1949",
+  "prices": {
+   "1949.00": "2026-12-18"
+  }
+ },
+ "omen 16 slim 16 fhd ips 165hz intel": {
+  "title": "The OMEN 16 Slim: 16\" FHD+ IPS 165Hz, Intel Ultra 5 255H, RTX 5050, 16GB DDR5, 512SSD $999",
+  "prices": {
+   "999.00": "2026-12-18"
+  }
+ },
+ "asus tuf gaming a16 16 fhd 165hz gaming": {
+  "title": "ASUS - TUF Gaming A16 16\" FHD+ 165Hz Gaming Laptop - AMD Ryzen 9 270 - 32GB RAM - NVIDIA GeForce RTX",
+  "prices": {
+   "1457.99": "2026-12-18"
+  }
+ },
+ "hp omnibook 7 flip 16 fhd ips touch": {
+  "title": "HP OmniBook 7 Flip: 16\" FHD+ IPS Touch, Intel Ultra 5 226V, 16GB LPDDR5, 512GB SSD w/ 2-Year HP Care",
+  "prices": {
+   "649.00": "2026-12-18"
+  }
+ },
+ "msi pro a620am b evo micro atx am5": {
+  "title": "$58.79: MSI PRO A620AM-B EVO Micro-ATX AM5 Motherboard",
+  "prices": {
+   "58.79": "2026-12-18"
+  }
+ },
+ "asus rog swift 27 dual mode 2k 540hz": {
+  "title": "ASUS - ROG Swift 27\" Dual Mode (2K 540Hz, HD 720Hz) OLED 0.02ms Gaming Monitor with FreeSync Premium",
+  "prices": {}
  }
 }
