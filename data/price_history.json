@@ -1059,7 +1059,8 @@
  "hp omnibook x flip 2 1 16 2k": {
   "title": "$849.99 HP OmniBook X Flip 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 RAM 16GB SSD 1TB",
   "prices": {
-   "849.99": "2026-12-19"
+   "849.99": "2026-12-19",
+   "749.99": "2026-12-19"
   }
  },
  "msi cyborg 17 17 3 144hz gaming laptop": {
@@ -1092,14 +1093,38 @@
    "679.99": "2026-12-19"
   }
  },
- "gmktec k15 mini pc intel core ultra 5": {
-  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
-  "prices": {}
- },
  "logitech pro x2 superstrike lightspeed lightweight wireless gaming": {
   "title": "$129.99 Logitech PRO X2 SUPERSTRIKE LIGHTSPEED Lightweight Wireless Gaming Mouse with Customizable C",
   "prices": {
    "129.99": "2026-12-19"
+  }
+ },
+ "intel core i9 14900k 24 core lga 1700": {
+  "title": "Intel Core i9-14900K 24-Core LGA 1700 Desktop Processor $349.99",
+  "prices": {
+   "349.99": "2026-12-19"
+  }
+ },
+ "thermaltake versa i570s gaming desktop": {
+  "title": "Thermaltake Versa i570S Gaming Desktop $1999.99",
+  "prices": {
+   "1999.99": "2026-12-19"
+  }
+ },
+ "gmktec k15 mini pc intel core ultra 5": {
+  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
+  "prices": {}
+ },
+ "lenovo yoga 7a 2 1 16 2k oled": {
+  "title": "$1099 Lenovo Yoga 7a 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 512GB SSD Bac",
+  "prices": {
+   "1099.00": "2026-12-19"
+  }
+ },
+ "lg ultragear 45 oled dual mode 5k2k wuhd": {
+  "title": "YMMV - LG - UltraGear 45\" OLED Dual Mode (5K2K WUHD 165Hz, WFHD 330Hz) 0.03ms G-Sync/FreeSync Premiu",
+  "prices": {
+   "399.00": "2026-12-19"
   }
  },
  "asus rog swift 27 dual mode 2k 540hz": {

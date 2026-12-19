@@ -792,9 +792,10 @@
   }
  },
  "asus rog strix 27 4k oled 240hz 0": {
-  "title": "$649 ASUS ROG Strix 27\" 4K OLED 240Hz 0.03ms Gaming Monitor with FreeSync Premium Pro and HDR (Displ",
+  "title": "$649.99 ASUS ROG Strix 27\" 4K OLED 240Hz 0.03ms Gaming Monitor with FreeSync Premium Pro and HDR (Di",
   "prices": {
-   "649.00": "2026-12-19"
+   "649.00": "2026-12-19",
+   "649.99": "2026-12-19"
   }
  },
  "samsung 27 odyssey g5 g53f 1440p 200hz ips": {
@@ -983,10 +984,6 @@
    "1849.99": "2026-12-19"
   }
  },
- "gmktec k15 mini pc intel core ultra 5": {
-  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
-  "prices": {}
- },
  "apple 2024 macbook pro laptop m4 pro 12": {
   "title": "Apple 2024 MacBook Pro Laptop with M4 Pro, 12‑core CPU, 16‑core GPU: Built for Apple Intelligence 14",
   "prices": {
@@ -1024,7 +1021,7 @@
   }
  },
  "apple macbook pro 16 2 m4 pro 24gb": {
-  "title": "Apple MacBook Pro: 16.2\", M4 Pro, 24GB RAM, 512GB SSD $2159.1",
+  "title": "Apple MacBook Pro: 16.2\", M4 Pro, 24GB RAM, 512GB SSD $2159.10",
   "prices": {
    "2159.10": "2026-12-19"
   }
@@ -1057,6 +1054,52 @@
   "title": "Open Boxes: Lenovo Yoga 7a 2-in-1: 14\" FHD+ OLED Touch, Ryzen AI 5 430, 16GB LPDDR5, 512GB SSD $561.",
   "prices": {
    "561.99": "2026-12-19"
+  }
+ },
+ "hp omnibook x flip 2 1 16 2k": {
+  "title": "$849.99 HP OmniBook X Flip 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 RAM 16GB SSD 1TB",
+  "prices": {
+   "849.99": "2026-12-19"
+  }
+ },
+ "msi cyborg 17 17 3 144hz gaming laptop": {
+  "title": "$999.99 MSI Cyborg 17 17.3\" 144Hz Gaming Laptop Intel Core 5 210H 16GB RAM 512GB SSD, NVIDIA RTX 506",
+  "prices": {
+   "999.99": "2026-12-19"
+  }
+ },
+ "asus zenbook 14 14 2k oled laptop snapdragon": {
+  "title": "$599.99 ASUS Zenbook 14 14\" 2K OLED Laptop Snapdragon X1-26-100 16GB RAM 256GB SSD Copilot+ Backlit ",
+  "prices": {
+   "599.99": "2026-12-19"
+  }
+ },
+ "asus zenbook 14 14 2k oled touchscreen laptop": {
+  "title": "$899.99 ASUS Zenbook 14 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 9 465 16GB RAM 512GB SSD Copilot",
+  "prices": {
+   "899.99": "2026-12-19"
+  }
+ },
+ "hp omnibook 3 14 2k oled laptop snapdragon": {
+  "title": "$475.99 HP OmniBook 3 14\" 2K OLED Laptop Snapdragon X, 16GB RAM, 256GB SSD",
+  "prices": {
+   "475.99": "2026-12-19"
+  }
+ },
+ "dell xps 2026 13 4 qhd ips 120hz": {
+  "title": "Dell XPS (2026): 13.4\" QHD+ IPS 120Hz Touch, Intel Core 5 320, 16GB LPDDR5X, 512GB SSD $679.99",
+  "prices": {
+   "679.99": "2026-12-19"
+  }
+ },
+ "gmktec k15 mini pc intel core ultra 5": {
+  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
+  "prices": {}
+ },
+ "logitech pro x2 superstrike lightspeed lightweight wireless gaming": {
+  "title": "$129.99 Logitech PRO X2 SUPERSTRIKE LIGHTSPEED Lightweight Wireless Gaming Mouse with Customizable C",
+  "prices": {
+   "129.99": "2026-12-19"
   }
  },
  "asus rog swift 27 dual mode 2k 540hz": {
