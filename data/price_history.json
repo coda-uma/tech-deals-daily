@@ -8,43 +8,43 @@
  "cert refurb msi crosshair a18 hx 18 qhd": {
   "title": "Cert. Refurb: MSI Crosshair A18 HX: 18\" QHD+ IPS 240Hz, Ryzen 9 8940HX, RTX 5070, 32GB DDR5, 1TB SSD",
   "prices": {
-   "1499.99": "2026-12-18"
+   "1499.99": "2026-12-19"
   }
  },
  "cert refurb msi vector a18 hx 18 qhd": {
   "title": "Cert. Refurb: MSI Vector A18 HX: 18\" QHD+ 240Hz IPS, Ryzen 9 9955HX, RTX 5080, 64GB DDR5, 2TB SSD $2",
   "prices": {
-   "2699.99": "2026-12-18"
+   "2699.99": "2026-12-19"
   }
  },
  "cert refurb msi crosshair 16 hx 16 qhd": {
   "title": "Cert. Refurb: MSI Crosshair 16 HX: 16\" QHD+ IPS 240Hz, i9-14900HX, RTX 5070, 16GB DDR5, 512GB SSD $1",
   "prices": {
-   "1299.99": "2026-12-18"
+   "1299.99": "2026-12-19"
   }
  },
  "cert refurb msi crosshair 16 max hx 16": {
   "title": "Cert. Refurb: MSI Crosshair 16 Max HX: 16\" QHD+ OLED 165Hz, Intel Ultra 9 290HX Plus, RTX 5070, 32GB",
   "prices": {
-   "1399.99": "2026-12-18"
+   "1399.99": "2026-12-19"
   }
  },
  "cert refurb msi raider 16 max hx 2026": {
   "title": "Cert. Refurb: MSI Raider 16 Max HX (2026): 16\" QHD+ 240Hz OLED, Intel Ultra 9 290HX Plus, RTX 5070Ti",
   "prices": {
-   "1849.99": "2026-12-18"
+   "1849.99": "2026-12-19"
   }
  },
  "cyberpowerpc gamer supreme gaming pc intel ultra 9": {
   "title": "CyberPowerPC Gamer Supreme Gaming PC: Intel Ultra 9 285, RTX 5070 Ti, 32GB DDR5, 2TB SSD $2479.99",
   "prices": {
-   "2479.99": "2026-12-18"
+   "2479.99": "2026-12-19"
   }
  },
  "alienware 18 area 51 18 wqxga ips 300hz": {
   "title": "Alienware 18 Area-51: 18\" WQXGA IPS 300Hz, Intel Ultra 9 290HX Plus, RTX 5080, 32GB DDR5, 1TB SSD $2",
   "prices": {
-   "2999.99": "2026-12-18"
+   "2999.99": "2026-12-19"
   }
  },
  "alienware aurora gaming pc intel ultra 7 265kf": {
@@ -56,8 +56,8 @@
  "gigabyte gaming a16 16 fhd 165hz ryzen 7": {
   "title": "GIGABYTE Gaming A16: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB DDR5, 1TB SSD $1139.99",
   "prices": {
-   "1139.99": "2026-12-18",
-   "1199.99": "2026-12-18"
+   "1139.99": "2026-12-19",
+   "1199.99": "2026-12-19"
   }
  },
  "gigabyte gaming a16 laptop 165hz fhd amd ryzen": {
@@ -69,25 +69,25 @@
  "lenovo ideapad slim 5i 16 fhd ips intel": {
   "title": "Lenovo IdeaPad Slim 5i: 16\" FHD+ IPS, Intel Ultra 5 322, 16GB LPDDR5, 1TB SSD $699.99",
   "prices": {
-   "699.99": "2026-12-18"
+   "699.99": "2026-12-19"
   }
  },
  "lenovo ideapad slim 3 open boxes 15 3": {
   "title": "YMMV: Lenovo IdeaPad Slim 3 (Open Boxes): 15.3\" FHD+ IPS Touch, Ryzen 7 170, 16GB DDR5, 512GB SSD $3",
   "prices": {
-   "395.99": "2026-12-18"
+   "395.99": "2026-12-19"
   }
  },
  "asus tuf gaming b650e wifi am5 atx motherboard": {
   "title": "ASUS TUF GAMING B650E-PLUS WIFI AM5 ATX Motherboard $132.99 at Best Buy",
   "prices": {
-   "132.99": "2026-12-18"
+   "132.99": "2026-12-19"
   }
  },
  "bundle amd ryzen 7 7800x3d gigabyte b650m aorus": {
   "title": "Bundle: AMD Ryzen 7 7800X3D + GIGABYTE B650M AORUS ELITE AX + ASRock Pro 750W PSU $460 + Free Shippi",
   "prices": {
-   "460.00": "2026-12-18"
+   "460.00": "2026-12-19"
   }
  },
  "micro center amd ryzen 7 9800x3d am5 4": {
@@ -105,7 +105,7 @@
  "bundle amd ryzen 5 9600x gigabyte b650m aorus": {
   "title": "[Bundle] AMD Ryzen 5 9600X + GIGABYTE B650M AORUS Elite AX ICE + Team Group 16GB DDR5-6000 + ASRock ",
   "prices": {
-   "470.00": "2026-12-18"
+   "470.00": "2026-12-19"
   }
  },
  "asus rog gaming desktop ryzen 9 9950x3d rx": {
@@ -165,7 +165,7 @@
  "amazon dockcase explorer edition m 2 nvme ssd": {
   "title": "Amazon - DOCKCASE Explorer Edition M.2 NVMe SSD Enclosure, USB-C 10Gbps - $32.99",
   "prices": {
-   "32.99": "2026-12-18"
+   "32.99": "2026-12-19"
   }
  },
  "stormcraft gaming pc viper intel core i5 14400f": {
@@ -219,31 +219,31 @@
  "apple macbook pro 2026 14 m6 16gb ram": {
   "title": "Apple MacBook Pro (2026): 14\", M6, 16GB RAM, 1TB SSD, w/ 96W Power Adapter $1719",
   "prices": {
-   "1719.00": "2026-12-18"
+   "1719.00": "2026-12-19"
   }
  },
  "apple macbook pro 2026 14 2 m6 32gb": {
   "title": "Apple MacBook Pro (2026): 14.2\", M6, 32GB RAM, 1TB SSD $2199",
   "prices": {
-   "2199.00": "2026-12-18"
+   "2199.00": "2026-12-19"
   }
  },
  "open box apple macbook pro 14 m5 pro": {
   "title": "Open Box Apple MacBook Pro 14\" M5 Pro 24GB 1TB 16-core GPU Space Black MGDR4LL/A $1949",
   "prices": {
-   "1949.00": "2026-12-18"
+   "1949.00": "2026-12-19"
   }
  },
  "apple macbook neo laptop 13 2408x1506 a18 pro": {
   "title": "Apple MacBook Neo Laptop: 13\" 2408x1506, A18 Pro Chip, 8GB RAM, 512GB SSD $649 + Free Shipping",
   "prices": {
-   "649.00": "2026-12-18"
+   "649.00": "2026-12-19"
   }
  },
  "apple 15 macbook air m5 chip 10 core": {
   "title": "$1199 Apple 15\" MacBook Air with M5 chip, 10 core CPU / 10 core GPU, 16GB Memory, 512GB SSD",
   "prices": {
-   "1199.00": "2026-12-18"
+   "1199.00": "2026-12-19"
   }
  },
  "apple mac studio 3 year applecare plan m4": {
@@ -292,7 +292,7 @@
   "title": "15.6\" MSI Cyborg 144Hz FHD Gaming Laptop: AMD Ryzen 7 260, RTX 5050, 16GB RAM, 512GB SSD $899 @Walma",
   "prices": {
    "1199.00": "2026-12-17",
-   "899.00": "2026-12-18"
+   "899.00": "2026-12-19"
   }
  },
  "16 msi crosshair qhd 240hz gaming laptop intel": {
@@ -310,13 +310,13 @@
  "kamrui e1 amd ryzen 5 3500u up to": {
   "title": "PRIME: KAMRUI E1 AMD Ryzen 5 3500U Up to 3.7GHz 8GB DDR4 RAM 256GB M.2 SSD $220.99 AC",
   "prices": {
-   "220.99": "2026-12-18"
+   "220.99": "2026-12-19"
   }
  },
  "lenovo v15 gen 4 laptop 15 6 1080p": {
   "title": "Lenovo V15 Gen 4 Laptop: 15.6\" 1080p, Ryzen 5 5625U, 16GB RAM, 512GB SSD $499 + Free S/H",
   "prices": {
-   "499.00": "2026-12-18"
+   "499.00": "2026-12-19"
   }
  },
  "acemagic k1 mini pc amd ryzen 5 7430u": {
@@ -358,13 +358,13 @@
  "lenovo slim 7i aura edition laptop 14 1200p": {
   "title": "Lenovo Slim 7i Aura Edition Laptop: 14\" 1200p OLED touchscreen, Ultra 7 355, 16GB RAM, 512GB SSD $80",
   "prices": {
-   "800.00": "2026-12-18"
+   "800.00": "2026-12-19"
   }
  },
  "lenovo yoga 7a 2 1 laptop 14 1200p": {
   "title": "Lenovo Yoga 7a 2-in-1 Laptop: 14\" 1200p OLED Touch, Ryzen AI 5 430, 16GB RAM, 1TB SSD $800 + Free S/",
   "prices": {
-   "800.00": "2026-12-18"
+   "800.00": "2026-12-19"
   }
  },
  "asus expertbook b5 14 qhd ips intel ultra": {
@@ -388,7 +388,7 @@
  "thermalright wonder vision 360 turbo argb 360mm aio": {
   "title": "Thermalright Wonder Vision 360 Turbo ARGB 360mm AIO CPU Liquid Cooler w/ 6.67\" 2400x1080 60Hz 3D Cur",
   "prices": {
-   "171.12": "2026-12-18"
+   "171.12": "2026-12-19"
   }
  },
  "micro center amd ryzen 7 9800x3d asus tuf": {
@@ -412,44 +412,44 @@
  "refurbished 32m2v 32 mini led 4k 144hz ips": {
   "title": "Refurbished 32M2V | 32\" Mini-LED 4K 144Hz IPS Black Gaming Monitor | INNOCN $309.99",
   "prices": {
-   "309.99": "2026-12-18"
+   "309.99": "2026-12-19"
   }
  },
  "fs staples sansui 27 curved wqhd va 200hz": {
   "title": "$130 FS STAPLES Sansui 27\" Curved WQHD VA 200Hz Adaptive-Sync Gaming Monitor, Black",
   "prices": {
-   "130.00": "2026-12-18"
+   "130.00": "2026-12-19"
   }
  },
  "ebay dell 22 p2222h ips monitor 1080p 60hz": {
   "title": "(eBay) Dell 22\" P2222H IPS Monitor 1080p 60hz Refurbished - Excellent $58.99 w/ Code + Free Shipping",
   "prices": {
-   "58.99": "2026-12-18"
+   "58.99": "2026-12-19"
   }
  },
  "samsung 34 viewfinity s50gc series ultra wqhd monitor": {
   "title": "SAMSUNG 34\" ViewFinity S50GC Series Ultra-WQHD Monitor $189.99",
   "prices": {
-   "189.99": "2026-12-18"
+   "189.99": "2026-12-19"
   }
  },
  "samsung 27 viewfinity s7 s70d 4k uhd hdr10": {
   "title": "Samsung 27\" ViewFinity S7 (S70D) 4K UHD HDR10 Monitor $149 + Free Shipping at Walmart",
   "prices": {
-   "149.00": "2026-12-18"
+   "149.00": "2026-12-19"
   }
  },
  "asus rog strix 32 4k oled 240hz 0": {
   "title": "$899.99 ASUS ROG Strix 32\" 4K OLED 240Hz 0.03ms Gaming Monitor with G-SYNC/FreeSync Premium Pro and ",
   "prices": {
-   "769.99": "2026-12-18",
-   "899.99": "2026-12-18"
+   "769.99": "2026-12-19",
+   "899.99": "2026-12-19"
   }
  },
  "asus rog xg32ucwmg 32 inch 4k 240hz 03ms": {
   "title": "$799.99 ASUS ROG XG32UCWMG 32 Inch 4K 240Hz .03ms Glossy OLED G-SYNC Gaming Monitor",
   "prices": {
-   "799.99": "2026-12-18"
+   "799.99": "2026-12-19"
   }
  },
  "fs woot acer v6 v246hql 23 6 full": {
@@ -521,50 +521,50 @@
  "terramaster release f4 213 4 bay nas ddr5": {
   "title": "TerraMaster New Release: F4-213 4-Bay NAS, DDR5 4G, ARM 8-Core CPU, 10% off, $359.99 Delivered",
   "prices": {
-   "359.99": "2026-12-18"
+   "359.99": "2026-12-19"
   }
  },
  "msi mag 321upxw 32 4k 165hz qd oled": {
   "title": "MSI MAG 321UPXW 32\" 4K 165Hz QD-OLED Gaming Monitor $599.99",
   "prices": {
-   "599.99": "2026-12-18"
+   "599.99": "2026-12-19"
   }
  },
  "msi stealth a18 ai 18 uhd 120hz mini": {
   "title": "MSI Stealth A18 AI+: 18\" UHD+ 120Hz Mini-LED, RTX 5090, Ryzen AI 9 HX 370, 64GB DDR5, 2TB SSD $3749",
   "prices": {
-   "3749.00": "2026-12-18"
+   "3749.00": "2026-12-19"
   }
  },
  "msi refurbished laptop modern 15 ai c1mog 275": {
   "title": "MSI Refurbished Laptop Modern 15 H AI C1MOG-275 | Intel Core Ultra 5 125H | 15.6” FHD 60Hz IPS-Level",
   "prices": {
    "599.00": "2026-12-17",
-   "600.00": "2026-12-18"
+   "600.00": "2026-12-19"
   }
  },
  "oem amd ryzen 7 7800x3d 8 core 4": {
   "title": "OEM: AMD Ryzen 7 7800X3D | 8-Core 4.2GHz AM5 3D V-Cache CPU OEM and Bonus 2 Gram Thermal Compound $2",
   "prices": {
-   "299.99": "2026-12-18"
+   "299.99": "2026-12-19"
   }
  },
  "bundle ryzen 7 7800x3d cpu msi mag x870e": {
   "title": "[Bundle] Ryzen 7 7800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 32GB V-Color RAM + 750W PSU $895 +",
   "prices": {
-   "895.00": "2026-12-18"
+   "895.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 9800x3d cpu msi mag x870e": {
   "title": "[Bundle] Ryzen 7 9800X3D CPU + MSI MAG X870E GAMING MAX WIFI MB + 240mm AIO $513 + Free Shipping",
   "prices": {
-   "513.00": "2026-12-18"
+   "513.00": "2026-12-19"
   }
  },
  "gigabyte a16 laptop 16 fhd 165hz ryzen 7": {
   "title": "GIGABYTE A16 Laptop: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB RAM, 1TB SSD $1140 + Free S&H",
   "prices": {
-   "1140.00": "2026-12-18"
+   "1140.00": "2026-12-19"
   }
  },
  "dell 15 3 2k touchscreen laptop intel core": {
@@ -582,50 +582,50 @@
  "bundle ryzen 7 5800x3d cpu asus tuf gaming": {
   "title": "[Bundle] Ryzen 7 5800X3D CPU + ASUS TUF Gaming B550-PLUS WIFI II MB + 32GB Team DDR4 RAM + 240mm AIO",
   "prices": {
-   "615.00": "2026-12-18"
+   "615.00": "2026-12-19"
   }
  },
  "bundle ryzen 5 5600x cpu asus tuf gaming": {
   "title": "[Bundle] Ryzen 5 5600X CPU + ASUS TUF Gaming B550-PLUS WIFI II MB + 32GB Team DDR4 RAM + H&R Block 2",
   "prices": {
-   "419.00": "2026-12-18"
+   "419.00": "2026-12-19"
   }
  },
  "bundle ryzen 5 5600x cpu gigabyte b550 eagle": {
   "title": "[Bundle] Ryzen 5 5600X CPU + Gigabyte B550 Eagle WIFI6 MB + 32GB Team DDR4 RAM + H&R Block 2026 Delu",
   "prices": {
-   "379.00": "2026-12-18"
+   "379.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 5800x3d cpu gigabyte b550 eagle": {
   "title": "[Bundle] Ryzen 7 5800X3D CPU + Gigabyte B550 Eagle WIFI6 MB + 240mm AIO $370 + $5.99 Shipping",
   "prices": {
-   "580.00": "2026-12-18",
-   "370.00": "2026-12-18"
+   "580.00": "2026-12-19",
+   "370.00": "2026-12-19"
   }
  },
  "bundle ryzen 5 5500f cpu asus tuf b550": {
   "title": "[Bundle] Ryzen 5 5500F CPU + ASUS TUF B550-PLUS WIFI II MB + H&R Block Deluxe + State $170 + Free Sh",
   "prices": {
-   "170.00": "2026-12-18"
+   "170.00": "2026-12-19"
   }
  },
  "gamdias atx 3 1 pcie 5 1 850w": {
   "title": "GAMDIAS ATX 3.1 & PCIe 5.1 850W Bronze PSU, 850W Gaming Power Supply, 80+ Bronze ATX Gold 12V Power ",
   "prices": {
-   "35.00": "2026-12-18"
+   "35.00": "2026-12-19"
   }
  },
  "sword of sea pc game": {
   "title": "Sword of the Sea (PC Game) $17.99",
   "prices": {
-   "17.99": "2026-12-18"
+   "17.99": "2026-12-19"
   }
  },
  "lenovo ultrawide 34 3440 x 1440 qhd va": {
   "title": "Lenovo Ultrawide 34\" 3440 x 1440 QHD VA 120Hz Curved Monitor (L34W-4C) - $194.39",
   "prices": {
-   "194.39": "2026-12-18"
+   "194.39": "2026-12-19"
   }
  },
  "amz 34 alienware aw3425dw 240hz 3440x1440 ultrawide qd": {
@@ -637,68 +637,68 @@
  "34 z edge 3440x1440 uwqhd 165hz curved va": {
   "title": "34\" Z-Edge 3440x1440 UWQHD 165Hz Curved VA Gaming Monitor $189.99 + Free Shipping",
   "prices": {
-   "189.99": "2026-12-18"
+   "189.99": "2026-12-19"
   }
  },
  "bundle ryzen 9 9950x3d cpu asus rog strix": {
   "title": "[Bundle] Ryzen 9 9950X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $799 + Free Shippin",
   "prices": {
-   "799.00": "2026-12-18"
+   "799.00": "2026-12-19"
   }
  },
  "bundle ryzen 9 9950x3d2 cpu asus rog strix": {
   "title": "[Bundle] Ryzen 9 9950X3D2 CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $989 + Free Shippi",
   "prices": {
-   "989.00": "2026-12-18"
+   "989.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 7800x3d cpu gigabyte b650m aorus": {
   "title": "[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M AORUS ELITE AX ICE MB + 750W PSU $410 + Free Shipping",
   "prices": {
-   "410.00": "2026-12-18"
+   "410.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 7800x3d cpu gigabyte b650m k": {
   "title": "[Bundle] Ryzen 7 7800X3D CPU + Gigabyte B650M K MB + 750W PSU $370 + Free Shipping",
   "prices": {
-   "370.00": "2026-12-18"
+   "370.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 9800x3d cpu asus tuf x870e": {
   "title": "[Bundle] Ryzen 7 9800X3D CPU + ASUS TUF X870E-PLUS WIFI7 MB + 240mm AIO $559 + Free Shipping",
   "prices": {
-   "559.00": "2026-12-18"
+   "559.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 9800x3d cpu gigabyte b850 aorus": {
   "title": "[Bundle] Ryzen 7 9800X3D CPU + Gigabyte B850 AORUS ELITE WIFI7 ICE MB + 240mm AIO $499 + Free Shippi",
   "prices": {
-   "499.00": "2026-12-18"
+   "499.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 9800x3d cpu asus rog strix": {
   "title": "[Bundle] Ryzen 7 9800X3D CPU + ASUS ROG STRIX X870E-E GAMING WIFI MB + 240mm AIO $659 + Free Shippin",
   "prices": {
-   "659.00": "2026-12-18"
+   "659.00": "2026-12-19"
   }
  },
  "bundle ryzen 7 9800x3d cpu gigabyte x870 aorus": {
   "title": "[Bundle] Ryzen 7 9800X3D CPU + Gigabyte X870 AORUS ELITE WIFI7 MB + 240mm AIO $519 + Free Shipping",
   "prices": {
-   "529.00": "2026-12-18",
-   "519.00": "2026-12-18"
+   "529.00": "2026-12-19",
+   "519.00": "2026-12-19"
   }
  },
  "bundle ryzen 5 9600x cpu asus tuf b850m": {
   "title": "[Bundle] Ryzen 5 9600X CPU + ASUS TUF B850M-E WiFi MB + 750W PSU $275 + Free Shipping",
   "prices": {
-   "275.00": "2026-12-18"
+   "275.00": "2026-12-19"
   }
  },
  "hp omnibook x 16 1920x1200 oled touchscreen laptop": {
   "title": "HP OmniBook X 16\" 1920x1200 OLED Touchscreen Laptop w/ Snapdragon X2 Elite, 24GB RAM & 512GB SSD (De",
   "prices": {
-   "749.99": "2026-12-18"
+   "749.99": "2026-12-19"
   }
  },
  "hp omnibook x 16 2026 16 fhd oled": {
@@ -710,7 +710,7 @@
  "ibuypower trace gaming desktop pc intel core ultra": {
   "title": "iBUYPOWER - Trace Gaming Desktop PC Intel Core Ultra 7 265F 2025 NVIDIA GeForce RTX 5060Ti 16GB 32GB",
   "prices": {
-   "1899.99": "2026-12-18"
+   "1899.99": "2026-12-19"
   }
  },
  "lenovo yoga 7i 2 1 16 fhd ips": {
@@ -746,25 +746,25 @@
  "samsung 27 odyssey g5 g50f qhd 180hz fast": {
   "title": "$159.99: Samsung 27\" Odyssey G5 G50F QHD 180Hz Fast IPS Gaming Monitor at Best Buy",
   "prices": {
-   "159.99": "2026-12-18"
+   "159.99": "2026-12-19"
   }
  },
  "asus zenbook a14 2026 14 fhd oled snapdragon": {
   "title": "ASUS ZenBook A14 (2026): 14” FHD+ OLED, Snapdragon X2 Elite X2E-88-100, 16GB LPDDR5-9600, 512GB SSD ",
   "prices": {
-   "799.99": "2026-12-18"
+   "799.99": "2026-12-19"
   }
  },
  "asus vm501 desktop ryzen 7 260 16gb ddr5": {
   "title": "ASUS VM501 Desktop: Ryzen 7 260, 16GB DDR5, 512GB SSD $599.99",
   "prices": {
-   "599.99": "2026-12-18"
+   "599.99": "2026-12-19"
   }
  },
  "open boxes gigabyte gaming a16 16 fhd ips": {
   "title": "Open Boxes: GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5050, Ryzen 7 170, 16GB DDR5, 512GB SSD $80",
   "prices": {
-   "808.99": "2026-12-18"
+   "808.99": "2026-12-19"
   }
  },
  "asus v16 16 2k gaming laptop intel core": {
@@ -776,55 +776,55 @@
  "apple macbook air m5 laptop 13 6 16gb": {
   "title": "Apple Macbook Air M5 Laptop: 13.6\" 16GB Memory, 512GB SSD $999 & More @Best buy",
   "prices": {
-   "999.00": "2026-12-18"
+   "999.00": "2026-12-19"
   }
  },
  "asus vivobook go 15 15 6 fhd laptop": {
   "title": "ASUS Vivobook Go 15 15.6\" FHD Laptop : AMD Ryzen 5 40 , 16GB RAM, 512GB SSD $399.99",
   "prices": {
-   "399.99": "2026-12-18"
+   "399.99": "2026-12-19"
   }
  },
  "acer predator orion gaming desktop intel core ultra": {
   "title": "Acer - Predator Orion Gaming Desktop - Intel Core Ultra 7 265KF 2024 - GeForce RTX 5060 Ti (16gb vra",
   "prices": {
-   "1279.99": "2026-12-18"
+   "1279.99": "2026-12-19"
   }
  },
  "asus rog strix 27 4k oled 240hz 0": {
   "title": "$649 ASUS ROG Strix 27\" 4K OLED 240Hz 0.03ms Gaming Monitor with FreeSync Premium Pro and HDR (Displ",
   "prices": {
-   "649.00": "2026-12-18"
+   "649.00": "2026-12-19"
   }
  },
  "samsung 27 odyssey g5 g53f 1440p 200hz ips": {
   "title": "Samsung 27” Odyssey G5 G53F 1440p 200Hz IPS Gaming Monitor $149",
   "prices": {
-   "149.00": "2026-12-18"
+   "149.00": "2026-12-19"
   }
  },
  "asus tuf gaming 27 fhd ips 200hz 0": {
   "title": "$129.99 ASUS TUF Gaming 27\" FHD IPS 200Hz 0.3ms Gaming Monitor with G-SYNC/FreeSync Premium and HDR ",
   "prices": {
-   "129.99": "2026-12-18"
+   "129.99": "2026-12-19"
   }
  },
  "15 6 aoc 1080p 60hz portable ips monitor": {
   "title": "$59.99* | 15.6\" AOC 1080p 60Hz Portable IPS Monitor w/ USB-C, Mini HDMI & Built-In Speakers at Amazo",
   "prices": {
-   "59.99": "2026-12-18"
+   "59.99": "2026-12-19"
   }
  },
  "cooler master mwe v2 850w 80 gold full": {
   "title": "[AC] $79.35* | Cooler Master MWE V2 850W 80+ Gold Full Modular ATX Power Supply at Amazon",
   "prices": {
-   "79.35": "2026-12-18"
+   "79.35": "2026-12-19"
   }
  },
  "asus vivobook 16 162k laptop amd ryzen 5": {
   "title": "ASUS - Vivobook 16 162K Laptop - AMD Ryzen 5 3501U - 8GB, 256GB $330",
   "prices": {
-   "330.00": "2026-12-18"
+   "330.00": "2026-12-19"
   }
  },
  "apple macbook air laptop m5 chip 2026 13": {
@@ -848,49 +848,49 @@
  "msi cyborg 15 6 fhd ips 144hz intel": {
   "title": "MSI Cyborg: 15.6\" FHD IPS 144Hz, Intel Core 7 240H, RTX 5060, 16GB DDR5, 1TB SSD $999",
   "prices": {
-   "999.00": "2026-12-18"
+   "999.00": "2026-12-19"
   }
  },
  "msi crosshair laptop 16 qhd 240hz ryzen 7": {
   "title": "MSI Crosshair Laptop: 16\" QHD+ 240Hz, Ryzen 7 8840HX, 5060, 16GB DDR5, 1TB SSD $1099 @Walmart",
   "prices": {
-   "1099.00": "2026-12-18"
+   "1099.00": "2026-12-19"
   }
  },
  "b m micro center intel core ultra 5": {
   "title": "B&M Micro Center Intel Core Ultra 5 32gb DDR5 ASUS B860M $499.99 CPU RAM MOTHERBOARD BUNDLE",
   "prices": {
-   "499.99": "2026-12-18"
+   "499.99": "2026-12-19"
   }
  },
  "certified refurbished dell latitude 5440 14 fhd laptop": {
   "title": "Certified Refurbished: Dell Latitude 5440 14\" FHD Laptop, Intel Core i7-1365U, 32GB RAM, 256GB SSD, ",
   "prices": {
-   "500.00": "2026-12-18"
+   "500.00": "2026-12-19"
   }
  },
  "asus a32 atx gaming pc case 4 argb": {
   "title": "$89.99: ASUS A32 Plus ATX Gaming PC Case w/ 4 ARGB Fans 360mm Radiator & 420mm GPU Support – Black /",
   "prices": {
-   "89.99": "2026-12-18"
+   "89.99": "2026-12-19"
   }
  },
  "hp omnibook 3 refurb 14 fhd ips touch": {
   "title": "HP OmniBook 3 (Refurb): 14\" FHD+ IPS Touch, Snapdragon X Processor; 16GB LPDDR5, 512GB SSD $399.99",
   "prices": {
-   "399.99": "2026-12-18"
+   "399.99": "2026-12-19"
   }
  },
  "apple mac studio desktop 2026 m5 max 36gb": {
   "title": "Apple Mac Studio Desktop (2026): M5 Max, 36GB RAM, 512GB SSD $1999.99",
   "prices": {
-   "1999.99": "2026-12-18"
+   "1999.99": "2026-12-19"
   }
  },
  "15 3 lenovo legion 5a wqxga gaming laptop": {
   "title": "15.3\" Lenovo Legion 5a WQXGA Gaming Laptop: 165Hz, OLED, Ryzen 7 250, RTX 5070, 16GB RAM, 512GB SSD ",
   "prices": {
-   "1299.00": "2026-12-18"
+   "1299.00": "2026-12-19"
   }
  },
  "lenovo yoga 7i 2 1 16 2k touchscreen": {
@@ -908,71 +908,155 @@
  "6 1 orico 10gbps magnetic usb c hub": {
   "title": "6-in-1 ORICO 10Gbps Magnetic USB-C HUB & M.2 2230 NVMe Enclosure w/ 100W PD (3 Colors) $26.39 + Free",
   "prices": {
-   "26.39": "2026-12-18"
+   "26.39": "2026-12-19"
   }
  },
  "msi mag 341cqp qd oled x28 34 2": {
   "title": "MSI MAG 341CQP QD-OLED X28 34.2\" 2K WQHD (3440 x 1440) 280Hz Curved Screen UltaWide Gaming Monitor $",
   "prices": {
-   "579.99": "2026-12-18"
+   "579.99": "2026-12-19"
   }
  },
  "apple macbook air 15 3 laptop m5 chip": {
   "title": "Apple MacBook Air 15.3\" Laptop w/ M5 Chip, 16GB RAM & 1TB SSD (Blue or Black) $1399.99 + Free Shippi",
   "prices": {
-   "1399.99": "2026-12-18"
+   "1399.99": "2026-12-19"
   }
  },
  "refurbished hp omnibook 5 14 he00 2k touch": {
   "title": "Refurbished: HP OmniBook 5, 14-he00 (2K) Touch, Snapdragon X Plus, 16GB RAM 512GB Storage W11H $479.",
   "prices": {
-   "479.99": "2026-12-18"
+   "479.99": "2026-12-19"
   }
  },
  "16 msi crosshair max qhd 240hz laptop core": {
   "title": "16\" MSI Crosshair Max QHD+ 240Hz Laptop: Core Ultra 7 255HX, RTX 5060, 16GB RAM, 1TB SSD (2026) $114",
   "prices": {
-   "1149.00": "2026-12-18"
+   "1149.00": "2026-12-19"
   }
  },
  "hp omnibook 3 laptop snapdragon x1 26 100": {
   "title": "HP OmniBook 3 Laptop: Snapdragon X1-26-100, 14\" 1200p OLED, 16GB DDR5, 256GB SSD - Open Box $355",
   "prices": {
-   "355.00": "2026-12-18"
+   "355.00": "2026-12-19"
+  }
+ },
+ "cyberpowerpc gaming desktop intel core ultra 7 265f": {
+  "title": "CyberPowerPC Gaming Desktop: Intel Core Ultra 7 265F, RTX 5070, 32GB DDR5, 2TB SSD $1949",
+  "prices": {
+   "1949.00": "2026-12-19"
+  }
+ },
+ "omen 16 slim 16 fhd ips 165hz intel": {
+  "title": "The OMEN 16 Slim: 16\" FHD+ IPS 165Hz, Intel Ultra 5 255H, RTX 5050, 16GB DDR5, 512SSD $999",
+  "prices": {
+   "999.00": "2026-12-19"
+  }
+ },
+ "asus tuf gaming a16 16 fhd 165hz gaming": {
+  "title": "ASUS - TUF Gaming A16 16\" FHD+ 165Hz Gaming Laptop - AMD Ryzen 9 270 - 32GB RAM - NVIDIA GeForce RTX",
+  "prices": {
+   "1457.99": "2026-12-19"
+  }
+ },
+ "hp omnibook 7 flip 16 fhd ips touch": {
+  "title": "YMMV: HP OmniBook 7 Flip: 16\" FHD+ IPS Touch, Intel Ultra 5 226V, 16GB LPDDR5, 512GB SSD w/ 2-Year H",
+  "prices": {
+   "649.00": "2026-12-19"
+  }
+ },
+ "msi pro a620am b evo micro atx am5": {
+  "title": "$58.79: MSI PRO A620AM-B EVO Micro-ATX AM5 Motherboard",
+  "prices": {
+   "58.79": "2026-12-19"
+  }
+ },
+ "members ugreen ax1800 wifi 6 usb dual band": {
+  "title": "Prime Members: UGREEN AX1800 WiFi 6 USB Dual Band Network Desktop Adapter Dongle $18 & More + Free S",
+  "prices": {
+   "18.00": "2026-12-19"
+  }
+ },
+ "lenovo legion pro 5i 2026 16 3k ips": {
+  "title": "Lenovo Legion Pro 5i (2026): 16\" 3K IPS 240Hz, Intel Ultra 7 251HX, RTX 5070, 24GB DDR5, 512GB SSD $",
+  "prices": {
+   "1849.99": "2026-12-19"
   }
  },
  "gmktec k15 mini pc intel core ultra 5": {
   "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
   "prices": {}
  },
- "cyberpowerpc gaming desktop intel core ultra 7 265f": {
-  "title": "CyberPowerPC Gaming Desktop: Intel Core Ultra 7 265F, RTX 5070, 32GB DDR5, 2TB SSD $1949",
+ "apple 2024 macbook pro laptop m4 pro 12": {
+  "title": "Apple 2024 MacBook Pro Laptop with M4 Pro, 12‑core CPU, 16‑core GPU: Built for Apple Intelligence 14",
   "prices": {
-   "1949.00": "2026-12-18"
+   "1949.00": "2026-12-19"
   }
  },
- "omen 16 slim 16 fhd ips 165hz intel": {
-  "title": "The OMEN 16 Slim: 16\" FHD+ IPS 165Hz, Intel Ultra 5 255H, RTX 5050, 16GB DDR5, 512SSD $999",
+ "apple macbook pro 2024 16 2 display apple": {
+  "title": "Apple MacBook Pro (2024) - 16.2\" Display, Apple M4 Pro 14-Core CPU, 20-Core GPU, 24GB RAM, 512GB SSD",
   "prices": {
-   "999.00": "2026-12-18"
+   "2399.00": "2026-12-19"
   }
  },
- "asus tuf gaming a16 16 fhd 165hz gaming": {
-  "title": "ASUS - TUF Gaming A16 16\" FHD+ 165Hz Gaming Laptop - AMD Ryzen 9 270 - 32GB RAM - NVIDIA GeForce RTX",
+ "orico magnetic m 2 nvme ssd enclosure pd": {
+  "title": "[Prime] ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer (AP42P) $16",
   "prices": {
-   "1457.99": "2026-12-18"
+   "16.23": "2026-12-19"
   }
  },
- "hp omnibook 7 flip 16 fhd ips touch": {
-  "title": "HP OmniBook 7 Flip: 16\" FHD+ IPS Touch, Intel Ultra 5 226V, 16GB LPDDR5, 512GB SSD w/ 2-Year HP Care",
+ "lenovo yoga slim 7x 2026 14 fhd oled": {
+  "title": "Lenovo Yoga Slim 7x (2026): 14\" FHD+ OLED Touch, Snapdragon X2E 80 100, 16GB LPDDR5, 1TB SSD $999.99",
   "prices": {
-   "649.00": "2026-12-18"
+   "999.99": "2026-12-19"
   }
  },
- "msi pro a620am b evo micro atx am5": {
-  "title": "$58.79: MSI PRO A620AM-B EVO Micro-ATX AM5 Motherboard",
+ "acer aspire go 15 15 6 fhd ips": {
+  "title": "Acer Aspire Go 15: 15.6\" FHD IPS, Ryzen 5 40, 8GB LPDDR5, 512GB SSD $379.99",
   "prices": {
-   "58.79": "2026-12-18"
+   "379.99": "2026-12-19"
+  }
+ },
+ "apple macbook pro 14 2 m4 pro 24gb": {
+  "title": "Apple MacBook Pro: 14.2\", M4 Pro, 24GB RAM, 512GB SSD $1754.1",
+  "prices": {
+   "1754.10": "2026-12-19"
+  }
+ },
+ "apple macbook pro 16 2 m4 pro 24gb": {
+  "title": "Apple MacBook Pro: 16.2\", M4 Pro, 24GB RAM, 512GB SSD $2159.1",
+  "prices": {
+   "2159.10": "2026-12-19"
+  }
+ },
+ "14 hp omnibook 3 2k oled laptop snapdragon": {
+  "title": "14\" HP OmniBook 3 2K OLED Laptop: Snapdragon X, 16GB RAM, 512GB SSD $549 @Best Buy",
+  "prices": {
+   "549.00": "2026-12-19"
+  }
+ },
+ "dell xps 2026 13 4 3k ips 120hz": {
+  "title": "Dell XPS (2026): 13.4\" 3K IPS 120Hz Touch, Intel Core 5 320, 16GB LPDDR5X, 512GB SSD $679.99",
+  "prices": {
+   "679.99": "2026-12-19"
+  }
+ },
+ "open boxes hp omnibook x flip 16 fhd": {
+  "title": "Open Boxes: HP OmniBook X Flip: 16\" FHD+ OLED Touch, Ryzen AI 7 445, 16GB LPDDR5, 1TB SSD $679.99",
+  "prices": {
+   "679.99": "2026-12-19"
+  }
+ },
+ "sandisk professional pro g40 2tb thunderbolt external ssd": {
+  "title": "SanDisk Professional PRO-G40 2TB Thunderbolt External SSD (Refurbished) $269.99",
+  "prices": {
+   "269.99": "2026-12-19"
+  }
+ },
+ "open boxes lenovo yoga 7a 2 1 14": {
+  "title": "Open Boxes: Lenovo Yoga 7a 2-in-1: 14\" FHD+ OLED Touch, Ryzen AI 5 430, 16GB LPDDR5, 512GB SSD $561.",
+  "prices": {
+   "561.99": "2026-12-19"
   }
  },
  "asus rog swift 27 dual mode 2k 540hz": {
