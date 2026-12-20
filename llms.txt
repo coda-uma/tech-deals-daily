@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2026-12-19T13:19:19-05:00
-Live deals: 107 · Estimated savings vs avg: $1,359 across 12 deal(s)
+Last data refresh: 2026-12-19T19:17:34-05:00
+Live deals: 112 · Estimated savings vs avg: $1,479 across 13 deal(s)
 
 ## Machine-readable data
 
@@ -25,7 +25,6 @@ Live deals: 107 · Estimated savings vs avg: $1,359 across 12 deal(s)
 - [Apple 2024 MacBook Pro Laptop with M4 Pro, 12‑core CPU, 16‑core GPU: Built for Apple Intelligence 14.2-inch $1949](https://coda-uma.github.io/tech-deals-daily/deal/97fdd916ffe716d5/): $1949 — 10% off — est. save $217
 - [Apple MacBook Pro: 14.2", M4 Pro, 24GB RAM, 512GB SSD $1754.1](https://coda-uma.github.io/tech-deals-daily/deal/51a2f3ccbfbd57b6/): $1754.1 — 10% off — est. save $195
 - [$749.99 HP OmniBook X Flip 2-in-1 16" 2K OLED Touchscreen Laptop Intel Core Ultra 5 325 16GB RAM 512GB SSD Backlit Keyboard - Eclipse Gray](https://coda-uma.github.io/tech-deals-daily/deal/f5c685b4ab7a8bc7/): $749.99 — est. save $50.00
-- [YMMV: HP OmniBook 7 Flip: 16" FHD+ IPS Touch, Intel Ultra 5 226V, 16GB LPDDR5, 512GB SSD w/ 2-Year HP Care Pack $649](https://coda-uma.github.io/tech-deals-daily/deal/847b6ebc628aad2d/): $649
 - [Lenovo Yoga Slim 7x (2026): 14" FHD+ OLED Touch, Snapdragon X2E 80 100, 16GB LPDDR5, 1TB SSD $999.99](https://coda-uma.github.io/tech-deals-daily/deal/ef86a9958f922354/): $999.99
 - [Open Boxes: Lenovo Yoga 7a 2-in-1: 14" FHD+ OLED Touch, Ryzen AI 5 430, 16GB LPDDR5, 512GB SSD $561.99](https://coda-uma.github.io/tech-deals-daily/deal/db6a1fff3a24675c/): $561.99
 - [Open Boxes: HP OmniBook X Flip: 16" FHD+ OLED Touch, Ryzen AI 7 445, 16GB LPDDR5, 1TB SSD $679.99](https://coda-uma.github.io/tech-deals-daily/deal/a863169cc7b63421/): $679.99
@@ -41,9 +40,13 @@ Live deals: 107 · Estimated savings vs avg: $1,359 across 12 deal(s)
 - [$849.99 HP OmniBook X Flip 2-in-1 16" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 RAM 16GB SSD 1TB SSD Backlit Keyboard - Meteor Silver](https://coda-uma.github.io/tech-deals-daily/deal/56af0368a6326743/): $849.99
 - [$1099 Lenovo Yoga 7a 2-in-1 16" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 512GB SSD Backlit Keyboard Copilot+ - Seashell](https://coda-uma.github.io/tech-deals-daily/deal/ac553661f79baddb/): $1099
 - [Thermaltake Versa i570S Gaming Desktop $1999.99](https://coda-uma.github.io/tech-deals-daily/deal/f4bb0212e83fd757/): $1999.99
+- [31L The North Face Surge Commuter Laptop Backpack (Timber Tan) $59.80 + Free S&H](https://coda-uma.github.io/tech-deals-daily/deal/3c9d90cd20e35bf5/): $59.80
+- [Apple MacBook Pro: 14", M5 Pro, 24GB RAM, 2TB SSD $2499](https://coda-uma.github.io/tech-deals-daily/deal/40ae7e675df3ec15/): $2499
+- [HP OmniBook 7: 16" 2048x1280 OLED 120Hz Touch, Intel Ultra X9 388H, Intel Arc B390, 32GB LPDDR5, 1TB SSD $1399.99](https://coda-uma.github.io/tech-deals-daily/deal/21073d4b0871d8a7/): $1399.99
+- [LENOVO ThinkCentre M75q Gen 5, AMD Ryzen 5 PRO 8500GE (3.40GHz, 16MB), Windows 11 Pro 64, 16GB, 1TB SSD M.2 2280 PCIe Gen4 TLC Opal, AMD Radeon 740M $967.32](https://coda-uma.github.io/tech-deals-daily/deal/fc0741b93e0f4a1a/): $967.32
+- [Apple Macbook Air M5 13" 32 GB Ram + 1 TB + 3 year Apple care+ $1487](https://coda-uma.github.io/tech-deals-daily/deal/1bf3e3ad0fdd728b/)
 - [15.6" MSI Cyborg 144Hz FHD Gaming Laptop: AMD Ryzen 7 260, RTX 5050, 16GB RAM, 512GB SSD $899 @Walmart](https://coda-uma.github.io/tech-deals-daily/deal/b96f59e34c9d5343/): $899 — est. save $150
 - [GIGABYTE Gaming A16: 16" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB DDR5, 1TB SSD $1139.99](https://coda-uma.github.io/tech-deals-daily/deal/df79ec34959411ef/): $1139.99 — est. save $30.00
-- [Apple MacBook Neo Laptop: 13" 2408x1506, A18 Pro Chip, 8GB RAM, 512GB SSD $649 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/bbae5ec9b5d09b7c/): $649
 - [YMMV: Lenovo IdeaPad Slim 3 (Open Boxes): 15.3" FHD+ IPS Touch, Ryzen 7 170, 16GB DDR5, 512GB SSD $395.99](https://coda-uma.github.io/tech-deals-daily/deal/a2ab05aac954679b/): $395.99
 - [Open Box Apple MacBook Pro 14" M5 Pro 24GB 1TB 16-core GPU Space Black MGDR4LL/A $1949](https://coda-uma.github.io/tech-deals-daily/deal/9f667541657bf451/): $1949
 - [PRIME: KAMRUI E1 AMD Ryzen 5 3500U Up to 3.7GHz 8GB DDR4 RAM 256GB M.2 SSD $220.99 AC](https://coda-uma.github.io/tech-deals-daily/deal/1cc5039896db4b5d/): $220.99
@@ -113,10 +116,12 @@ Live deals: 107 · Estimated savings vs avg: $1,359 across 12 deal(s)
 - [OEM: AMD Ryzen 7 7800X3D | 8-Core 4.2GHz AM5 3D V-Cache CPU OEM and Bonus 2 Gram Thermal Compound $299.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/769b437a697b8352/): $299.99
 - [[AC] $79.35* | Cooler Master MWE V2 850W 80+ Gold Full Modular ATX Power Supply at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/0b7c41eab06b8d3a/): $79.35
 - [B&M Micro Center Intel Core Ultra 5 32gb DDR5 ASUS B860M $499.99 CPU RAM MOTHERBOARD BUNDLE](https://coda-uma.github.io/tech-deals-daily/deal/b3c5af725028543a/): $499.99
+- [Samsung 27" ViewFinity S7 (S70H) 4K UHD IPS Monitor (LS27H70DEANXZA) - $179.99 (40% Off) + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/3be70c820de4744f/): $179.99 — 40% off — est. save $120
 - [$649.99 ASUS ROG Strix 27" 4K OLED 240Hz 0.03ms Gaming Monitor with FreeSync Premium Pro and HDR (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/54361ffec8e04ac3/): $649.99
 - [YMMV - LG - UltraGear 45" OLED Dual Mode (5K2K WUHD 165Hz, WFHD 330Hz) 0.03ms G-Sync/FreeSync Premium Pro Gaming Monitor - Black $399](https://coda-uma.github.io/tech-deals-daily/deal/5c2a6a30899b46f0/): $399
+- [GIGABYTE 24.5" FHD 1080p IPS 240Hz Gaming Monitor (GS25F2A) $89.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/655d61df2af56221/): $89.99
+- [Samsung 27" Odyssey G8 (G80HF) Gaming Monitor - 5K Resolution, Fast IPS | 180Hz, Dual Mode QHD 360Hz, 218 PPI $529.99](https://coda-uma.github.io/tech-deals-daily/deal/246ee93ef8d0e60b/): $529.99
 - [34" Z-Edge 3440x1440 UWQHD 165Hz Curved VA Gaming Monitor $189.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/ce43ab9ef851316b/): $189.99 — $20 off — est. save $20.00
-- [(eBay) Dell 22" P2222H IPS Monitor 1080p 60hz Refurbished - Excellent $58.99 w/ Code + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/031e608a8fab1eb5/): $58.99
 - [$130 FS STAPLES Sansui 27" Curved WQHD VA 200Hz Adaptive-Sync Gaming Monitor, Black](https://coda-uma.github.io/tech-deals-daily/deal/cb84e7bd0c41dcee/): $130
 - [Refurbished 32M2V | 32" Mini-LED 4K 144Hz IPS Black Gaming Monitor | INNOCN $309.99](https://coda-uma.github.io/tech-deals-daily/deal/572fe2dac752c4be/): $309.99
 - [MSI MAG 321UPXW 32" 4K 165Hz QD-OLED Gaming Monitor $599.99](https://coda-uma.github.io/tech-deals-daily/deal/b37c420a3d9d3336/): $599.99
