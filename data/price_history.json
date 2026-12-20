@@ -54,7 +54,7 @@
   }
  },
  "gigabyte gaming a16 16 fhd 165hz ryzen 7": {
-  "title": "GIGABYTE Gaming A16: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB DDR5, 1TB SSD $1139.99",
+  "title": "GIGABYTE Gaming A16: 16\" FHD+ 165Hz, Ryzen 7 260, RTX 5070, 16GB DDR5, 1TB SSD $1199.99",
   "prices": {
    "1139.99": "2026-12-20",
    "1199.99": "2026-12-20"
@@ -788,7 +788,8 @@
  "acer predator orion gaming desktop intel core ultra": {
   "title": "Acer - Predator Orion Gaming Desktop - Intel Core Ultra 7 265KF 2024 - GeForce RTX 5060 Ti (16gb vra",
   "prices": {
-   "1279.99": "2026-12-20"
+   "1279.99": "2026-12-20",
+   "1499.99": "2026-12-20"
   }
  },
  "asus rog strix 27 4k oled 240hz 0": {
@@ -1183,12 +1184,30 @@
    "2499.99": "2026-12-20"
   }
  },
+ "pny nvidia geforce rtx 5060 ti oc dual": {
+  "title": "PNY NVIDIA GeForce RTX 5060 Ti OC Dual Fan PCIe 5.0 16GB GDDR7 Gaming Graphics Card, 2407 MHz Core, ",
+  "prices": {
+   "719.99": "2026-12-20"
+  }
+ },
+ "open boxes apple macbook pro 2026 14 proled": {
+  "title": "Open Boxes: Apple MacBook Pro (2026): 14\" PROLED XDR Touch, M5 Pro, 24GB RAM, 1TB SSD, Space Black $",
+  "prices": {
+   "2391.99": "2026-12-20"
+  }
+ },
+ "16 oz mrs meyer clean day multi surface": {
+  "title": "16-Oz Mrs. Meyer's Clean Day Multi-Surface Cleaner (Peppermint) $2.95 w/ S&S",
+  "prices": {
+   "2.95": "2026-12-20"
+  }
+ },
  "gmktec k15 mini pc intel core ultra 5": {
   "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
   "prices": {}
  },
- "pny nvidia geforce rtx 5060 ti oc dual": {
-  "title": "PNY NVIDIA GeForce RTX 5060 Ti OC Dual Fan PCIe 5.0 16GB GDDR7 Gaming Graphics Card, 2407 MHz Core, ",
+ "grade a refurb hp omnibook x 17 3": {
+  "title": "(Grade A Refurb) HP OmniBook X: 17.3\" FHD IPS Touch, Intel Ultra 7 256V, 16GB LPDDR5, 512GB SSD $719",
   "prices": {
    "719.99": "2026-12-20"
   }
@@ -1197,10 +1216,22 @@
   "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
   "prices": {}
  },
- "open boxes apple macbook pro 2026 14 proled": {
-  "title": "Open Boxes: Apple MacBook Pro (2026): 14\" PROLED XDR Touch, M5 Pro, 24GB RAM, 1TB SSD, Space Black $",
+ "lenovo legion pro 5 16 2 5k gaming": {
+  "title": "$1499.99 Lenovo Legion Pro 5 16\" 2.5K Gaming Laptop AMD Ryzen 9 8945HX NVIDIA GeForce RTX 5060 16GB ",
   "prices": {
-   "2391.99": "2026-12-20"
+   "1499.99": "2026-12-20"
+  }
+ },
+ "samsung 24 g3 g35h fhd 1920x1080 va curved": {
+  "title": "Samsung 24\" G3 (G35H) FHD 1920x1080 VA Curved 144Hz Gaming Monitor $89.99 + Free Store Pickup at Bes",
+  "prices": {
+   "89.99": "2026-12-20"
+  }
+ },
+ "32 crua curved fhd 1920x1080 165hz va gaming": {
+  "title": "32\" CRUA Curved FHD 1920x1080 165Hz VA Gaming Monitor (Black) $151.98 + Free Shipping w/ Walmart+ or",
+  "prices": {
+   "151.98": "2026-12-20"
   }
  },
  "lg 27 inch ips gaming monitor fhd 155hz": {
