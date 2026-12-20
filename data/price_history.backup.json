@@ -1111,10 +1111,6 @@
    "1999.99": "2026-12-19"
   }
  },
- "gmktec k15 mini pc intel core ultra 5": {
-  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
-  "prices": {}
- },
  "lenovo yoga 7a 2 1 16 2k oled": {
   "title": "$1099 Lenovo Yoga 7a 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 512GB SSD Bac",
   "prices": {
@@ -1125,6 +1121,56 @@
   "title": "YMMV - LG - UltraGear 45\" OLED Dual Mode (5K2K WUHD 165Hz, WFHD 330Hz) 0.03ms G-Sync/FreeSync Premiu",
   "prices": {
    "399.00": "2026-12-19"
+  }
+ },
+ "31l north face surge commuter laptop backpack timber": {
+  "title": "31L The North Face Surge Commuter Laptop Backpack (Timber Tan) $59.80 + Free S&H",
+  "prices": {
+   "59.80": "2026-12-19"
+  }
+ },
+ "apple macbook air m5 13 32 gb ram": {
+  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
+  "prices": {}
+ },
+ "apple macbook pro 14 m5 pro 24gb ram": {
+  "title": "Apple MacBook Pro: 14\", M5 Pro, 24GB RAM, 2TB SSD $2499",
+  "prices": {
+   "2499.00": "2026-12-19"
+  }
+ },
+ "gmktec k15 mini pc intel core ultra 5": {
+  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
+  "prices": {}
+ },
+ "lenovo thinkcentre m75q gen 5 amd ryzen 5": {
+  "title": "LENOVO ThinkCentre M75q Gen 5, AMD Ryzen 5 PRO 8500GE (3.40GHz, 16MB), Windows 11 Pro 64, 16GB, 1TB ",
+  "prices": {
+   "967.32": "2026-12-19"
+  }
+ },
+ "hp omnibook 7 16 2048x1280 oled 120hz touch": {
+  "title": "HP OmniBook 7: 16\" 2048x1280 OLED 120Hz Touch, Intel Ultra X9 388H, Intel Arc B390, 32GB LPDDR5, 1TB",
+  "prices": {
+   "1399.99": "2026-12-19"
+  }
+ },
+ "samsung 27 odyssey g8 g80hf gaming monitor 5k": {
+  "title": "Samsung 27\" Odyssey G8 (G80HF) Gaming Monitor - 5K Resolution, Fast IPS | 180Hz, Dual Mode QHD 360Hz",
+  "prices": {
+   "529.99": "2026-12-19"
+  }
+ },
+ "gigabyte 24 5 fhd 1080p ips 240hz gaming": {
+  "title": "GIGABYTE 24.5\" FHD 1080p IPS 240Hz Gaming Monitor (GS25F2A) $89.99 + Free Shipping",
+  "prices": {
+   "89.99": "2026-12-19"
+  }
+ },
+ "samsung 27 viewfinity s7 s70h 4k uhd ips": {
+  "title": "Samsung 27\" ViewFinity S7 (S70H) 4K UHD IPS Monitor (LS27H70DEANXZA) - $179.99 (40% Off) + Free Ship",
+  "prices": {
+   "179.99": "2026-12-19"
   }
  },
  "asus rog swift 27 dual mode 2k 540hz": {
