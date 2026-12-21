@@ -1365,10 +1365,6 @@
    "67.09": "2026-12-21"
   }
  },
- "apple macbook air m5 13 32 gb ram": {
-  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
-  "prices": {}
- },
  "skytech gaming king 95 gaming pc amd ryzen": {
   "title": "$1549.99 Skytech Gaming King 95 Gaming PC AMD Ryzen 7 9700X 16GB RAM NVIDIA GeForce RTX 5060 Ti 8G 1",
   "prices": {
@@ -1387,10 +1383,6 @@
    "499.99": "2026-12-21"
   }
  },
- "gmktec k15 mini pc intel core ultra 5": {
-  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
-  "prices": {}
- },
  "dell 15 6 fhd touchscreen laptop intel core": {
   "title": "$449 Dell 15.6\" FHD Touchscreen Laptop Intel Core i5-1334U 8GB RAM 512GB SSD, Carbon Black",
   "prices": {
@@ -1403,6 +1395,38 @@
    "1499.99": "2026-12-21"
   }
  },
+ "ninja deluxe blender kitchen system 88 oz pitcher": {
+  "title": "Ninja Deluxe Blender & Kitchen System with 88-oz. Pitcher, 9-Cup Processor & Auto-iQ $134.99 + $4.99",
+  "prices": {
+   "134.99": "2026-12-21"
+  }
+ },
+ "27 samsung viewfinity s7 4k uhd hdr10 60hz": {
+  "title": "27\" Samsung ViewFinity S7 4K UHD HDR10 60Hz 5ms IPS Monitor $149 + Free S&H",
+  "prices": {
+   "149.00": "2026-12-21"
+  }
+ },
+ "gmktec k15 mini pc intel core ultra 5": {
+  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
+  "prices": {}
+ },
+ "asus rog flow z13 13 4 2 5k": {
+  "title": "ASUS ROG Flow Z13 13.4\" 2.5K 180Hz Touch 2-in-1 Laptop (Ryzen AI Max+ 395 / 64GB RAM / 1TB SSD) $239",
+  "prices": {
+   "2399.99": "2026-12-21"
+  }
+ },
+ "fs woot open box apple 13 3 macbook": {
+  "title": "$668.33 FS PRIME WOOT new (open box) Apple 13.3 MacBook Air Apple M1 Chip with 8-Core CPU and 7-Core",
+  "prices": {
+   "668.33": "2026-12-21"
+  }
+ },
+ "apple macbook air m5 13 32 gb ram": {
+  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
+  "prices": {}
+ },
  "lg 27 inch ips gaming monitor fhd 155hz": {
   "title": "LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB",
   "prices": {}
@@ -1410,11 +1434,5 @@
  "asus rog swift 27 dual mode 2k 540hz": {
   "title": "ASUS - ROG Swift 27\" Dual Mode (2K 540Hz, HD 720Hz) OLED 0.02ms Gaming Monitor with FreeSync Premium",
   "prices": {}
- },
- "ninja deluxe blender kitchen system 88 oz pitcher": {
-  "title": "Ninja Deluxe Blender & Kitchen System with 88-oz. Pitcher, 9-Cup Processor & Auto-iQ $134.99 + $4.99",
-  "prices": {
-   "134.99": "2026-12-21"
-  }
  }
 }

@@ -787,7 +787,7 @@
   }
  },
  "acer predator orion gaming desktop intel core ultra": {
-  "title": "Acer - Predator Orion Gaming Desktop - Intel Core Ultra 7 265KF 2024 - GeForce RTX 5060 Ti (16gb vra",
+  "title": "$1499.99 Acer Predator Orion Gaming Desktop Intel Core Ultra 7 265KF GeForce RTX 5060 Ti 16GB DDR5 1",
   "prices": {
    "1279.99": "2026-12-21",
    "1499.99": "2026-12-21"
@@ -1329,10 +1329,6 @@
    "1699.99": "2026-12-21"
   }
  },
- "gmktec k15 mini pc intel core ultra 5": {
-  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
-  "prices": {}
- },
  "lenovo legion go gen 1 8 fhd ips": {
   "title": "Lenovo Legion Go S Gen 1: 8\" FHD+ IPS 120Hz Touch, Ryzen Z1 Extreme, 32GB LPDDR5, 1TB SSD, SteamOS $",
   "prices": {
@@ -1345,14 +1341,66 @@
    "479.99": "2026-12-21"
   }
  },
- "apple macbook air m5 13 32 gb ram": {
-  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
-  "prices": {}
- },
  "open boxes hp omnibook x flip 2026 16": {
   "title": "Open Boxes: HP OmniBook X Flip (2026): 16\" FHD+ OLED Touch, Intel Core Ultra 7 355, 16GB LPDDR5, 1TB",
   "prices": {
    "842.99": "2026-12-21"
+  }
+ },
+ "asus vivobook 16 16 2k laptop amd ryzen": {
+  "title": "ASUS - Vivobook 16 16” 2K Laptop - AMD Ryzen 5 3501U - 8GB, 256GB $330",
+  "prices": {
+   "330.00": "2026-12-21"
+  }
+ },
+ "cap barbell 1 2 high density exercise yoga": {
+  "title": "CAP Barbell 1/2\" High Density Exercise Yoga Mat w/ Strap (2 Colors) from $12",
+  "prices": {
+   "12.00": "2026-12-21"
+  }
+ },
+ "850w cooler master mwe gold v3 fully modular": {
+  "title": "850W Cooler Master MWE Gold V3 Fully Modular ATX 3.1 Power Supply $67.09 + Free Shipping",
+  "prices": {
+   "67.09": "2026-12-21"
+  }
+ },
+ "apple macbook air m5 13 32 gb ram": {
+  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
+  "prices": {}
+ },
+ "skytech gaming king 95 gaming pc amd ryzen": {
+  "title": "$1549.99 Skytech Gaming King 95 Gaming PC AMD Ryzen 7 9700X 16GB RAM NVIDIA GeForce RTX 5060 Ti 8G 1",
+  "prices": {
+   "1549.99": "2026-12-21"
+  }
+ },
+ "cyberpowerpc gaming desktop intel core ultra 5 250kf": {
+  "title": "$1949.99 CyberPowerPC - Gaming Desktop Intel Core Ultra 5 250KF Plus NVIDIA GeForce RTX 5070 12GB 32",
+  "prices": {
+   "1949.99": "2026-12-21"
+  }
+ },
+ "hp omnidesk slim desktop amd ryzen 7 7445hs": {
+  "title": "$499.99 HP OmniDesk Slim Desktop AMD Ryzen 7 7445HS 8GB DDR5 512GB SSD - Meteor Silver",
+  "prices": {
+   "499.99": "2026-12-21"
+  }
+ },
+ "gmktec k15 mini pc intel core ultra 5": {
+  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
+  "prices": {}
+ },
+ "dell 15 6 fhd touchscreen laptop intel core": {
+  "title": "$449 Dell 15.6\" FHD Touchscreen Laptop Intel Core i5-1334U 8GB RAM 512GB SSD, Carbon Black",
+  "prices": {
+   "449.00": "2026-12-21"
+  }
+ },
+ "hp omen transcend 14 120hz 3k oled gaming": {
+  "title": "$1599.99 HP OMEN Transcend 14\" 120Hz 3K OLED Gaming Laptop Intel Core Ultra 7 16GB RAM GeForce RTX 5",
+  "prices": {
+   "1499.99": "2026-12-21"
   }
  },
  "lg 27 inch ips gaming monitor fhd 155hz": {
@@ -1363,10 +1411,10 @@
   "title": "ASUS - ROG Swift 27\" Dual Mode (2K 540Hz, HD 720Hz) OLED 0.02ms Gaming Monitor with FreeSync Premium",
   "prices": {}
  },
- "asus vivobook 16 16 2k laptop amd ryzen": {
-  "title": "ASUS - Vivobook 16 16” 2K Laptop - AMD Ryzen 5 3501U - 8GB, 256GB $330",
+ "ninja deluxe blender kitchen system 88 oz pitcher": {
+  "title": "Ninja Deluxe Blender & Kitchen System with 88-oz. Pitcher, 9-Cup Processor & Auto-iQ $134.99 + $4.99",
   "prices": {
-   "330.00": "2026-12-21"
+   "134.99": "2026-12-21"
   }
  }
 }
