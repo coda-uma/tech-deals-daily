@@ -1202,19 +1202,11 @@
    "2.95": "2026-12-20"
   }
  },
- "gmktec k15 mini pc intel core ultra 5": {
-  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
-  "prices": {}
- },
  "grade a refurb hp omnibook x 17 3": {
   "title": "(Grade A Refurb) HP OmniBook X: 17.3\" FHD IPS Touch, Intel Ultra 7 256V, 16GB LPDDR5, 512GB SSD $719",
   "prices": {
    "719.99": "2026-12-20"
   }
- },
- "apple macbook air m5 13 32 gb ram": {
-  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
-  "prices": {}
  },
  "lenovo legion pro 5 16 2 5k gaming": {
   "title": "$1499.99 Lenovo Legion Pro 5 16\" 2.5K Gaming Laptop AMD Ryzen 9 8945HX NVIDIA GeForce RTX 5060 16GB ",
@@ -1232,6 +1224,80 @@
   "title": "32\" CRUA Curved FHD 1920x1080 165Hz VA Gaming Monitor (Black) $151.98 + Free Shipping w/ Walmart+ or",
   "prices": {
    "151.98": "2026-12-20"
+  }
+ },
+ "amd ryzen 7 9800x3d cpu msi mag x870e": {
+  "title": "AMD Ryzen 7 9800X3D CPU + MSI MAG X870E Max WiFi Mobo + MSI 240mm AIO CPU Cooler $513 + Free S&H",
+  "prices": {
+   "513.00": "2026-12-20"
+  }
+ },
+ "hp omnidesk desktop intel core ultra 5 225": {
+  "title": "$549.99 HP OmniDesk Desktop Intel Core Ultra 5 225 8GB DDR5 512GB SSD - Dark Wood",
+  "prices": {
+   "549.99": "2026-12-20"
+  }
+ },
+ "cyberpowerpc gaming desktop amd ryzen 7 8700f amd": {
+  "title": "$1149.99 CyberPowerPC Gaming Desktop AMD Ryzen 7 8700F AMD Radeon RX 9060 8GB 16GB DDR5 1TB SSD - Bl",
+  "prices": {
+   "1149.99": "2026-12-20"
+  }
+ },
+ "gmktec k15 mini pc intel core ultra 5": {
+  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
+  "prices": {}
+ },
+ "staples cyberpowerpc gaming desktop computer amd ryzen 7": {
+  "title": "$2700 Staples CyberPowerPC Gaming Desktop Computer, AMD Ryzen 7 9800X3D, GeForce RTX 5070 Ti 16GB, 3",
+  "prices": {
+   "2700.00": "2026-12-20"
+  }
+ },
+ "apple macbook air m5 13 32 gb ram": {
+  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
+  "prices": {}
+ },
+ "apple macbook pro proled xdr display 14 mmf64ll": {
+  "title": "Apple MacBook Pro with PROLED XDR Display 14\" MMF64LL/A (Late 2026) 14.2\" Laptop Computer - Space Bl",
+  "prices": {
+   "3299.00": "2026-12-20"
+  }
+ },
+ "amd ryzen 7 7800x3d 8 core 4 2ghz": {
+  "title": "AMD Ryzen 7 7800X3D 8-Core 4.2GHz AM5 Desktop Processor $329.56 + Free Shipping",
+  "prices": {
+   "329.56": "2026-12-20"
+  }
+ },
+ "lenovo ideapad slim 3 15 3 2k laptop": {
+  "title": "Lenovo - IdeaPad Slim 3 15.3\" 2k Laptop - AMD Ryzen 5 125 - 8GB, 256GB $380",
+  "prices": {
+   "380.00": "2026-12-20"
+  }
+ },
+ "27 essential g3 g35h fhd 144hz curved monitor": {
+  "title": "27\" Essential G3 (G35H) FHD 144Hz Curved Monitor $109.99 w/ Prime",
+  "prices": {
+   "109.99": "2026-12-20"
+  }
+ },
+ "24 msi mag 245c x24 1080p 240hz va": {
+  "title": "24\" MSI MAG 245C X24 1080p 240Hz VA Gaming Monitor $95 + Free Shipping",
+  "prices": {
+   "95.00": "2026-12-20"
+  }
+ },
+ "34 msi mpg 341cqr qd oled x36 3440x1440": {
+  "title": "34\" MSI MPG 341CQR QD-OLED X36 3440x1440 360Hz Curved Gaming Monitor $799.99 + Free Shipping",
+  "prices": {
+   "799.99": "2026-12-20"
+  }
+ },
+ "fs staples alienware 27 4k dual resolution ips": {
+  "title": "$290 FS STAPLES Alienware 27\" 4K Dual Resolution IPS 180Hz LED NVIDIA G-SYNC Gaming Monitor,",
+  "prices": {
+   "290.00": "2026-12-20"
   }
  },
  "lg 27 inch ips gaming monitor fhd 155hz": {
