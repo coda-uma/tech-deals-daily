@@ -1194,7 +1194,7 @@
  "open boxes apple macbook pro 2026 14 proled": {
   "title": "Open Boxes: Apple MacBook Pro (2026): 14\" PROLED XDR Touch, M5 Pro, 24GB RAM, 1TB SSD, Space Black $",
   "prices": {
-   "2391.99": "2026-12-21"
+   "2391.99": "2026-12-22"
   }
  },
  "16 oz mrs meyer clean day multi surface": {
@@ -1479,10 +1479,6 @@
    "779.00": "2026-12-22"
   }
  },
- "apple macbook air m5 13 32 gb ram": {
-  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
-  "prices": {}
- },
  "gigabyte aero x16 16 2560x1600 wqxga 165hz nvidia": {
   "title": "GIGABYTE - AERO X16 - 16\" 2560x1600 WQXGA 165Hz - NVIDIA® GeForce RTX™ 5060 - AMD Ryzen 7 260 - 16GB",
   "prices": {
@@ -1531,14 +1527,90 @@
    "551.99": "2026-12-22"
   }
  },
- "lg 27 inch ips gaming monitor fhd 155hz": {
-  "title": "LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB",
-  "prices": {}
- },
  "acer aspire go 15 laptop 15 6 full": {
   "title": "Acer - Aspire Go 15 Laptop - 15.6\" Full HD IPS Display 2k - AMD Ryzen 5 40 2025 - 8GB Memory - 512GB",
   "prices": {
    "369.99": "2026-12-22"
   }
+ },
+ "select micro center stores apple mac studio desktop": {
+  "title": "Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 36GB RAM, 512GB SSD $1800 + Free Picku",
+  "prices": {
+   "1800.00": "2026-12-22"
+  }
+ },
+ "apple mac mini desktop m6 chip 16gb ram": {
+  "title": "Apple Mac Mini Desktop w/ M6 Chip, 16GB RAM & 256GB SSD (Silver) $719.10 + Free Shipping",
+  "prices": {
+   "719.10": "2026-12-22"
+  }
+ },
+ "13 apple macbook neo a18 pro 8gb ram": {
+  "title": "13\" Apple MacBook Neo A18 Pro 8GB RAM 256GB SSD Laptop (Indigo) $584.10 + Free Shipping",
+  "prices": {
+   "584.10": "2026-12-22"
+  }
+ },
+ "mac studio m5 max 36gb 512gb": {
+  "title": "Mac Studio M5 Max 36GB 512GB $1799.99",
+  "prices": {
+   "1799.99": "2026-12-22"
+  }
+ },
+ "apple macbook air m5 13 32 gb ram": {
+  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
+  "prices": {}
+ },
+ "cyberpowerpc gamer supreme gaming desktop pc amd ryzen": {
+  "title": "$1749.99 CyberPowerPC Gamer Supreme Gaming Desktop PC AMD Ryzen 7 32GB RAM 2TB SSD AMD Radeon RX 907",
+  "prices": {
+   "1749.99": "2026-12-22"
+  }
+ },
+ "13 6 apple macbook air laptop 2026 m5": {
+  "title": "$999* | 13.6\" Apple MacBook Air Laptop (2026): M5 10-Core Chip, 16GB RAM, 512GB SSD at Amazon",
+  "prices": {
+   "999.00": "2026-12-22"
+  }
+ },
+ "15 3 apple macbook air 2026 m5 10": {
+  "title": "$1199* | 15.3\" Apple MacBook Air (2026): M5 10-Core Chip, 16GB Memory, 512GB SSD at Amazon",
+  "prices": {
+   "1199.00": "2026-12-22"
+  }
+ },
+ "edifier mr3 bluetooth 5 4 powered studio monitor": {
+  "title": "$99.99* | Edifier MR3 Bluetooth 5.4 Powered Studio Monitor Speakers (Pair; Black or White) at Amazon",
+  "prices": {
+   "99.99": "2026-12-22"
+  }
+ },
+ "27 samsung odyssey g8 g80hf 5k dual ips": {
+  "title": "$499.99* | 27\" Samsung Odyssey G8 G80HF 5K Dual IPS Monitor (2026) at Amazon",
+  "prices": {
+   "499.99": "2026-12-22"
+  }
+ },
+ "15 6 acer fhd ips 60hz portable monitor": {
+  "title": "15.6\" Acer FHD IPS 60Hz Portable Monitor $44.99 + Free Shipping",
+  "prices": {
+   "44.99": "2026-12-22"
+  }
+ },
+ "flytocca laptop screen extender 15 6 inch1080p fhd": {
+  "title": "FLYTOCCA Laptop Screen Extender, 15.6 inch1080P FHD IPS Display $69.99",
+  "prices": {
+   "69.99": "2026-12-22"
+  }
+ },
+ "laptop screen extender 15 6 inch ultra slim": {
+  "title": "Laptop Screen Extender, 15.6 inch Ultra-Slim 1080P FHD IPS Display $145.99",
+  "prices": {
+   "145.99": "2026-12-22"
+  }
+ },
+ "lg 27 inch ips gaming monitor fhd 155hz": {
+  "title": "LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB",
+  "prices": {}
  }
 }

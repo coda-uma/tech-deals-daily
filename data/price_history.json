@@ -1498,7 +1498,7 @@
   }
  },
  "lenovo v14 g5 14 fhd intel core 7": {
-  "title": "Lenovo V14 G5: 14\" FHD, Intel Core 7 240H, 16GB RAM, 512GB SSD $549",
+  "title": "Lenovo V14 G5: 14\" FHD, Intel Core 7 240H, 16GB DDR5, 512GB SSD $549",
   "prices": {
    "549.00": "2026-12-22"
   }
@@ -1557,10 +1557,6 @@
    "1799.99": "2026-12-22"
   }
  },
- "apple macbook air m5 13 32 gb ram": {
-  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
-  "prices": {}
- },
  "cyberpowerpc gamer supreme gaming desktop pc amd ryzen": {
   "title": "$1749.99 CyberPowerPC Gamer Supreme Gaming Desktop PC AMD Ryzen 7 32GB RAM 2TB SSD AMD Radeon RX 907",
   "prices": {
@@ -1607,6 +1603,70 @@
   "title": "Laptop Screen Extender, 15.6 inch Ultra-Slim 1080P FHD IPS Display $145.99",
   "prices": {
    "145.99": "2026-12-22"
+  }
+ },
+ "apple 2026 macbook air 15 inch laptop m5": {
+  "title": "$1699 Apple 2026 MacBook Air 15-inch Laptop with M5 chip 24GB 1TB",
+  "prices": {
+   "1699.00": "2026-12-22"
+  }
+ },
+ "apple macbook air 15 inch laptop m5 chip": {
+  "title": "$1199 Apple MacBook Air 15-inch Laptop M5 chip with 10-core CPU and 10-core GPU - 16GB Memory - 512G",
+  "prices": {
+   "1199.00": "2026-12-22"
+  }
+ },
+ "apple studio desktop 2026 m5 max 18 core": {
+  "title": "Apple Studio Desktop (2026): M5 Max 18-Core CPU; 36GB + 512GB (2026) - $1799 @ Micro Center",
+  "prices": {
+   "1799.00": "2026-12-22"
+  }
+ },
+ "apple macbook air m5 13 32 gb ram": {
+  "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
+  "prices": {}
+ },
+ "asus expertcenter pn54 barebone agent computer diy mini": {
+  "title": "ASUS ExpertCenter PN54 Barebone | Agent Computer, DIY Mini PC, 3Y Warranty | Ryzen AI 5 340 (No RAM ",
+  "prices": {
+   "287.99": "2026-12-22"
+  }
+ },
+ "cert refurb dell latitude 7430 14 fhd ips": {
+  "title": "(Cert. Refurb) Dell Latitude 7430: 14\" FHD IPS Touch, i7-1265U, 32GB DDR4, 256GB SSD, Win 11 Pro $42",
+  "prices": {
+   "429.99": "2026-12-22"
+  }
+ },
+ "cert refurb lenovo thinkcentre m75q tiny desktop pc": {
+  "title": "(Cert. Refurb) Lenovo ThinkCentre M75q Tiny Desktop PC: Ryzen 5 PRO 5650GE, 16GB RAM, 256GB SSD $299",
+  "prices": {
+   "299.99": "2026-12-22"
+  }
+ },
+ "refurb apple macbook air 2020 13 3 retina": {
+  "title": "Refurb: Apple MacBook Air (2020) 13.3\" Retina 2560x1600, M1, 16GB RAM, 256GB SSD $478",
+  "prices": {
+   "478.00": "2026-12-22"
+  }
+ },
+ "open box hp omnibook 5 16 fhd ips": {
+  "title": "(Open Box) HP OmniBook 5: 16\" FHD+ IPS, Ryzen AI 5 430, 16GB LPDDR5, 512GB SSD, Radeon 840M $441",
+  "prices": {
+   "441.00": "2026-12-22"
+  }
+ },
+ "geekbook m16 16 inch laptop": {
+  "title": "GeekBook M16 16 inch Laptop $799",
+  "prices": {
+   "799.00": "2026-12-22"
+  }
+ },
+ "cert refurb 27 msi mag 274qpct 1440p qd": {
+  "title": "Cert Refurb: 27\" MSI MAG 274QPCT 1440p QD-OLED 240Hz Gaming Monitor $242.99 + Free Shipping",
+  "prices": {
+   "242.99": "2026-12-22"
   }
  },
  "lg 27 inch ips gaming monitor fhd 155hz": {
