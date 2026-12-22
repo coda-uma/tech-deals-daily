@@ -833,7 +833,7 @@
  "apple macbook air laptop m5 chip 2026 13": {
   "title": "Apple MacBook Air Laptop w/ M5 Chip (2026): 13.6\", 16GB RAM, 512GB SSD $999 & More + Free S&H",
   "prices": {
-   "999.00": "2026-12-18"
+   "999.00": "2026-12-21"
   }
  },
  "acer predator orion gaming pc ultra 7 265kf": {
@@ -1407,10 +1407,6 @@
    "149.00": "2026-12-21"
   }
  },
- "gmktec k15 mini pc intel core ultra 5": {
-  "title": "GMKtec K15 Mini PC Intel Core Ultra 5 125U Up to 4.3GHz 48GB DDR5 RAM 1TB SSD",
-  "prices": {}
- },
  "asus rog flow z13 13 4 2 5k": {
   "title": "ASUS ROG Flow Z13 13.4\" 2.5K 180Hz Touch 2-in-1 Laptop (Ryzen AI Max+ 395 / 64GB RAM / 1TB SSD) $239",
   "prices": {
@@ -1423,16 +1419,48 @@
    "668.33": "2026-12-21"
   }
  },
+ "apple macbook pro late 2026 14 proled xdr": {
+  "title": "Apple MacBook Pro (Late 2026): 14\" PROLED XDR 120Hz, M5 Pro, 48GB RAM, 1TB SSD $3300 + Free Pickup",
+  "prices": {
+   "3300.00": "2026-12-21"
+  }
+ },
+ "acer aspire lite 14 wuxga laptop snapdragon x": {
+  "title": "Acer Aspire Lite 14\" WUXGA Laptop Snapdragon X Processor; 16GB LPDDR5 RAM; Qualcomm Adreno GPU; 512G",
+  "prices": {
+   "399.00": "2026-12-21"
+  }
+ },
  "apple macbook air m5 13 32 gb ram": {
   "title": "Apple Macbook Air M5 13\" 32 GB Ram + 1 TB + 3 year Apple care+ $1487",
   "prices": {}
  },
+ "grade a refurb lenovo thinkcentre m75q tiny desktop": {
+  "title": "Grade A Refurb: Lenovo ThinkCentre M75q Tiny Desktop PC: Ryzen 5 PRO 5650GE, 16GB RAM, 256GB SSD $29",
+  "prices": {
+   "299.99": "2026-12-21"
+  }
+ },
+ "cyberpowerpc gaming pc intel core ultra 9 285": {
+  "title": "CyberPowerPC Gaming PC, Intel Core Ultra 9 285, NVIDIA GeForce RTX 5070 Ti 16GB, 32GB DDR5, 2TB SSD ",
+  "prices": {
+   "2479.99": "2026-12-21"
+  }
+ },
+ "open box excellent lenovo yoga mini desktop core": {
+  "title": "Open Box Excellent: Lenovo Yoga Mini Desktop: Core Ultra 5 325, 16GB RAM, 512GB SSD $566 + Free Stor",
+  "prices": {
+   "566.00": "2026-12-21"
+  }
+ },
+ "kamrui g2 pro mini gaming pc amd ryzen": {
+  "title": "KAMRUI G2 PRO Mini Gaming PC, AMD Ryzen 9 270 (8C/16T, Up to 5.2GHz) AI Mini PC $902.49",
+  "prices": {
+   "902.49": "2026-12-21"
+  }
+ },
  "lg 27 inch ips gaming monitor fhd 155hz": {
   "title": "LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync HDR10, 27G41WB",
-  "prices": {}
- },
- "asus rog swift 27 dual mode 2k 540hz": {
-  "title": "ASUS - ROG Swift 27\" Dual Mode (2K 540Hz, HD 720Hz) OLED 0.02ms Gaming Monitor with FreeSync Premium",
   "prices": {}
  }
 }
