@@ -1726,10 +1726,6 @@
    "599.99": "2026-12-23"
   }
  },
- "nvidia rtx spark n1x 20 core processor 48gb": {
-  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
-  "prices": {}
- },
  "package amd ryzen 7 9800x3d 8 core 16": {
   "title": "Package - AMD - Ryzen 7 9800X3D 8-Core - 16-Thread 4.7 GHz (5.2 GHz Max Boost) Socket AM5 PCI Expres",
   "prices": {
@@ -1742,8 +1738,64 @@
    "94.99": "2026-12-23"
   }
  },
+ "refurb dell latitude 7430 laptop 14 fhd touch": {
+  "title": "Refurb: Dell Latitude 7430 Laptop: 14\" FHD Touch, i7-1265U, 32GB DDR4, 256GB $420 + Free S&H",
+  "prices": {
+   "420.00": "2026-12-23"
+  }
+ },
+ "asus rog strix g16 16 165hz 3ms 16": {
+  "title": "ASUS ROG Strix G16 16” 165Hz/3ms 16:10 Laptop, Intel® Core™ i7 Processor 14650HX, NVIDIA® GeForce RT",
+  "prices": {}
+ },
+ "nvidia rtx spark n1x 20 core processor 48gb": {
+  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
+  "prices": {}
+ },
+ "orico 4 bay raid hard drive enclosure support": {
+  "title": "ORICO 4 Bay Raid Hard Drive Enclosure Support 8 RAID Modes for 3.5inch HDD $119.97",
+  "prices": {
+   "119.97": "2026-12-23"
+  }
+ },
+ "teamgroup ms30 256gb slc cache 3d nand tlc": {
+  "title": "TEAMGROUP MS30 256GB with SLC Cache 3D NAND TLC M.2 2280 SATA III 6Gb/s Internal Solid State Drive S",
+  "prices": {
+   "54.99": "2026-12-23"
+  }
+ },
+ "acer nitro v 16 wuxga 165hz gaming laptop": {
+  "title": "$1099.99 Acer Nitro V 16\" WUXGA 165Hz Gaming Laptop Intel Core 7 240H NVIDIA GeForce RTX 5050 16GB R",
+  "prices": {
+   "1099.99": "2026-12-23"
+  }
+ },
+ "hp 14 laptop intel n150 processor 4gb ram": {
+  "title": "$189.99 HP 14\" Laptop - Intel N150 Processor - 4GB RAM - 128GB SSD - Natural Silver",
+  "prices": {
+   "189.99": "2026-12-23"
+  }
+ },
+ "27 samsung odyssey g5 1440p 180hz 1ms freesync": {
+  "title": "$139.99* | 27\" Samsung Odyssey G5 1440p 180Hz 1ms FreeSync VA Monitor at Amazon",
+  "prices": {
+   "139.99": "2026-12-23"
+  }
+ },
+ "insignia 15 6 led fhd portable monitor mini": {
+  "title": "$54.99 Insignia - 15.6\" LED FHD Portable Monitor (Mini HDMI, USB-C) - Black",
+  "prices": {
+   "54.99": "2026-12-23"
+  }
+ },
  "fi series 3 smart dog collar gps tracker": {
   "title": "Fi Series 3+ Smart Dog Collar - GPS Tracker and Activity & Health Monitor, 14-Month Membership Vario",
   "prices": {}
+ },
+ "refurbished cyber power st625u r 625va 360w desktop": {
+  "title": "Refurbished Cyber Power ST625U-R 625VA/360W Desktop UPS W/USB $49.99",
+  "prices": {
+   "49.99": "2026-12-23"
+  }
  }
 }
