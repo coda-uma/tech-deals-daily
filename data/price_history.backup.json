@@ -569,9 +569,10 @@
   }
  },
  "dell 15 3 2k touchscreen laptop intel core": {
-  "title": "$479.99 Dell 15.3\" 2K Touchscreen Laptop Intel Core 5 320 8GB RAM 256GB SSD - Celestial Blue",
+  "title": "$499.99 Dell 15.3\" 2K Touchscreen Laptop Intel Core 5 Series 3 8GB RAM 512GB SSD - Celestial Blue",
   "prices": {
-   "479.99": "2026-12-17"
+   "479.99": "2026-12-17",
+   "499.99": "2026-12-24"
   }
  },
  "dell 14 laptop intel core 7 150u 16gb": {
@@ -1969,14 +1970,6 @@
    "369.00": "2026-12-24"
   }
  },
- "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
-  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
-  "prices": {}
- },
- "rtx 5070 12gb ryzen 7 7700x azure 3": {
-  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
-  "prices": {}
- },
  "asus vivobook 14 14 fhd ips snapdragon x1": {
   "title": "ASUS VivoBook 14: 14\" FHD+ IPS, Snapdragon X1-26-100, 8GB LPDDR5, 256GB SSD $379.99",
   "prices": {
@@ -1989,14 +1982,94 @@
    "13.99": "2026-12-24"
   }
  },
- "nvidia rtx spark n1x 20 core processor 48gb": {
-  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
-  "prices": {}
- },
  "hyperx hp omen 16 165hz 2 5k oled": {
   "title": "HyperX - HP OMEN 16\" 165Hz 2.5K OLED Gaming Laptop - AMD Ryzen 7 8745HX (2025) - 16GB RAM - GeForce ",
   "prices": {
    "1424.99": "2026-12-24"
+  }
+ },
+ "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
+  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
+  "prices": {}
+ },
+ "rtx 5070 12gb ryzen 7 7700x azure 3": {
+  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
+  "prices": {}
+ },
+ "nvidia rtx spark n1x 20 core processor 48gb": {
+  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
+  "prices": {}
+ },
+ "msi codex z2 gaming desktop amd ryzen r7": {
+  "title": "$1849.99 MSI Codex Z2 Gaming Desktop AMD Ryzen R7-8700F 32GB RAM NVIDIA GeForce RTX 5070 1TB SSD - B",
+  "prices": {
+   "1849.99": "2026-12-24"
+  }
+ },
+ "hp omnibook 3 14 next gen ai laptop": {
+  "title": "$449.99 HP OmniBook 3 14\" Next Gen AI Laptop Snapdragon X1-26-100 Copilot+ 2K OLED (1920 x 1200) 16G",
+  "prices": {
+   "449.99": "2026-12-24"
+  }
+ },
+ "asus rog gm700 gaming desktop amd ryzen 7": {
+  "title": "$2799.99 ASUS ROG GM700 Gaming Desktop AMD Ryzen 7 9800X3D 32GB RAM NVIDIA GeForce RTX 5070Ti 2TB SS",
+  "prices": {
+   "2799.99": "2026-12-24"
+  }
+ },
+ "msi codex r2 gaming desktop intel i5 14400f": {
+  "title": "$1099.99 MSI Codex R2 Gaming Desktop Intel i5-14400F 16GB RAM NVIDIA GeForce RTX 5060 1TB SSD - Blac",
+  "prices": {
+   "1099.96": "2026-12-24"
+  }
+ },
+ "hp omnibook 5 14 2k oled touchscreen laptop": {
+  "title": "$449.99 HP Omnibook 5 14” 2K OLED Touchscreen Laptop Intel Core 5 Series 3 8GB RAM 256GB SSD Backlit",
+  "prices": {
+   "449.99": "2026-12-24"
+  }
+ },
+ "lg gram 14 light laptop intel core ultra": {
+  "title": "LG gram 14\" Light Laptop, Intel Core Ultra 5 325, 32GB RAM, 512GB SSD, Thunderbolt 4 $1249.99",
+  "prices": {
+   "1249.99": "2026-12-24"
+  }
+ },
+ "lenovo thinkcentre m90a gen 6 13at0004us all one": {
+  "title": "Lenovo ThinkCentre M90a Gen 6 13AT0004US All-in-One Computer - Intel Core Ultra 5 2nd Gen 225-16 GB ",
+  "prices": {
+   "1523.68": "2026-12-24"
+  }
+ },
+ "lg gram pro 16 light laptop intel core": {
+  "title": "LG gram Pro 16\" Light Laptop, Intel Core Ultra 7 355, 32GB RAM, 512GB SSD, Thunderbolt 4 $1839.73",
+  "prices": {
+   "1839.73": "2026-12-24"
+  }
+ },
+ "lg gram pro 17 light laptop intel core": {
+  "title": "LG gram Pro 17\" Light Laptop, Intel Core Ultra 7 355, 32GB RAM, 1TB SSD, Thunderbolt 4 $2089",
+  "prices": {
+   "2089.00": "2026-12-24"
+  }
+ },
+ "amd ryzen 7 9850x3d 8 core desktop am5": {
+  "title": "$399.99* | AMD Ryzen 7 9850X3D 8-Core Desktop AM5 Processor at Amazon",
+  "prices": {
+   "399.99": "2026-12-24"
+  }
+ },
+ "refurb fs woot msi 32 curved gaming monitor": {
+  "title": "**REFURB** $149 FS PRIME WOOT MSI 32\" Curved Gaming Monitor | FHD 1920x1080 | 250Hz | 1500R |",
+  "prices": {
+   "149.00": "2026-12-24"
+  }
+ },
+ "samsung 32 viewfinity s7 s71h 4k uhd ips": {
+  "title": "$189.99 Samsung 32\" ViewFinity S7 (S71H) 4K UHD IPS High Resolution Monitor with HDR10 - Black",
+  "prices": {
+   "189.99": "2026-12-24"
   }
  },
  "fi series 3 smart dog collar gps tracker": {
