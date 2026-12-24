@@ -398,9 +398,10 @@
   }
  },
  "hp omnibook 3 16 2k touchscreen laptop amd": {
-  "title": "HP - OmniBook 3 - 16\" 2K Touchscreen Laptop - AMD Ryzen 5 40 (2025) - 16GB Memory - 256GB Storage - ",
+  "title": "$379.99 HP OmniBook 3 16\" 2K Touchscreen Laptop AMD Ryzen 5 40 8GB RAM 256GB SSD - Glacier Silver",
   "prices": {
-   "479.99": "2026-12-17"
+   "479.99": "2026-12-17",
+   "379.99": "2026-12-23"
   }
  },
  "1200w sama p1200 80 platinum fully modular atx": {
@@ -1542,7 +1543,7 @@
  "apple mac mini desktop m6 chip 16gb ram": {
   "title": "Apple Mac Mini Desktop w/ M6 Chip, 16GB RAM & 256GB SSD (Silver) $719.10 + Free Shipping",
   "prices": {
-   "719.10": "2026-12-22"
+   "719.10": "2026-12-23"
   }
  },
  "13 apple macbook neo a18 pro 8gb ram": {
@@ -1744,14 +1745,6 @@
    "420.00": "2026-12-23"
   }
  },
- "asus rog strix g16 16 165hz 3ms 16": {
-  "title": "ASUS ROG Strix G16 16” 165Hz/3ms 16:10 Laptop, Intel® Core™ i7 Processor 14650HX, NVIDIA® GeForce RT",
-  "prices": {}
- },
- "nvidia rtx spark n1x 20 core processor 48gb": {
-  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
-  "prices": {}
- },
  "orico 4 bay raid hard drive enclosure support": {
   "title": "ORICO 4 Bay Raid Hard Drive Enclosure Support 8 RAID Modes for 3.5inch HDD $119.97",
   "prices": {
@@ -1767,7 +1760,8 @@
  "acer nitro v 16 wuxga 165hz gaming laptop": {
   "title": "$1099.99 Acer Nitro V 16\" WUXGA 165Hz Gaming Laptop Intel Core 7 240H NVIDIA GeForce RTX 5050 16GB R",
   "prices": {
-   "1099.99": "2026-12-23"
+   "1099.99": "2026-12-23",
+   "1249.99": "2026-12-23"
   }
  },
  "hp 14 laptop intel n150 processor 4gb ram": {
@@ -1788,14 +1782,129 @@
    "54.99": "2026-12-23"
   }
  },
- "fi series 3 smart dog collar gps tracker": {
-  "title": "Fi Series 3+ Smart Dog Collar - GPS Tracker and Activity & Health Monitor, 14-Month Membership Vario",
-  "prices": {}
- },
  "refurbished cyber power st625u r 625va 360w desktop": {
   "title": "Refurbished Cyber Power ST625U-R 625VA/360W Desktop UPS W/USB $49.99",
   "prices": {
    "49.99": "2026-12-23"
   }
+ },
+ "amd ryzen 7 9800x3d 32gb corsair ddr5 6000mhz": {
+  "title": "AMD Ryzen 7 9800X3D + 32GB Corsair DDR5 6000MHz RAM + MSI B850 Tomahawk Max ATX Mobo $850 + Free S&H",
+  "prices": {
+   "850.00": "2026-12-23"
+  }
+ },
+ "bj members cyberpowerpc desktop ryzen 7 8700f radeon": {
+  "title": "BJ Members: CyberPowerPC Desktop: Ryzen 7 8700F, Radeon RX 9070, 32GB DDR5 $1750 + Free S&H",
+  "prices": {
+   "1750.00": "2026-12-23"
+  }
+ },
+ "msi raider 16 hx 16 2 5k qhd": {
+  "title": "MSI Raider 16 HX: 16\" 2.5K QHD+ IPS 240Hz, Intel Ultra 9 275HX, RTX 5080, 32GB DDR5, 1TB SSD $2689.9",
+  "prices": {
+   "2689.99": "2026-12-23"
+  }
+ },
+ "asus tuf a16 16 fhd 165hz ips ryzen": {
+  "title": "ASUS TUF A16: 16\" FHD+ 165Hz IPS, Ryzen 9 8940HX, RTX 5070, 16GB DDR5, 512GB SSD $1499.99",
+  "prices": {
+   "1499.99": "2026-12-23"
+  }
+ },
+ "skytech azure 3 gaming desktop pc ryzen 7": {
+  "title": "Skytech Azure 3 Gaming Desktop PC: Ryzen 7 7700X, RTX 5070, 24GB DDR5, 1TB SSD $1799.99",
+  "prices": {
+   "1799.99": "2026-12-23"
+  }
+ },
+ "ibuypower slate gaming desktop pc ryzen 7 7700x3d": {
+  "title": "iBUYPOWER Slate Gaming Desktop PC: Ryzen 7 7700X3D, RX 9070 GRE (12GB), 32GB DDR5, 1TB SSD $1749.99",
+  "prices": {
+   "1749.99": "2026-12-23"
+  }
+ },
+ "ibuypower element gaming desktop pc ryzen 7 9700f": {
+  "title": "iBUYPOWER Element Gaming Desktop PC: Ryzen 7 9700F, RX 9070 GRE (12GB), 32GB DDR5, 1TB NVMe SSD $164",
+  "prices": {
+   "1649.99": "2026-12-23"
+  }
+ },
+ "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
+  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
+  "prices": {}
+ },
+ "rtx 5070 12gb ryzen 7 7700x azure 3": {
+  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
+  "prices": {}
+ },
+ "skytech archangel 5 rx 9070 gre 12gb amd": {
+  "title": "SKYTECH Archangel 5 | RX 9070 GRE 12GB, AMD R7 5700 | $1499",
+  "prices": {
+   "1499.00": "2026-12-23"
+  }
+ },
+ "skytech rtx 5070 12gb i5 14400f": {
+  "title": "$1499 | SKYTECH RTX 5070 12GB i5 14400F",
+  "prices": {
+   "1499.00": "2026-12-23"
+  }
+ },
+ "restored like hp 255 g9 15 6 fhd": {
+  "title": "(Restored/Like New) HP 255 G9: 15.6\" FHD, Ryzen 5 5625U, 8GB DDR4, 128GB SSD, Win 11 Pro $197.89",
+  "prices": {
+   "197.89": "2026-12-23"
+  }
+ },
+ "apple macbook neo 13 inch apple a18 pro": {
+  "title": "Apple MacBook Neo 13-inch Apple A18 Pro chip with 6‑core CPU and 5‑core GPU, 8GB, 512GB SSD $719.00 ",
+  "prices": {
+   "629.00": "2026-12-23"
+  }
+ },
+ "open box apple macbook neo 13 inch laptop": {
+  "title": "Open-Box: Apple - MacBook Neo 13-inch Laptop - A18 Pro chip with 6‑core CPU and 5‑core GPU - 8GB Mem",
+  "prices": {
+   "630.99": "2026-12-23",
+   "566.99": "2026-12-23"
+  }
+ },
+ "nimo mini pc ryzen ai max 388 mini": {
+  "title": "NIMO Mini PC Ryzen AI Max+ 388 Mini PC, 64GB RAM, 1TB SSD, Radeon 8060S $1991.99 + Free Shipping",
+  "prices": {
+   "1991.99": "2026-12-23"
+  }
+ },
+ "nvidia rtx spark n1x 20 core processor 48gb": {
+  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
+  "prices": {}
+ },
+ "lenovo yoga 7a 2 1 14 2k oled": {
+  "title": "Lenovo - Yoga 7a 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 430 (2026)- 16GB Memory - 51",
+  "prices": {
+   "749.99": "2026-12-23"
+  }
+ },
+ "msi crosshair 16 qhd 240hz gaming laptop ryzen": {
+  "title": "MSI Crosshair 16\" QHD 240Hz Gaming Laptop (Ryzen 7 8840HX / RTX 5070 / 16GB / 1TB) $1499",
+  "prices": {
+   "1499.00": "2026-12-23"
+  }
+ },
+ "sams club lg 34 ultrawide ips fhd 2560x1080": {
+  "title": "$179 SAMS Club LG 34\" UltraWide IPS FHD, 2560x1080, 100Hz, DisplayHDR 400, sRGB 99%, Computer Monito",
+  "prices": {
+   "179.00": "2026-12-23"
+  }
+ },
+ "innocn 27 qhd 2560 x 1440p 144hz usb": {
+  "title": "INNOCN 27\" QHD 2560 x 1440P 144Hz USB C Monitor, 1ms Display, White -CB27Q1 $139.98",
+  "prices": {
+   "139.98": "2026-12-23"
+  }
+ },
+ "fi series 3 smart dog collar gps tracker": {
+  "title": "Fi Series 3+ Smart Dog Collar - GPS Tracker and Activity & Health Monitor, 14-Month Membership Vario",
+  "prices": {}
  }
 }

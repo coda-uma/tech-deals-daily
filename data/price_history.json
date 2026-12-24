@@ -1830,14 +1830,6 @@
    "1649.99": "2026-12-23"
   }
  },
- "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
-  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
-  "prices": {}
- },
- "rtx 5070 12gb ryzen 7 7700x azure 3": {
-  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
-  "prices": {}
- },
  "skytech archangel 5 rx 9070 gre 12gb amd": {
   "title": "SKYTECH Archangel 5 | RX 9070 GRE 12GB, AMD R7 5700 | $1499",
   "prices": {
@@ -1875,10 +1867,6 @@
    "1991.99": "2026-12-23"
   }
  },
- "nvidia rtx spark n1x 20 core processor 48gb": {
-  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
-  "prices": {}
- },
  "lenovo yoga 7a 2 1 14 2k oled": {
   "title": "Lenovo - Yoga 7a 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 430 (2026)- 16GB Memory - 51",
   "prices": {
@@ -1903,8 +1891,80 @@
    "139.98": "2026-12-23"
   }
  },
+ "refurb like dell optiplex 7090 ultra form factor": {
+  "title": "(Refurb/Like New) Dell OptiPlex 7090 Ultra Form Factor Desktop PC: i5-1145G7, 32GB DDR4, 256GB SSD, ",
+  "prices": {
+   "269.99": "2026-12-23"
+  }
+ },
+ "lenovo ideapad slim 3i 15 3 2k touchscreen": {
+  "title": "Lenovo - IdeaPad Slim 3i 15.3\" 2k Touchscreen Laptop - Core 7 Processor 350 (2026) - 16GB Memory - 2",
+  "prices": {
+   "549.99": "2026-12-23"
+  }
+ },
+ "cyberpowerpc gaming desktop ryzen 7 8700f rx 7700": {
+  "title": "CyberPowerPC Gaming Desktop: Ryzen 7 8700F, RX 7700 (16GB), 16GB DDR5, 1TB SSD $1214.99",
+  "prices": {
+   "1214.99": "2026-12-23"
+  }
+ },
+ "skytech phantek xt m3 gaming pc intel ultra": {
+  "title": "Skytech Phantek Xt M3 Gaming PC: Intel Ultra 7 265F, RX 9070 (16GB), 32GB DDR5, 1TB SSD $1999.99",
+  "prices": {
+   "1999.99": "2026-12-23"
+  }
+ },
+ "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
+  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
+  "prices": {}
+ },
+ "rtx 5070 12gb ryzen 7 7700x azure 3": {
+  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
+  "prices": {}
+ },
+ "msi prestige 16 ai evo 16 oled laptop": {
+  "title": "MSI Prestige 16 AI Evo - 16\" OLED Laptop -Windows 11 Home, Prestige 16 AI Evo B2HMG-097US + Intel AI",
+  "prices": {
+   "1199.00": "2026-12-23"
+  }
+ },
+ "dell 15 laptop d15261 15 3 inch fhd": {
+  "title": "Dell 15 Laptop D15261-15.3-inch FHD+ 400 nits, Series 3 Intel Core 7 350 | Intel Graphics, 16GB Memo",
+  "prices": {
+   "699.98": "2026-12-23"
+  }
+ },
+ "cyberpowerpc gaming pc intel core ultra 7 270k": {
+  "title": "CyberPowerPC Gaming PC: Intel Core Ultra 7 270K Plus, RTX 5070 Ti, 32GB RAM, 2TB SSD (White) $2600 +",
+  "prices": {
+   "2600.00": "2026-12-23"
+  }
+ },
+ "nvidia rtx spark n1x 20 core processor 48gb": {
+  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
+  "prices": {}
+ },
  "fi series 3 smart dog collar gps tracker": {
   "title": "Fi Series 3+ Smart Dog Collar - GPS Tracker and Activity & Health Monitor, 14-Month Membership Vario",
   "prices": {}
+ },
+ "samsung 49 business curved ultrawide dual qhd computer": {
+  "title": "Samsung 49” Business Curved Ultrawide Dual QHD Computer Monitor, USB-C, DisplayPort, HDMI, 120Hz, VE",
+  "prices": {
+   "799.99": "2026-12-23"
+  }
+ },
+ "samsung edu epp 27 smart monitor m5 m50f": {
+  "title": "Samsung EDU/EPP 27\" Smart Monitor M5 M50F FHD in Black/White $100",
+  "prices": {
+   "100.00": "2026-12-23"
+  }
+ },
+ "innocn 32 inch 4k hdr400 ips usb c": {
+  "title": "INNOCN 32-inch 4K HDR400 IPS USB C Monitor for MacBook, Mac mini–PC Laptop $299.99",
+  "prices": {
+   "299.99": "2026-12-23"
+  }
  }
 }
