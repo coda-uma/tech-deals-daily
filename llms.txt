@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2026-12-24T01:41:07-05:00
-Live deals: 84 · Estimated savings vs avg: $612 across 10 deal(s)
+Last data refresh: 2026-12-24T07:35:54-05:00
+Live deals: 89 · Estimated savings vs avg: $501 across 8 deal(s)
 
 ## Machine-readable data
 
@@ -31,16 +31,23 @@ Live deals: 84 · Estimated savings vs avg: $612 across 10 deal(s)
 - [BestBuy YMMV HP - OmniDesk Desktop - AMD Ryzen 7 8700G 2024 - 16GB DDR5 Memory - NVIDIA GeForce RTX 3050 - 1TB SSD - Gray Wood open box excellent $483.99](https://coda-uma.github.io/tech-deals-daily/deal/2e02e61462d7b81a/): $483.99
 - [ASUS VivoBook 14: 14" FHD+ IPS, Snapdragon X1-26-100, 8GB LPDDR5, 256GB SSD $379.99](https://coda-uma.github.io/tech-deals-daily/deal/1d666ec00a0a73fc/): $379.99
 - [HyperX - HP OMEN 16" 165Hz 2.5K OLED Gaming Laptop - AMD Ryzen 7 8745HX (2025) - 16GB RAM - GeForce RTX 5060 - 512GB Storage - Shadow Black $1424.99](https://coda-uma.github.io/tech-deals-daily/deal/c7148d7856bc42f1/): $1424.99
+- [$399.99* | AMD Ryzen 7 9850X3D 8-Core Desktop AM5 Processor at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/e0a4582cb42108bb/): $399.99
+- [LG gram Pro 17" Light Laptop, Intel Core Ultra 7 355, 32GB RAM, 1TB SSD, Thunderbolt 4 $2089](https://coda-uma.github.io/tech-deals-daily/deal/84d2ae57a1f1e33c/): $2089
+- [LG gram Pro 16" Light Laptop, Intel Core Ultra 7 355, 32GB RAM, 512GB SSD, Thunderbolt 4 $1839.73](https://coda-uma.github.io/tech-deals-daily/deal/d8f9b9299fd6b7a0/): $1839.73
+- [Lenovo ThinkCentre M90a Gen 6 13AT0004US All-in-One Computer - Intel Core Ultra 5 2nd Gen 225-16 GB - 512 GB SSD - 23.8" Full HD - Desktop - Black $1523.68](https://coda-uma.github.io/tech-deals-daily/deal/594eabf909f187bb/): $1523.68
+- [LG gram 14" Light Laptop, Intel Core Ultra 5 325, 32GB RAM, 512GB SSD, Thunderbolt 4 $1249.99](https://coda-uma.github.io/tech-deals-daily/deal/2daed4976e80b066/): $1249.99
+- [$449.99 HP Omnibook 5 14” 2K OLED Touchscreen Laptop Intel Core 5 Series 3 8GB RAM 256GB SSD Backlit Keyboard - Starlit Blue](https://coda-uma.github.io/tech-deals-daily/deal/118e7268e6148d92/): $449.99
+- [$1099.99 MSI Codex R2 Gaming Desktop Intel i5-14400F 16GB RAM NVIDIA GeForce RTX 5060 1TB SSD - Black $1099.96](https://coda-uma.github.io/tech-deals-daily/deal/74d718ec68641ab9/): $1099.96
+- [$2799.99 ASUS ROG GM700 Gaming Desktop AMD Ryzen 7 9800X3D 32GB RAM NVIDIA GeForce RTX 5070Ti 2TB SSD- Black](https://coda-uma.github.io/tech-deals-daily/deal/fc21d30035b183d6/): $2799.99
+- [$449.99 HP OmniBook 3 14" Next Gen AI Laptop Snapdragon X1-26-100 Copilot+ 2K OLED (1920 x 1200) 16GB RAM 256GB SSD Costco](https://coda-uma.github.io/tech-deals-daily/deal/fe51f7b1dba4a466/): $449.99
+- [$499.99 Dell 15.3" 2K Touchscreen Laptop Intel Core 5 Series 3 8GB RAM 512GB SSD - Celestial Blue](https://coda-uma.github.io/tech-deals-daily/deal/9df8425b46cc8a9f/): $499.99
+- [$1849.99 MSI Codex Z2 Gaming Desktop AMD Ryzen R7-8700F 32GB RAM NVIDIA GeForce RTX 5070 1TB SSD - Black](https://coda-uma.github.io/tech-deals-daily/deal/809061875429493d/): $1849.99
 - [HP OmniBook 3 14" 2K OLED Copilot+ PC Laptop - Snapdragon X - 16GB RAM - 512GB SSD - Windows 11 Home $599.99 + $14.99 Shipping Costco.com](https://coda-uma.github.io/tech-deals-daily/deal/6dcfe916c13dbf59/): $599.99 — $200 off — est. save $200
 - [Apple Mac Mini Desktop w/ M6 Chip, 16GB RAM & 256GB SSD (Silver) $719.10 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/0e86ea62f0145af7/): $719.10 — $79.90 off — est. save $79.90
-- [$1099.99 Acer Nitro V 16" WUXGA 165Hz Gaming Laptop Intel Core 7 240H NVIDIA GeForce RTX 5050 16GB RRM 512GB SSD - Obsidian Black](https://coda-uma.github.io/tech-deals-daily/deal/b0e37c80a3582d87/): $1099.99 — est. save $75.00
 - [13" Apple MacBook Neo A18 Pro 8GB RAM 256GB SSD Laptop (Indigo) $584.10 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/9c23f15cd7debc33/): $584.10 — $64.90 off — est. save $64.90
 - [$379.99 HP OmniBook 3 16" 2K Touchscreen Laptop AMD Ryzen 5 40 8GB RAM 256GB SSD - Glacier Silver](https://coda-uma.github.io/tech-deals-daily/deal/7e2a593f4734679d/): $379.99 — est. save $50.00
 - [Open-Box: Apple - MacBook Neo 13-inch Laptop - A18 Pro chip with 6‑core CPU and 5‑core GPU - 8GB Memory - 256GB SSD from $566.99](https://coda-uma.github.io/tech-deals-daily/deal/31cfeb0f37debffc/): $566.99 — est. save $32.00
 - [GEEKOM - Air12 Lite Mini PC, Intel Processor N95 Desktop Computer, 8GB DDR4 RAM & 256GB SSD, Windows 11 Pro Pre-installed - Black $259](https://coda-uma.github.io/tech-deals-daily/deal/8a7e1249635afbf3/): $259 — est. save $10.00
-- [$499.99 HP OmniDesk Slim Desktop AMD Ryzen 7 7445HS 8GB DDR5 512GB SSD - Meteor Silver](https://coda-uma.github.io/tech-deals-daily/deal/2b05b5ceca96fe99/): $499.99
-- [$1549.99 Skytech Gaming King 95 Gaming PC AMD Ryzen 7 9700X 16GB RAM NVIDIA GeForce RTX 5060 Ti 8G 1TB SSD - White](https://coda-uma.github.io/tech-deals-daily/deal/e4f936d8289adcc7/): $1549.99
-- [$1949.99 CyberPowerPC - Gaming Desktop Intel Core Ultra 5 250KF Plus NVIDIA GeForce RTX 5070 12GB 32GB DDR5 1TB SSD - Gray](https://coda-uma.github.io/tech-deals-daily/deal/4fc7695fac99d013/): $1949.99
 - [$668.33 FS PRIME WOOT new (open box) Apple 13.3 MacBook Air Apple M1 Chip with 8-Core CPU and 7-Core GPU 8GB RAM 256GB SSD](https://coda-uma.github.io/tech-deals-daily/deal/fc9f5b2e0aed1e8d/): $668.33
 - [ASUS ROG Flow Z13 13.4" 2.5K 180Hz Touch 2-in-1 Laptop (Ryzen AI Max+ 395 / 64GB RAM / 1TB SSD) $2399.99](https://coda-uma.github.io/tech-deals-daily/deal/c59b044b1f8c4e0b/): $2399.99
 - [Acer Aspire Lite 14" WUXGA Laptop Snapdragon X Processor; 16GB LPDDR5 RAM; Qualcomm Adreno GPU; 512GB Solid State Drive $399](https://coda-uma.github.io/tech-deals-daily/deal/cf2982be61291c49/): $399
@@ -64,8 +71,6 @@ Live deals: 84 · Estimated savings vs avg: $612 across 10 deal(s)
 - [(Refurb/Like New) Dell OptiPlex 7090 Ultra Form Factor Desktop PC: i5-1145G7, 32GB DDR4, 256GB SSD, Win 11 Pro $269.99](https://coda-uma.github.io/tech-deals-daily/deal/ff0e9c3700aa655a/): $269.99
 - [HyperX HP OMEN: 16" FHD+ 165Hz IPS, Intel Ultra 7 356H, RTX 5060, 16GB DDR5, 512GB $1349.99](https://coda-uma.github.io/tech-deals-daily/deal/93a4eb9265968fdf/): $1349.99
 - [GEEKOM - Air12 Lite Mini PC, Intel Processor N95 Desktop Computer, 8GB DDR4 RAM & 256GB SSD, Windows 11 Pro Pre-installed - Black $279](https://coda-uma.github.io/tech-deals-daily/deal/37aa5b61427f07a0/): $279
-- [$189.99 HP 14" Laptop - Intel N150 Processor - 4GB RAM - 128GB SSD - Natural Silver](https://coda-uma.github.io/tech-deals-daily/deal/6e5a1972e142c18e/): $189.99
-- [$1249.99 Acer Nitro V 16" WUXGA 165Hz Gaming Laptop Intel Core 7 240H NVIDIA GeForce RTX 5060 16GB RAM 512GB SSD - Obsidian Black](https://coda-uma.github.io/tech-deals-daily/deal/2ac92932e6d78804/): $1249.99
 - [iBUYPOWER Element Gaming Desktop PC: Ryzen 7 9700F, RX 9070 GRE (12GB), 32GB DDR5, 1TB NVMe SSD $1649.99](https://coda-uma.github.io/tech-deals-daily/deal/00505f138a0cc910/): $1649.99
 - [iBUYPOWER Slate Gaming Desktop PC: Ryzen 7 7700X3D, RX 9070 GRE (12GB), 32GB DDR5, 1TB SSD $1749.99](https://coda-uma.github.io/tech-deals-daily/deal/1c6c89dc41aec6cb/): $1749.99
 - [Skytech Azure 3 Gaming Desktop PC: Ryzen 7 7700X, RTX 5070, 24GB DDR5, 1TB SSD $1799.99](https://coda-uma.github.io/tech-deals-daily/deal/2e5dd669485d6693/): $1799.99
@@ -84,10 +89,10 @@ Live deals: 84 · Estimated savings vs avg: $612 across 10 deal(s)
 - [Dell 15 Laptop D15261-15.3-inch FHD+ 400 nits, Series 3 Intel Core 7 350 | Intel Graphics, 16GB Memory, 512GB SSD $699.98](https://coda-uma.github.io/tech-deals-daily/deal/eb03fd63f4618bf6/): $699.98
 - [UGREEN 10Gbps USB 3.2 Gen 2 M.2 NVMe SSD Enclosure $13.99 + Free Shipping w/ Prime or on $35+](https://coda-uma.github.io/tech-deals-daily/deal/e8f565c8609a7b28/): $13.99
 - [ORICO 4 Bay Raid Hard Drive Enclosure Support 8 RAID Modes for 3.5inch HDD $119.97](https://coda-uma.github.io/tech-deals-daily/deal/c16d5250a273b1ee/): $119.97
-- [TEAMGROUP MS30 256GB with SLC Cache 3D NAND TLC M.2 2280 SATA III 6Gb/s Internal Solid State Drive SSD (Read/Write Speed up to 500/400 MB/s) TM8PS7256G0C101 - $54.99](https://coda-uma.github.io/tech-deals-daily/deal/0528a0c741e37af2/): $54.99
-- [Cooler Master MWE Gold 850W V3 Fully Modular ATX 3.1 Power Supply $68.30 + Free S&H](https://coda-uma.github.io/tech-deals-daily/deal/02271bbac5f48cc2/): $68.30 — $37.90 off — est. save $37.90
-- [Ninja Deluxe Blender & Kitchen System with 88-oz. Pitcher, 9-Cup Processor & Auto-iQ $134.99 + $4.99 shipping Costco.com](https://coda-uma.github.io/tech-deals-daily/deal/4b1b6e1dfb7eacd2/): $134.99 — $35 off — est. save $35.00
+- [Cooler Master MWE Gold 850W V3 Fully Modular ATX 3.1 Power Supply $68.30 + Free S&H](https://coda-uma.github.io/tech-deals-daily/deal/02271bbac5f48cc2/): $68.30 — $36.72 off — est. save $36.72
 - [Intel Core Ultra 7 270K Plus, Gigabyte Z890 Aorus Elite WiFi7 Plus 1851, G.Skill Ripjaws S5 32GB DDR5-6000 Kit,Computer Build Bundle $679.99](https://coda-uma.github.io/tech-deals-daily/deal/0fccc5ae9293a87e/): $679.99
+- [$189.99 Samsung 32" ViewFinity S7 (S71H) 4K UHD IPS High Resolution Monitor with HDR10 - Black](https://coda-uma.github.io/tech-deals-daily/deal/4650916bc2fea222/): $189.99
+- [**REFURB** $149 FS PRIME WOOT MSI 32" Curved Gaming Monitor | FHD 1920x1080 | 250Hz | 1500R |](https://coda-uma.github.io/tech-deals-daily/deal/c32157c64c4cbf82/): $149
 - [Cert Refurb: 27" MSI MAG 274QPCT 1440p QD-OLED 240Hz Gaming Monitor $242.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/06ef0d3d748d8c4c/): $242.99 — 10% off — est. save $27.00
 - [INNOCN 27" 4K 240Hz QD-OLED Gaming Monitor, G-SYNC Compatible - GA27W1Q $551.99](https://coda-uma.github.io/tech-deals-daily/deal/a0ef4593fc2104e7/): $551.99
 - [Sceptre 27-inch Prime Gaming Monitor 100Hz 1ms DisplayPort HDMI x2 100% sRGB AMD FreeSync Build-in Speakers (E275W-FW100T Series) $84.97](https://coda-uma.github.io/tech-deals-daily/deal/91cb9c83d0c413dc/): $84.97
