@@ -2078,23 +2078,11 @@
    "2399.00": "2026-12-24"
   }
  },
- "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
-  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
-  "prices": {}
- },
- "rtx 5070 12gb ryzen 7 7700x azure 3": {
-  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
-  "prices": {}
- },
  "acemagic f2a mini pc amd ryzen ai9 hx": {
   "title": "ACEMAGIC F2A Mini PC AMD Ryzen AI9 HX 470 Mini PC 32GB LPDDR5X + 1TB SSD - $979",
   "prices": {
    "979.00": "2026-12-24"
   }
- },
- "nvidia rtx spark n1x 20 core processor 48gb": {
-  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
-  "prices": {}
  },
  "apple macbook pro 16 inch m5 pro 24gb": {
   "title": "Apple MacBook Pro 16 inch (M5 Pro, 24GB RAM, 1TB SSD) Space Black Open Box $1849",
@@ -2118,6 +2106,36 @@
   "title": "[AC] $44.51: Acer PM161Q 15.6\" FHD IPS Portable Monitor (Excellent Refurbished)",
   "prices": {
    "44.51": "2026-12-24"
+  }
+ },
+ "lenovo loq 15 3 fhd ips 165hz ryzen": {
+  "title": "Lenovo LOQ: 15.3\" FHD+ IPS 165Hz, Ryzen 7 250, RTX 5060, 16GB DDR5, 512GB SSD $1099.99",
+  "prices": {
+   "1099.99": "2026-12-24"
+  }
+ },
+ "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
+  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
+  "prices": {}
+ },
+ "rtx 5070 12gb ryzen 7 7700x azure 3": {
+  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
+  "prices": {}
+ },
+ "pny geforce rtx 5080 triple fan overclocked": {
+  "title": "PNY GeForce RTX 5080 Triple Fan Overclocked $1749",
+  "prices": {
+   "1749.00": "2026-12-24"
+  }
+ },
+ "nvidia rtx spark n1x 20 core processor 48gb": {
+  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
+  "prices": {}
+ },
+ "open box 32 dell ultrasharp 6k ips hdr": {
+  "title": "Open Box: 32\" Dell UltraSharp 6K IPS HDR Monitor 60Hz (U3224KB) $629.99 + Free Shipping",
+  "prices": {
+   "629.99": "2026-12-24"
   }
  },
  "fi series 3 smart dog collar gps tracker": {
