@@ -2250,6 +2250,24 @@
    "899.99": "2026-12-25"
   }
  },
+ "1200w thermaltake toughpower pt atx 3 1 80": {
+  "title": "1200W Thermaltake Toughpower PT ATX 3.1 80 Plus Platinum Full Modular PSU (Black) $119.99 + Free Shi",
+  "prices": {
+   "119.99": "2026-12-25"
+  }
+ },
+ "open box excellent lenovo yoga 7i 2 1": {
+  "title": "Open Box Excellent: Lenovo Yoga 7i 2-in-1: Ultra 5 226V, 16\" 1200p, 16GB, 512GB $511 + Free S&H & Mo",
+  "prices": {
+   "511.00": "2026-12-25"
+  }
+ },
+ "acer nitro v 16s ai 2026 16 wuxga": {
+  "title": "Acer Nitro V 16S AI (2026): 16\" WUXGA IPS 180Hz, Intel Ultra 7 355, RTX 5070, 16GB DDR5, 1TB SSD $14",
+  "prices": {
+   "1499.99": "2026-12-25"
+  }
+ },
  "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
   "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
   "prices": {}
@@ -2258,6 +2276,18 @@
   "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
   "prices": {}
  },
+ "asus v16 16 2k gaming laptop amd ryzen": {
+  "title": "ASUS - V16 16\" 2K Gaming Laptop - AMD Ryzen 7 155 with NVIDIA GeForce RTX 5050 - 16GB Memory - 512GB",
+  "prices": {
+   "999.99": "2026-12-25"
+  }
+ },
+ "cougar mx600 max rgb black computer case mid": {
+  "title": "COUGAR MX600 Max RGB Black Computer Case Mid Tower for ATX / Micro ATX / Mini ITX, Supports 400mm GP",
+  "prices": {
+   "49.00": "2026-12-25"
+  }
+ },
  "nvidia rtx spark n1x 20 core processor 48gb": {
   "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
   "prices": {}
@@ -2265,11 +2295,5 @@
  "fi series 3 smart dog collar gps tracker": {
   "title": "Fi Series 3+ Smart Dog Collar - GPS Tracker and Activity & Health Monitor, 14-Month Membership Vario",
   "prices": {}
- },
- "1200w thermaltake toughpower pt atx 3 1 80": {
-  "title": "1200W Thermaltake Toughpower PT ATX 3.1 80 Plus Platinum Full Modular PSU (Black) $119.99 + Free Shi",
-  "prices": {
-   "119.99": "2026-12-25"
-  }
  }
 }
