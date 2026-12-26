@@ -1901,9 +1901,10 @@
   }
  },
  "lenovo ideapad slim 3i 15 3 2k touchscreen": {
-  "title": "Lenovo - IdeaPad Slim 3i 15.3\" 2k Touchscreen Laptop - Core 7 Processor 350 (2026) - 16GB Memory - 2",
+  "title": "$599.99 Lenovo IdeaPad Slim 3i 15.3\" 2k Touchscreen Laptop Core 7 Processor 350 16GB RAM 256GB SSD B",
   "prices": {
-   "549.99": "2026-12-23"
+   "549.99": "2026-12-23",
+   "599.99": "2026-12-26"
   }
  },
  "cyberpowerpc gaming desktop ryzen 7 8700f rx 7700": {
@@ -2205,7 +2206,7 @@
  "ibuypower slate gaming desktop pc ryzen 9 9900x3d": {
   "title": "iBUYPOWER Slate Gaming Desktop PC: Ryzen 9 9900X3D, RX 9070 GRE (12GB), 32GB DDR5, 1TB SSD $1999.99",
   "prices": {
-   "1999.99": "2026-12-25"
+   "1999.99": "2026-12-26"
   }
  },
  "microcenter intel core ultra 7 270k gigabyte z890": {
@@ -2298,14 +2299,6 @@
    "529.99": "2026-12-26"
   }
  },
- "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
-  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
-  "prices": {}
- },
- "rtx 5070 12gb ryzen 7 7700x azure 3": {
-  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
-  "prices": {}
- },
  "samsung 27 odyssey g4 g40h fast ips fhd": {
   "title": "Samsung 27\" Odyssey G4 (G40H) Fast IPS FHD 300Hz 1ms AMD FreeSync Prem Gaming Monitor with HDR 10 (D",
   "prices": {
@@ -2316,6 +2309,44 @@
   "title": "$19.99: Cooler Master Hyper 411 Nano CPU Air Cooler with 4 Copper Heat Pipes, 92mm PWM Fan & AM5/LGA",
   "prices": {
    "19.99": "2026-12-26"
+  }
+ },
+ "thermaltake toughpower pt 1200w atx 3 1 80": {
+  "title": "Thermaltake Toughpower PT 1200W ATX 3.1 80+ Platinum Full Modular Power Supply $120 + Free S&H",
+  "prices": {
+   "120.00": "2026-12-26"
+  }
+ },
+ "tp link usb 3 0 type a to": {
+  "title": "TP-Link USB 3.0 Type-A to SD & microSD 3.0 Card Reader $5 + Free S&H w/ Prime",
+  "prices": {
+   "5.00": "2026-12-26"
+  }
+ },
+ "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
+  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
+  "prices": {}
+ },
+ "rtx 5070 12gb ryzen 7 7700x azure 3": {
+  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
+  "prices": {}
+ },
+ "apple mac studio mid 2026 m5 max 18": {
+  "title": "Apple Mac Studio Mid 2026: M5 Max 18-Core CPU; 48GB Unified Memory; 1TB Solid State Drive; 40-Core G",
+  "prices": {
+   "2799.99": "2026-12-26"
+  }
+ },
+ "lenovo ideapad slim 3i 15 6 full hd": {
+  "title": "$299.99 Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Processor N355 8GB RAM 128GB SSD - Arctic ",
+  "prices": {
+   "299.99": "2026-12-26"
+  }
+ },
+ "lenovo yoga 7a 2 1 16 2k lcd": {
+  "title": "$849.99 Lenovo Yoga 7a 2-in-1 16\" 2K LCD Touchscreen Laptop AMD Ryzen AI 7 445 16GB RAM 1TB SSD Back",
+  "prices": {
+   "849.99": "2026-12-26"
   }
  },
  "montech century ii 1050w high end atx gaming": {
