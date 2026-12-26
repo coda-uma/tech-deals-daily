@@ -2208,23 +2208,11 @@
    "1999.99": "2026-12-25"
   }
  },
- "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
-  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
-  "prices": {}
- },
- "rtx 5070 12gb ryzen 7 7700x azure 3": {
-  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
-  "prices": {}
- },
  "microcenter intel core ultra 7 270k gigabyte z890": {
   "title": "Microcenter (In-Store Only) Intel Core Ultra 7 270K Plus, Gigabyte Z890 Aorus Elite WiFi7 Plus 1851,",
   "prices": {
    "679.99": "2026-12-25"
   }
- },
- "nvidia rtx spark n1x 20 core processor 48gb": {
-  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
-  "prices": {}
  },
  "open boxes asus zenbook a16 16 3k oled": {
   "title": "Open Boxes: ASUS ZenBook A16: 16\" 3K OLED 120Hz Touch, Snapdragon X2 Elite Extreme X2E-94-100, 48GB ",
@@ -2238,14 +2226,50 @@
    "399.99": "2026-12-25"
   }
  },
- "fi series 3 smart dog collar gps tracker": {
-  "title": "Fi Series 3+ Smart Dog Collar - GPS Tracker and Activity & Health Monitor, 14-Month Membership Vario",
-  "prices": {}
- },
  "lg 45gx900a b 45 inch ultragear oled wqhd": {
   "title": "$949.99 LG 45GX900A-B 45-inch Ultragear OLED WQHD 240Hz USB-C Curved Gaming Monitor",
   "prices": {
    "949.99": "2026-12-25"
+  }
+ },
+ "hp omnibook x flip 2 1 laptop ryzen": {
+  "title": "HP OmniBook X Flip 2-in-1 Laptop: Ryzen AI9 465, 16\" OLED Touch, 32GB, 512GB $1050 + Free S&H",
+  "prices": {
+   "1050.00": "2026-12-25"
+  }
+ },
+ "lenovo yoga 7i 2 1 laptop core ultra": {
+  "title": "Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H",
+  "prices": {
+   "650.00": "2026-12-25"
+  }
+ },
+ "microcenter dell 16 dc16251 laptop core 7 32gb": {
+  "title": "MicroCenter: Dell 16\" DC16251 Laptop (Core 7/32GB/1TB/16 inch FHD touchscreen) $899.99",
+  "prices": {
+   "899.99": "2026-12-25"
+  }
+ },
+ "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
+  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
+  "prices": {}
+ },
+ "rtx 5070 12gb ryzen 7 7700x azure 3": {
+  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
+  "prices": {}
+ },
+ "nvidia rtx spark n1x 20 core processor 48gb": {
+  "title": "NVIDIA RTX Spark N1X 20-core Processor; 48GB Unified Memory; 1TB Solid State Drive; NVIDIA Blackwell",
+  "prices": {}
+ },
+ "fi series 3 smart dog collar gps tracker": {
+  "title": "Fi Series 3+ Smart Dog Collar - GPS Tracker and Activity & Health Monitor, 14-Month Membership Vario",
+  "prices": {}
+ },
+ "1200w thermaltake toughpower pt atx 3 1 80": {
+  "title": "1200W Thermaltake Toughpower PT ATX 3.1 80 Plus Platinum Full Modular PSU (Black) $119.99 + Free Shi",
+  "prices": {
+   "119.99": "2026-12-25"
   }
  }
 }
