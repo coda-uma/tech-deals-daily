@@ -151,9 +151,10 @@
   }
  },
  "gigabyte gaming a16 16 fhd ips 165hz rtx": {
-  "title": "GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5060, Ryzen 7 170, 16GB DDR5, 512GB SSD $979.99",
+  "title": "GIGABYTE GAMING A16: 16\" FHD+ IPS 165Hz, RTX 5050, Ryzen 7 170, 16GB DDR5, 512GB SSD $969.99",
   "prices": {
-   "979.99": "2026-12-18"
+   "979.99": "2026-12-18",
+   "969.99": "2026-12-27"
   }
  },
  "2tb acer fa300 pcie 5 0 nvme m": {
@@ -2454,6 +2455,30 @@
   "title": "Amazon Basics 27\" Gaming Monitor, FHD 1080P, 165Hz - $64.99 @ Woot!",
   "prices": {
    "64.99": "2026-12-27"
+  }
+ },
+ "acer revo box ai mini pc desktop copilot": {
+  "title": "Acer - Revo Box AI Mini PC Desktop Copilot+PC - AMD Ryzen AI 9 465 2026 - 16GB DDR5 Memory - 512GB S",
+  "prices": {
+   "679.99": "2026-12-27"
+  }
+ },
+ "hp omnibook x flip 2 1 14 2k": {
+  "title": "$1099.99 HP OmniBook X Flip 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 1TB SS",
+  "prices": {
+   "1099.99": "2026-12-27"
+  }
+ },
+ "staples hp omnidesk desktop computer intel core i5": {
+  "title": "$730 STAPLES HP OmniDesk Desktop Computer, Intel Core i5-14400 (2024), 16GB RAM, 512GB SSD, Windows ",
+  "prices": {
+   "730.00": "2026-12-27"
+  }
+ },
+ "alienware 34 aw3425dw 3440x1440 240hz qd oled curved": {
+  "title": "Alienware 34\" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor $559.99",
+  "prices": {
+   "559.99": "2026-12-27"
   }
  }
 }
