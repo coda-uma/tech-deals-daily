@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2026-12-27T07:25:58-05:00
-Live deals: 55 · Estimated savings vs avg: $955 across 3 deal(s)
+Last data refresh: 2026-12-27T13:22:41-05:00
+Live deals: 54 · Estimated savings vs avg: $955 across 3 deal(s)
 
 ## Machine-readable data
 
@@ -24,14 +24,13 @@ Live deals: 55 · Estimated savings vs avg: $955 across 3 deal(s)
 - [COUGAR MX600 Max RGB Black Computer Case Mid Tower for ATX / Micro ATX / Mini ITX, Supports 400mm GPU, Back, Preinstalled fans $49](https://coda-uma.github.io/tech-deals-daily/deal/1b9b876104ff01f3/): $49
 - [GIGABYTE GAMING A16: 16" FHD+ IPS 165Hz, RTX 5050, Ryzen 7 170, 16GB DDR5, 512GB SSD $969.99](https://coda-uma.github.io/tech-deals-daily/deal/6486ba3508bb290e/): $969.99 — est. save $5.00
 - [HP OMEN Transcend 14: 14" 120Hz 3K OLED, Intel Ultra 9 285H, RTX 5070, 32GB LPDDR5, 1TB SSD $1899.99](https://coda-uma.github.io/tech-deals-daily/deal/35e792e89cd68d69/): $1899.99
-- [Lenovo Legion Control Gaming Mouse Pad (Black): XXL $12.80, Large $8](https://coda-uma.github.io/tech-deals-daily/deal/7cb4271555f49dd0/): $8
 - [SKYESEV Gaming PC Desktop Computer,AMD Ryzen ,16GB DDR4 RAM,512GB SSD M.2 PCIe BT $499.99 plus + $26 off w/ promo code SSF746222](https://coda-uma.github.io/tech-deals-daily/deal/e10036bed664dd17/): $499.99
 - [$730 STAPLES HP OmniDesk Desktop Computer, Intel Core i5-14400 (2024), 16GB RAM, 512GB SSD, Windows 11](https://coda-uma.github.io/tech-deals-daily/deal/fd6a52755ff4d29a/): $730
 - [Acer - Revo Box AI Mini PC Desktop Copilot+PC - AMD Ryzen AI 9 465 2026 - 16GB DDR5 Memory - 512GB Storage - Black $679.99](https://coda-uma.github.io/tech-deals-daily/deal/4cfaadf9b9dcb583/): $679.99
 - [$1099.99 HP OmniBook X Flip 2-in-1 14" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 1TB SSD Backlit Keyboard - Deep Espresso](https://coda-uma.github.io/tech-deals-daily/deal/46c2d1fef1918811/): $1099.99
+- [Dell Pro Micro QCM1250 Desktop (Ultra 7 265T / 16GB / 512GB) Open Box $639.96](https://coda-uma.github.io/tech-deals-daily/deal/92771ee3cef861b6/): $639.96
 - [Micro Center: PowerSpec G915 Gaming PC: Ryzen 9 9900X3D, RTX 5080, 64GB DDR5-6000, 2TB Gen 5 SSD, Win11 - $3,599.99 (In-Store Pickup ONLY)](https://coda-uma.github.io/tech-deals-daily/deal/c6745637dd655ce5/): $3,599.99 — est. save $900
 - [$649.99 Lenovo Yoga 7i 2-in-1 16" 2K Touchscreen Laptop Intel Core Ultra 5 226V 16GB RAM 512GB SSD Backlit Keyoard Copilot+ PC - Luna Grey](https://coda-uma.github.io/tech-deals-daily/deal/c020cdb10d1fd1f6/): $649.99 — est. save $50.00
-- [ACEMAGIC F2A Mini PC AMD Ryzen AI9 HX 470 Mini PC 32GB LPDDR5X + 1TB SSD - $979](https://coda-uma.github.io/tech-deals-daily/deal/d43168a7de0014ac/): $979
 - [Lenovo LOQ: 15.3" FHD+ IPS 165Hz, Ryzen 7 250, RTX 5060, 16GB DDR5, 512GB SSD $1099.99](https://coda-uma.github.io/tech-deals-daily/deal/ae13063c1a860a6d/): $1099.99
 - [WIWB Gaming Desktop PC, Ryzen 5 5500, RX 6500 XT 4GB, 16GB DDR4, 1TB SSD, WiFi 6 $729.49](https://coda-uma.github.io/tech-deals-daily/deal/3be1cc170cf86774/): $729.49
 - [17.3" Lenovo IdeaPad Slim 3i FHD Laptop w/ Intel Processor 304, 8GB RAM & 128GB SSD (Cosmic Blue) $349.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/9b2d6850c92d2223/): $349.99
@@ -64,12 +63,12 @@ Live deals: 55 · Estimated savings vs avg: $955 across 3 deal(s)
 - [1200W Thermaltake Toughpower PT ATX 3.1 80 Plus Platinum Full Modular PSU (Black) $119.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/7b71e518ce6d34b7/): $119.99
 - [MONTECH CENTURY II - 1050W High-End ATX Gaming Power Supply - 80 Plus Gold & Cybenetics Platinum $79.90](https://coda-uma.github.io/tech-deals-daily/deal/08417f3900beff1e/): $79.90
 - [$19.99: Cooler Master Hyper 411 Nano CPU Air Cooler with 4 Copper Heat Pipes, 92mm PWM Fan & AM5/LGA 1851 Support at Woot!](https://coda-uma.github.io/tech-deals-daily/deal/1d882e49b593f56e/): $19.99
-- [Amazon Basics 27" Gaming Monitor, FHD 1080P, 165Hz - $64.99 @ Woot!](https://coda-uma.github.io/tech-deals-daily/deal/a581579746e0de43/): $64.99
 - [$142.49 FS PRIME WOOT (NEW) OPEN BOX SAMSUNG 32-inch S3 (S39GD) FHD 100Hz Curved Monitor, Game Mode,](https://coda-uma.github.io/tech-deals-daily/deal/2e015d16bd0a2b03/): $142.49
 - [$178.99 CRUA - 34" 165Hz Ultrawide Curved Gaming Monitor ,WQHD 1440P Computer Monitor,21:9 1500R 1ms(GTG) ,Adaptive Sync, DP & HDMI](https://coda-uma.github.io/tech-deals-daily/deal/5846f011d97b531e/): $178.99
 - [Alienware 34" AW3425DW 3440x1440 240Hz QD-OLED Curved Gaming Monitor $559.99](https://coda-uma.github.io/tech-deals-daily/deal/aadf90b0289e5c3c/): $559.99
-- [[AC] $44.51: Acer PM161Q 15.6" FHD IPS Portable Monitor (Excellent Refurbished)](https://coda-uma.github.io/tech-deals-daily/deal/2bef533e27a1c3b3/): $44.51
-- [Dell 27 240Hz Gaming Monitor - SE2726HG - 27-inch FHD (1920x1080) Display, in-Plane Switching (IPS) Technology, AMD FreeSync Premium, 2X HDMI, DisplayPort 1.4, Tilt $119.99](https://coda-uma.github.io/tech-deals-daily/deal/e6155e3868781aa8/): $119.99
+- [$200 FS Staples Dell 34" WQHD LED 165Hz AMD FreeSync Curved Monitor, Adjustable,](https://coda-uma.github.io/tech-deals-daily/deal/30ca0c0d2ea61739/): $200
+- [$179.99: Samsung 32" ViewFinity S7 4K 60Hz UHD HDR10 Monitor (S70H, LS32H704EANXZA) at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/af5cdd77f1fda1b3/): $179.99
+- [Lenovo ThinkVision T32UD-40 32" Class 4K UHD LED IPS Monitor - 16:9 - Eclipse Black](https://coda-uma.github.io/tech-deals-daily/deal/1d396d0132a46063/)
 - [27" HKC 1440p QHD 275Hz Fast IPS Gaming Monitor (G27H4D) $169.88 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/d51c52e533671e15/): $169.88
 - [$949.99 LG 45GX900A-B 45-inch Ultragear OLED WQHD 240Hz USB-C Curved Gaming Monitor](https://coda-uma.github.io/tech-deals-daily/deal/57c7502081da4548/): $949.99
 - [Samsung 27" Odyssey G4 (G40H) Fast IPS FHD 300Hz 1ms AMD FreeSync Prem Gaming Monitor with HDR 10 (DisplayPort, HDMI) (Black, LS27HG40DENXGO) $169.99 + Free S&H](https://coda-uma.github.io/tech-deals-daily/deal/6bb755524c4dd254/): $169.99
