@@ -1538,9 +1538,10 @@
   }
  },
  "select micro center stores apple mac studio desktop": {
-  "title": "Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 36GB RAM, 512GB SSD $1800 + Free Picku",
+  "title": "Select Micro Center Stores: Apple Mac Studio Desktop: M5 Max, 48GB RAM, 1TB SSD $2800 + Free Pickup",
   "prices": {
-   "1800.00": "2026-12-22"
+   "1800.00": "2026-12-22",
+   "2800.00": "2026-12-26"
   }
  },
  "apple mac mini desktop m6 chip 16gb ram": {
@@ -2323,14 +2324,6 @@
    "5.00": "2026-12-26"
   }
  },
- "rx 9070 16gb 32gb ddr5 8400f skytech shadow": {
-  "title": "RX 9070 16GB, 32GB DDR5, 8400F | SKYTECH Shadow 5 | 2049.99",
-  "prices": {}
- },
- "rtx 5070 12gb ryzen 7 7700x azure 3": {
-  "title": "RTX 5070 12GB-Ryzen 7 7700X AZURE 3 SKYTECH | 1899.99",
-  "prices": {}
- },
  "apple mac studio mid 2026 m5 max 18": {
   "title": "Apple Mac Studio Mid 2026: M5 Max 18-Core CPU; 48GB Unified Memory; 1TB Solid State Drive; 40-Core G",
   "prices": {
@@ -2349,8 +2342,28 @@
    "849.99": "2026-12-26"
   }
  },
+ "open box 16 asus zenbook a16 laptop 3k": {
+  "title": "Open Box: 16\" ASUS ZenBook A16 Laptop: 3K OLED 120Hz, Snapdragon X2E-94-100, 48GB from $1281 + Free ",
+  "prices": {
+   "1281.00": "2026-12-26"
+  }
+ },
+ "microsoft surface laptop 8th edition 13 8 snapdragon": {
+  "title": "Microsoft Surface Laptop 8th Edition 13.8\" (Snapdragon X2 Elite / 16GB / 1TB) $1179.99",
+  "prices": {
+   "1179.99": "2026-12-26"
+  }
+ },
+ "lenovo yoga 7 2 1 14 2k oled": {
+  "title": "$549.99 Lenovo Yoga 7 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 5 330 8GB RAM 512GB SSD Bac",
+  "prices": {
+   "549.99": "2026-12-26"
+  }
+ },
  "montech century ii 1050w high end atx gaming": {
-  "title": "MONTECH CENTURY II - 1050W High-End ATX Gaming Power Supply - 80 Plus Gold & Cybenetics Platinum",
-  "prices": {}
+  "title": "MONTECH CENTURY II - 1050W High-End ATX Gaming Power Supply - 80 Plus Gold & Cybenetics Platinum $79",
+  "prices": {
+   "79.90": "2026-12-26"
+  }
  }
 }

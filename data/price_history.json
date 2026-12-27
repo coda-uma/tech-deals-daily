@@ -2365,5 +2365,41 @@
   "prices": {
    "79.90": "2026-12-26"
   }
+ },
+ "cert refurb open box hp omen transcend 14": {
+  "title": "(Cert. Refurb/Open Box) HP Omen Transcend 14: 14\" 2.8K OLED 120Hz, Intel Ultra 7 255H, RTX 5060, 32G",
+  "prices": {
+   "1159.08": "2026-12-26"
+  }
+ },
+ "kamrui g2 pro amd ryzen 9 270 32gb": {
+  "title": "KAMRUI G2 PRO AMD Ryzen 9 270 32GB LPDDR5 RAM 1TB SSD Quad-Display Mini PC $779",
+  "prices": {
+   "779.00": "2026-12-26"
+  }
+ },
+ "spatium m560 pcie 5 0 nvme m 2": {
+  "title": "SPATIUM M560 PCIe 5.0 NVMe M.2 2TB SSD $279.99",
+  "prices": {
+   "279.99": "2026-12-26"
+  }
+ },
+ "lenovo legion 7a 16 3k 240hz oled gaming": {
+  "title": "$2399.99 Lenovo Legion 7a 16\" 3K 240Hz OLED Gaming Laptop AMD Ryzen AI 9 HX 470 32GB RAM NVIDIA GeFo",
+  "prices": {
+   "2399.99": "2026-12-26"
+  }
+ },
+ "sansui 27 inch wqhd 2560x1440 curved gaming monitor": {
+  "title": "SANSUI 27 Inch WQHD 2560X1440 Curved Gaming Monitor 170Hz MPRT HDMI2.0, DP1.4,Freesync,Curved 1500R,",
+  "prices": {
+   "139.99": "2026-12-26"
+  }
+ },
+ "samsung 27 odyssey g5 g50f series qhd gaming": {
+  "title": "Samsung 27” Odyssey G5 (G50F) Series QHD Gaming Monitor 180Hz Refresh Rate, Fast IPS Panel, HDR10, N",
+  "prices": {
+   "159.99": "2026-12-26"
+  }
  }
 }
