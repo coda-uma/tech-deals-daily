@@ -1016,9 +1016,10 @@
   }
  },
  "acer aspire go 15 15 6 fhd ips": {
-  "title": "Acer Aspire Go 15: 15.6\" FHD IPS, Ryzen 5 40, 8GB LPDDR5, 512GB SSD $379.99",
+  "title": "Acer Aspire Go 15: 15.6\" FHD IPS Touch, i5-13420H, 16GB DDR5, 1TB SSD $549.99",
   "prices": {
-   "379.99": "2026-12-21"
+   "379.99": "2026-12-21",
+   "549.99": "2026-12-28"
   }
  },
  "apple macbook pro 14 2 m4 pro 24gb": {
@@ -2358,7 +2359,7 @@
   }
  },
  "lenovo yoga 7 2 1 14 2k oled": {
-  "title": "Lenovo - Yoga 7 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 330 (2025) - 8GB, 512GB $550",
+  "title": "$549.99 Lenovo Yoga 7 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 5 330 8GB RAM 512GB SSD Bac",
   "prices": {
    "549.99": "2026-12-28",
    "550.00": "2026-12-28"
@@ -2662,6 +2663,96 @@
   "title": "[NEW] $189.99 | Samsung 32\" Odyssey G5 (G55H) QHD 180Hz Curved Gaming Monitor at Amazon",
   "prices": {
    "189.99": "2026-12-28"
+  }
+ },
+ "open box apple macbook air 13 m5 16gb": {
+  "title": "Open Box: Apple Macbook Air: 13\", M5, 16GB RAM, 1TB SSD, Midnight $1079.1",
+  "prices": {
+   "1079.10": "2026-12-28"
+  }
+ },
+ "open box macbook neo a18 pro 13 2408x1506": {
+  "title": "Open Box: MacBook Neo: A18 Pro, 13\" 2408x1506, 8GB RAM, 256GB SSD $539.1",
+  "prices": {
+   "539.10": "2026-12-28"
+  }
+ },
+ "open box apple macbook air 2026 13 m5": {
+  "title": "Open Box: Apple MacBook Air (2026): 13\", M5, 16GB RAM, 512GB SSD $899.1",
+  "prices": {
+   "899.10": "2026-12-28"
+  }
+ },
+ "eblaztr portable itx pc case full desktop gpu": {
+  "title": "eBlaztr Portable ITX PC Case Full Desktop GPU Performance, Matte Black Aluminum, PCIe 4.0 Riser Cabl",
+  "prices": {
+   "399.00": "2026-12-28"
+  }
+ },
+ "msi cyborg max 15 6 144hz gaming laptop": {
+  "title": "MSI Cyborg Max 15.6\" 144Hz Gaming Laptop, Intel Core 7 240H, NVIDIA GeForce RTX 5070, 16GB RAM, 512G",
+  "prices": {
+   "1249.00": "2026-12-28"
+  }
+ },
+ "msi crosshair 16 max hx 16 qhd 240hz": {
+  "title": "MSI Crosshair 16 Max HX 16\" QHD+ 240Hz Gaming Laptop, Intel Core Ultra 7 255HX, NVIDIA GeForce RTX 5",
+  "prices": {
+   "1149.00": "2026-12-28"
+  }
+ },
+ "spectra gaming pc ryzen 5 9600x rx 9070": {
+  "title": "Spectra Gaming PC | Ryzen 5 9600x | RX 9070 XT | $1799.99",
+  "prices": {
+   "1799.99": "2026-12-28"
+  }
+ },
+ "open box abs cyclone m aqua gaming pc": {
+  "title": "(Open Box) ABS Cyclone M Aqua Gaming PC: i5-14400F, RTX 5060, 16GB DDR4, 1TB SSD $990",
+  "prices": {
+   "990.00": "2026-12-28"
+  }
+ },
+ "open box apple macbook pro 14 m5 16gb": {
+  "title": "Open Box: Apple MacBook Pro: 14\", M5, 16GB RAM, 1TB SSD $1349.1",
+  "prices": {
+   "1349.10": "2026-12-28"
+  }
+ },
+ "acer nitro 60 gaming desktop intel core ultra": {
+  "title": "Acer Nitro 60 Gaming Desktop: Intel Core Ultra 5 225F, RTX 5060, 16GB DDR5, 1TB SSD $1199",
+  "prices": {
+   "1199.00": "2026-12-28"
+  }
+ },
+ "lenovo legion 5a 15 3 wqxga 165hz oled": {
+  "title": "Lenovo Legion 5a: 15.3\" WQXGA 165Hz OLED, Ryzen 7 253, RTX 5050, 16GB DDR5, 512GB SSD $1099.99",
+  "prices": {
+   "1099.99": "2026-12-28"
+  }
+ },
+ "gigabyte b550m k amd b550 am4 micro atx": {
+  "title": "[AC] $64.28* | GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard at Amazon",
+  "prices": {
+   "64.28": "2026-12-28"
+  }
+ },
+ "msi pro mp273u ips 3840 x 2160 uhd": {
+  "title": "msi PRO MP273U, IPS 3840 x 2160 (UHD) Computer Monitor, 4K, 60 Hz, Adaptive-Synch, HDMI, DisplayPort",
+  "prices": {
+   "169.99": "2026-12-28"
+  }
+ },
+ "27 aoc 1440p qhd 300hz mini led va": {
+  "title": "27\" AOC 1440p QHD 300Hz Mini-LED VA Gaming Monitor (Q27G4SMN) $249.99 + Free Shipping",
+  "prices": {
+   "249.99": "2026-12-28"
+  }
+ },
+ "27 hkc 1440p qhd 320hz fast ips gaming": {
+  "title": "27\" HKC 1440p QHD 320Hz Fast IPS Gaming Monitor (G27H4P) $184.99 + Free Shipping",
+  "prices": {
+   "184.99": "2026-12-28"
   }
  },
  "lenovo thinkvision t32ud 40 32 class 4k uhd": {
