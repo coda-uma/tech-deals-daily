@@ -900,7 +900,7 @@
   }
  },
  "lenovo yoga 7i 2 1 16 2k touchscreen": {
-  "title": "$649.99 Lenovo Yoga 7i 2-in-1 16\" 2K Touchscreen Laptop Intel Core Ultra 5 226V 16GB RAM 512GB SSD B",
+  "title": "Lenovo - Yoga 7i 2-in-1 - 16\" 2K Touchscreen - Intel Core Ultra 5 - 16GB, 512GB SSD $650",
   "prices": {
    "749.99": "2026-12-18",
    "649.99": "2026-12-28",
@@ -2389,7 +2389,7 @@
   }
  },
  "lenovo legion 7a 16 3k 240hz oled gaming": {
-  "title": "$2399.99 Lenovo Legion 7a 16\" 3K 240Hz OLED Gaming Laptop AMD Ryzen AI 9 HX 470 32GB RAM NVIDIA GeFo",
+  "title": "$2399.99 Lenovo Legion 7a 16\" 3K 240Hz OLED Gaming Laptop AMD Ryzen AI 9 HX 470 NVIDIA GeForce RTX 5",
   "prices": {
    "2399.99": "2026-12-28"
   }
@@ -2616,14 +2616,56 @@
    "42.62": "2026-12-28"
   }
  },
- "lenovo thinkvision t32ud 40 32 class 4k uhd": {
-  "title": "Lenovo ThinkVision T32UD-40 32\" Class 4K UHD LED IPS Monitor - 16:9 - Eclipse Black",
-  "prices": {}
- },
  "apc be550g uninterruptible power supply": {
   "title": "APC BE550G Uninterruptible Power Supply $69.99",
   "prices": {
    "69.99": "2026-12-28"
   }
+ },
+ "fs online club costco costco members 512gb sandisk": {
+  "title": "$90 FS Online, $80 In Club: COSTCO Costco Members: 512GB SanDisk GamePLAY microSD Express Card",
+  "prices": {
+   "80.00": "2026-12-28"
+  }
+ },
+ "dell pro 16 16 touchscreen laptop intel core": {
+  "title": "$949.99 Dell Pro 16 16\" Touchscreen Laptop Intel Core 7 Processor 16GB RAM 512GB SSD Backlit Keyboar",
+  "prices": {
+   "949.99": "2026-12-28"
+  }
+ },
+ "gigabyte g25f2a 24 5 fhd ips gaming monitor": {
+  "title": "$86.90: GIGABYTE G25F2A 24.5\" FHD IPS Gaming Monitor, 240Hz, 1ms GTG, FreeSync Premium, Height & Til",
+  "prices": {
+   "86.90": "2026-12-28"
+  }
+ },
+ "samsung 27 odyssey oled g8 g81sf 4k uhd": {
+  "title": "Samsung - 27\" Odyssey OLED G8 (G81SF), 4K UHD, 240Hz, 0.03ms, AMD FreeSync Premium Pro, Glare Free, ",
+  "prices": {
+   "288.00": "2026-12-28"
+  }
+ },
+ "lg 32g650b b 32 inch ultragear qhd ips": {
+  "title": "LG 32G650B-B 32-inch Ultragear QHD IPS 300Hz 1ms USB Type-C Gaming Monitor | (2560 x 1440), DisplayH",
+  "prices": {
+   "299.99": "2026-12-28"
+  }
+ },
+ "49 samsung odyssey g93sc dqhd qd oled 240hz": {
+  "title": "$854.99* | 49\" Samsung Odyssey G93SC DQHD QD-OLED 240Hz Ultrawide Curved Monitor at Amazon",
+  "prices": {
+   "854.99": "2026-12-28"
+  }
+ },
+ "samsung 32 odyssey g5 g55h qhd 180hz curved": {
+  "title": "[NEW] $189.99 | Samsung 32\" Odyssey G5 (G55H) QHD 180Hz Curved Gaming Monitor at Amazon",
+  "prices": {
+   "189.99": "2026-12-28"
+  }
+ },
+ "lenovo thinkvision t32ud 40 32 class 4k uhd": {
+  "title": "Lenovo ThinkVision T32UD-40 32\" Class 4K UHD LED IPS Monitor - 16:9 - Eclipse Black",
+  "prices": {}
  }
 }
