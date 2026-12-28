@@ -903,7 +903,8 @@
   "title": "$649.99 Lenovo Yoga 7i 2-in-1 16\" 2K Touchscreen Laptop Intel Core Ultra 5 226V 16GB RAM 512GB SSD B",
   "prices": {
    "749.99": "2026-12-18",
-   "649.99": "2026-12-27"
+   "649.99": "2026-12-27",
+   "650.00": "2026-12-27"
   }
  },
  "lenovo yoga mini desktop core ultra 5 325": {
@@ -1063,10 +1064,11 @@
   }
  },
  "hp omnibook x flip 2 1 16 2k": {
-  "title": "$849.99 HP OmniBook X Flip 2-in-1 16\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 RAM 16GB SSD 1TB",
+  "title": "HP - OmniBook X Flip 2-in-1 - 16\" 2K OLED Touchscreen - AMD Ryzen AI 9 465 (2026) - 32GB, 512GB $105",
   "prices": {
    "849.99": "2026-12-22",
-   "749.99": "2026-12-21"
+   "749.99": "2026-12-21",
+   "1050.00": "2026-12-27"
   }
  },
  "msi cyborg 17 17 3 144hz gaming laptop": {
@@ -2356,9 +2358,10 @@
   }
  },
  "lenovo yoga 7 2 1 14 2k oled": {
-  "title": "$549.99 Lenovo Yoga 7 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 5 330 8GB RAM 512GB SSD Bac",
+  "title": "Lenovo - Yoga 7 2-in-1 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 5 330 (2025) - 8GB, 512GB $550",
   "prices": {
-   "549.99": "2026-12-27"
+   "549.99": "2026-12-27",
+   "550.00": "2026-12-27"
   }
  },
  "montech century ii 1050w high end atx gaming": {
@@ -2487,10 +2490,6 @@
    "639.96": "2026-12-27"
   }
  },
- "lenovo thinkvision t32ud 40 32 class 4k uhd": {
-  "title": "Lenovo ThinkVision T32UD-40 32\" Class 4K UHD LED IPS Monitor - 16:9 - Eclipse Black",
-  "prices": {}
- },
  "samsung 32 viewfinity s7 4k 60hz uhd hdr10": {
   "title": "$179.99: Samsung 32\" ViewFinity S7 4K 60Hz UHD HDR10 Monitor (S70H, LS32H704EANXZA) at Amazon",
   "prices": {
@@ -2501,6 +2500,64 @@
   "title": "$200 FS Staples Dell 34\" WQHD LED 165Hz AMD FreeSync Curved Monitor, Adjustable,",
   "prices": {
    "200.00": "2026-12-27"
+  }
+ },
+ "spectra gaming pc ryzen 7 7800x3d rtx 5070": {
+  "title": "Spectra Gaming PC | Ryzen 7 7800X3D | RTX 5070 12GB | $1824.99",
+  "prices": {
+   "1824.99": "2026-12-27"
+  }
+ },
+ "spectra gaming pc ryzen 7 7800x3d rx 9070": {
+  "title": "Spectra Gaming PC | Ryzen 7 7800X3D | RX 9070 XT | $1949.99",
+  "prices": {
+   "1949.99": "2026-12-27"
+  }
+ },
+ "hp omnibook x flip laptop ryzen ai 7": {
+  "title": "HP OmniBook X Flip Laptop: Ryzen AI 7 445, 14\" 1200p OLED 120Hz, 24GB DDR5, 1TB SSD $1100 + Free S&H",
+  "prices": {
+   "1100.00": "2026-12-27"
+  }
+ },
+ "hp omnibook 3 17 3 inch laptop pc": {
+  "title": "HP OmniBook 3 17.3 inch Laptop PC, Glacier Silver, 17-dg0099nr | FHD Display, Intel Core Ultra 5 225",
+  "prices": {
+   "558.99": "2026-12-27"
+  }
+ },
+ "dell slim ds1265 desktop amd ryzen 7 170": {
+  "title": "Dell - Slim DS1265 Desktop - AMD Ryzen 7 170 2025 - 16GB, 1TB $850",
+  "prices": {
+   "850.00": "2026-12-27"
+  }
+ },
+ "refurb 31 5 acer nitro xz0 1440p qhd": {
+  "title": "Refurb: 31.5\" Acer Nitro XZ0 1440p QHD 180Hz VA Curved Gaming Monitor $109.25 + Free Shipping",
+  "prices": {
+   "109.25": "2026-12-27"
+  }
+ },
+ "cert open box 32 lg ultragear 1440p qhd": {
+  "title": "Cert Open Box 32\" LG UltraGear 1440p QHD IPS 200Hz Gaming Monitor $161.99 + Free Shipping",
+  "prices": {
+   "161.99": "2026-12-27"
+  }
+ },
+ "27 aoc gu27b36 4k uhd ips dual mode": {
+  "title": "27\" AOC GU27B36 4K UHD IPS Dual Mode 160Hz/320Hz Gaming Monitor $229.99 + Free Shipping",
+  "prices": {
+   "229.99": "2026-12-27"
+  }
+ },
+ "lenovo thinkvision t32ud 40 32 class 4k uhd": {
+  "title": "Lenovo ThinkVision T32UD-40 32\" Class 4K UHD LED IPS Monitor - 16:9 - Eclipse Black",
+  "prices": {}
+ },
+ "fsp fortron dagger pro 80 gold sfx atx": {
+  "title": "FSP Fortron Dagger Pro 80+ Gold SFX/ATX 650W Power Supply $78.16 - Woot",
+  "prices": {
+   "78.16": "2026-12-27"
   }
  }
 }
