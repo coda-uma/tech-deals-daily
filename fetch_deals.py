@@ -701,10 +701,10 @@ def main() -> int:
             d["savings"] = save
             d["savings_pct"] = round(save / avg * 100)
 
-    # 4b) PCs & Laptops: score every PC against the personal build in
-    #     config.json (pc_verdict()). All PCs stay in the public deals list;
-    #     rejected ones are ALSO copied to filtered_pcs with a reason so the
-    #     hub can hide them only in the owner's personal view.
+    # 4b) PCs & Laptops: keep only clear upgrades over the personal build in
+    #     config.json (pc_verdict()). Rejected PCs stay out of the public
+    #     deals list; copies go to filtered_pcs with a reason so the owner
+    #     view can still show them in its personal filtered section.
     cfg = load_config()
     pc_kept, pc_dropped, pc_reasons = 0, 0, {}
     filtered_pcs: list[dict] = []
@@ -720,6 +720,7 @@ def main() -> int:
             rejected = dict(d)
             rejected["pc_reject"] = reason
             filtered_pcs.append(rejected)
+            del deals[did]
     filtered_pcs.sort(key=lambda d: (-d["savings"], d["title"].lower()))
 
     # 5) Build snapshot.
@@ -781,8 +782,8 @@ def main() -> int:
         f"{snapshot['total']} tracked in the last {MAX_AGE_HOURS}h. "
         f"Est. savings vs avg: ${snapshot['total_savings']:,.0f} across {snapshot['savings_count']} deal(s)._",
         "",
-        f"_Personal PC upgrade filter: builds must beat {snapshot['pc_filter']['build']} at don't-skip prices "
-        f"({pc_kept} kept, {pc_dropped} filtered out today; owner view only)._",
+        f"_PC upgrade filter: only builds clearly better than {snapshot['pc_filter']['build']} at don't-skip prices "
+        f"({pc_kept} kept, {pc_dropped} filtered out today; filtered PCs are listed in the owner-only view)._",
         "",
     ]
     for cat in CATEGORY_ORDER:
