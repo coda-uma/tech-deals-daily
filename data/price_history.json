@@ -908,9 +908,10 @@
   }
  },
  "lenovo yoga mini desktop core ultra 5 325": {
-  "title": "Lenovo Yoga Mini Desktop: Core Ultra 5 325 (2026), 16GB RAM, 512GB SSD $599.99 @Best Buy",
+  "title": "Lenovo Yoga Mini Desktop w/ Core Ultra 5 325, 16GB RAM, 512GB SSD: New $600; Open-Box from $486 + Fr",
   "prices": {
-   "599.99": "2026-12-18"
+   "599.99": "2026-12-18",
+   "486.00": "2026-12-29"
   }
  },
  "6 1 orico 10gbps magnetic usb c hub": {
@@ -2417,7 +2418,7 @@
  "3 port talix zeta 23 450mah 240w laptop": {
   "title": "3-Port TALIX Zeta 23,450mAh 240W Laptop Power Bank w/ TFT Display & USB-C Cable $80 + Free S&H",
   "prices": {
-   "80.00": "2026-12-27"
+   "80.00": "2026-12-29"
   }
  },
  "skyesev gaming pc desktop computer amd ryzen 16gb": {
@@ -2912,18 +2913,54 @@
    "3899.00": "2026-12-29"
   }
  },
- "nimo 15 6 fhd laptop expandable to 4tb": {
-  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
-  "prices": {}
- },
  "samsung 27 odyssey g8 g80hf 5k fast ips": {
   "title": "$449.99: Samsung 27\" Odyssey G8 (G80HF) 5K Fast IPS Gaming Monitor, 180Hz, QHD 360Hz Dual Mode, LS27",
   "prices": {
    "449.99": "2026-12-29"
   }
  },
- "lenovo thinkvision t32ud 40 32 class 4k uhd": {
-  "title": "Lenovo ThinkVision T32UD-40 32\" Class 4K UHD LED IPS Monitor - 16:9 - Eclipse Black",
+ "hp omen transcend 14 laptop 14 120hz 3k": {
+  "title": "HP OMEN Transcend 14 Laptop: 14\" 120Hz 3K OLED, Ultra 9 285H, RTX 5070, 32GB RAM $1900 (1TB SSD) + F",
+  "prices": {
+   "1900.00": "2026-12-29"
+  }
+ },
+ "hyperx omen 15 3 wqxga ips 180hz ryzen": {
+  "title": "HyperX OMEN: 15.3\" WQXGA IPS 180Hz, Ryzen 9 8940HX, RTX 5070, 16GB DDR5, 1TB SSD $1449",
+  "prices": {
+   "1449.00": "2026-12-29"
+  }
+ },
+ "lenovo ideapad slim 5i cert refurb 16 fhd": {
+  "title": "Lenovo IdeaPad Slim 5i (Cert. Refurb): 16\" FHD+ 120Hz IPS Touch, Intel Ultra 5 322, 16GB DDR5, 512GB",
+  "prices": {
+   "579.00": "2026-12-29"
+  }
+ },
+ "hp omen 15 3 ultra 9 275hx 32gb": {
+  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
+  "prices": {}
+ },
+ "cyberpower prebuilt 9070 xt 32gb ddr5 2tb ssd": {
+  "title": "$2336.05 | CYBERPOWER Prebuilt | 9070 XT, 32GB DDR5, 2TB SSD, 9700X, Liquid cooling | USE CODE: \"GAM",
+  "prices": {
+   "2336.05": "2026-12-29"
+  }
+ },
+ "acer aspire go 15 6 fhd laptop amd": {
+  "title": "Acer Aspire Go 15.6\" FHD Laptop, AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD $679",
+  "prices": {
+   "679.00": "2026-12-29"
+  }
+ },
+ "amazon hp everyday slim laptop 2027 edition microsoft": {
+  "title": "$300 AMAZON HP New Everyday Slim Laptop • 2027 Edition • Microsoft Office 365 • Intel N150 CPU • 128",
+  "prices": {
+   "300.00": "2026-12-29"
+  }
+ },
+ "nimo 15 6 fhd laptop expandable to 4tb": {
+  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
   "prices": {}
  }
 }

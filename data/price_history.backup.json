@@ -2591,7 +2591,7 @@
  "acer xc 1715 twln ub11 intel n150 8gb": {
   "title": "Acer XC-1715_TWLN-UB11 Intel N150 8GB 512GB SSD Refurbished $156.3 free ship",
   "prices": {
-   "156.30": "2026-12-28"
+   "156.30": "2026-12-29"
   }
  },
  "lenovo ideapad slim 3 15 3 2k touchscreen": {
@@ -2669,7 +2669,7 @@
  "open box apple macbook air 13 m5 16gb": {
   "title": "Open Box: Apple Macbook Air: 13\", M5, 16GB RAM, 1TB SSD, Midnight $1079.1",
   "prices": {
-   "1079.10": "2026-12-28"
+   "1079.10": "2026-12-29"
   }
  },
  "open box macbook neo a18 pro 13 2408x1506": {
@@ -2876,10 +2876,6 @@
    "287.99": "2026-12-29"
   }
  },
- "nimo 15 6 fhd laptop expandable to 4tb": {
-  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
-  "prices": {}
- },
  "refurb hp prodesk 405 g8 desktop ryzen 5": {
   "title": "(Refurb) HP ProDesk 405 G8 Desktop: Ryzen 5 PRO 5650GE, 16GB RAM, 512GB SSD, Win 11 Pro $272.99",
   "prices": {
@@ -2890,6 +2886,40 @@
   "title": "LG 32\" UltraFine 4K UHD IPS 60Hz Computer Monitor $279.99 free Shipping Costco.com",
   "prices": {
    "279.99": "2026-12-29"
+  }
+ },
+ "apple mac studio desktop m4 max chip 36gb": {
+  "title": "Apple Mac Studio Desktop: M4 Max Chip, 36GB RAM, 512GB SSD $1799 + Free S&H",
+  "prices": {
+   "1799.00": "2026-12-29"
+  }
+ },
+ "thinkpad x9 14 aura edition 2 8k oled": {
+  "title": "$1549 ThinkPad X9 14 Aura Edition 2.8K OLED Touch 14ʺ Laptop Intel Core Ultra 7 258V 32GB RaM 1TB SS",
+  "prices": {
+   "1549.00": "2026-12-29"
+  }
+ },
+ "lenovo yoga 9i 2 1 aura edition 14": {
+  "title": "$1699.99 Lenovo Yoga 9i 2-in-1 Aura Edition 14\" 3K OLED Touchscreen Laptop Core Ultra 7 355 32GB RAM",
+  "prices": {
+   "1699.99": "2026-12-29"
+  }
+ },
+ "legion pro 7i 16 1600p oled 240hz intel": {
+  "title": "Legion Pro 7i: 16\" 1600p OLED 240Hz, intel Ultra 9 290HX, RTX 5090, 32GB DDR5, 1TB SSD $3899",
+  "prices": {
+   "3899.00": "2026-12-29"
+  }
+ },
+ "nimo 15 6 fhd laptop expandable to 4tb": {
+  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
+  "prices": {}
+ },
+ "samsung 27 odyssey g8 g80hf 5k fast ips": {
+  "title": "$449.99: Samsung 27\" Odyssey G8 (G80HF) 5K Fast IPS Gaming Monitor, 180Hz, QHD 360Hz Dual Mode, LS27",
+  "prices": {
+   "449.99": "2026-12-29"
   }
  },
  "lenovo thinkvision t32ud 40 32 class 4k uhd": {
