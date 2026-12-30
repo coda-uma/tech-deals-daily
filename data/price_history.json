@@ -731,10 +731,11 @@
   }
  },
  "lenovo yoga mini desktop core ultra 5 325": {
-  "title": "Lenovo Yoga Mini Desktop: Core Ultra 5 325, 16GB RAM, 512GB SSD: New $600; Open-Box Excellent $550 +",
+  "title": "Lenovo Yoga Mini Desktop w/ Core Ultra 5 325, 16GB RAM, 512GB SSD: New $600; Open-Box from $486 + Fr",
   "prices": {
    "599.99": "2026-12-18",
-   "550.00": "2026-12-29"
+   "550.00": "2026-12-29",
+   "486.00": "2026-12-29"
   }
  },
  "asus vm501 desktop ryzen 7 260 16gb ddr5": {
@@ -2543,10 +2544,6 @@
    "1449.00": "2026-12-29"
   }
  },
- "hp omen 15 3 ultra 9 275hx 32gb": {
-  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
-  "prices": {}
- },
  "apple mac studio m4 max 64gb ram 1tb": {
   "title": "Apple Mac Studio: M4 Max, 64GB RAM, 1TB SSD $3199",
   "prices": {
@@ -2637,10 +2634,6 @@
    "269.99": "2026-12-29"
   }
  },
- "nimo 15 6 fhd laptop expandable to 4tb": {
-  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
-  "prices": {}
- },
  "kamrui pinova p1 mini pc amd ryzen pro": {
   "title": "KAMRUI Pinova P1 Mini PC AMD Ryzen PRO 7330U (Up to 4.3GHz) Win-11 Pro 8GB RAM 256GB SSD Mini Comput",
   "prices": {
@@ -2672,7 +2665,7 @@
   }
  },
  "open box samsung s36cg series 27 100hz curved": {
-  "title": "Open Box Samsung S36CG Series 27\" 100Hz Curved Monitor 100Hz 4ms Black LS27D36CGANXZA $89.99",
+  "title": "Open Box Samsung S36CG Series 27\" 100Hz Curved Monitor 100Hz 4ms Black LS27D36CGANXZA $89.99 at quic",
   "prices": {
    "89.99": "2026-12-29"
   }
@@ -2682,5 +2675,55 @@
   "prices": {
    "272.99": "2026-12-29"
   }
+ },
+ "swiffer power mop multi surface kit floor cleaning": {
+  "title": "Swiffer Power Mop Multi-Surface Kit for Floor Cleaning $18 + Free Pickup",
+  "prices": {
+   "18.00": "2026-12-29"
+  }
+ },
+ "apple mac studio desktop 2025 m4 max 16": {
+  "title": "Apple Mac Studio Desktop (2025): M4 Max 16-Core Chip, 1TB SSD, 64GB RAM, MacOS $3199 + Free S&H",
+  "prices": {
+   "3199.00": "2026-12-29"
+  }
+ },
+ "acer aspire lite 15 laptop 15 6 ips": {
+  "title": "Acer Aspire Lite 15 Laptop, 15.6” IPS Full HD, AMD Ryzen 7 7730U, AMD Radeon, 8GB, 512GB $419",
+  "prices": {
+   "419.00": "2026-12-29"
+  }
+ },
+ "hp omen 15 3 ultra 9 275hx 32gb": {
+  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
+  "prices": {}
+ },
+ "amazon dockcase pocket m 2 2230 nvme ssd": {
+  "title": "Amazon - DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure (Black) - $29.24",
+  "prices": {
+   "29.24": "2026-12-29"
+  }
+ },
+ "certified refurb acer desktop pc intel n150 8gb": {
+  "title": "Certified Refurb Acer Desktop PC: Intel N150, 8GB RAM, 512GB SSD $208.41",
+  "prices": {
+   "208.41": "2026-12-29"
+  }
+ },
+ "gmktec evo x2 mini pc ryzen ai max": {
+  "title": "GMKtec EVO-X2 Mini PC: Ryzen AI Max+ 395, 64GB LPDDR5X, 1TB Gen4 SSD, USB4, 2.5G Lan, Win11P @ $1999",
+  "prices": {
+   "1999.00": "2026-12-29"
+  }
+ },
+ "acer aspire go 15 6 fhd laptop amd": {
+  "title": "Acer Aspire Go 15.6\" FHD Laptop, AMD Ryzen 7 7730U, 32GB RAM, 1TB SSD $679",
+  "prices": {
+   "679.00": "2026-12-29"
+  }
+ },
+ "nimo 15 6 fhd laptop expandable to 4tb": {
+  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
+  "prices": {}
  }
 }
