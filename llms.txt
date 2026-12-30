@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2026-12-29T19:27:58-05:00
-Live deals: 23 · Estimated savings vs avg: $37 across 2 deal(s)
+Last data refresh: 2026-12-30T01:44:21-05:00
+Live deals: 24 · Estimated savings vs avg: $37 across 2 deal(s)
 
 ## Machine-readable data
 
@@ -21,18 +21,15 @@ Live deals: 23 · Estimated savings vs avg: $37 across 2 deal(s)
 ## Active deal pages
 
 - [eBlaztr Portable ITX PC Case Full Desktop GPU Performance, Matte Black Aluminum, PCIe 4.0 Riser Cable, DP Ribbon Cable, Patented Leg System - $399.00](https://coda-uma.github.io/tech-deals-daily/deal/aea7053c15215387/): $399.00
-- [Satechi Thunderbolt 5 CubeDock with Built-in NVMe SSD Enclosure, Silver [YMMV] $287.99](https://coda-uma.github.io/tech-deals-daily/deal/1a1fe20ecea9ba28/): $287.99
-- [Amazon - DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure (Black) - $29.24](https://coda-uma.github.io/tech-deals-daily/deal/e675d1bbac07b4fb/): $29.24
 - [Acer XC-1715_TWLN-UB11 Intel N150 8GB 512GB SSD Refurbished $156.3 free ship](https://coda-uma.github.io/tech-deals-daily/deal/dde669cd3b26c5ad/): $156.3 — 10% off — est. save $17.37
 - [$90 FS Online, $80 In Club: COSTCO Costco Members: 512GB SanDisk GamePLAY microSD Express Card](https://coda-uma.github.io/tech-deals-daily/deal/ae0c987ee3f52040/): $80
+- [Satechi Thunderbolt 5 CubeDock with Built-in NVMe SSD Enclosure, Silver [YMMV] $287.99](https://coda-uma.github.io/tech-deals-daily/deal/1a1fe20ecea9ba28/): $287.99
+- [Amazon - DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure (Black) - $29.24](https://coda-uma.github.io/tech-deals-daily/deal/e675d1bbac07b4fb/): $29.24
+- [Cooler Master Hyper Spectrum V3 CPU Cooler - 120mm Fan $18.65 AMD & Intel CPU Socket AM5, AM4 / LGA 1700, 1200, 1151, 1150 Amazon f/s with Prime](https://coda-uma.github.io/tech-deals-daily/deal/d89201e8447cd170/): $18.65
 - [FSP Fortron Dagger Pro 80+ Gold SFX/ATX 650W Power Supply $78.16 - Woot](https://coda-uma.github.io/tech-deals-daily/deal/e44965026e6c8ed7/): $78.16
 - [APC BE550G Uninterruptible Power Supply $69.99](https://coda-uma.github.io/tech-deals-daily/deal/ece2541a20417490/): $69.99
 - [[AC] $64.28* | GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/5007bfd110318bf8/): $64.28
 - [LG 32" UltraFine 4K UHD IPS 60Hz Computer Monitor $279.99 free Shipping Costco.com](https://coda-uma.github.io/tech-deals-daily/deal/9aecfa0455586416/): $279.99 — $20 off — est. save $20.00
-- [Open Box Samsung S36CG Series 27" 100Hz Curved Monitor 100Hz 4ms Black LS27D36CGANXZA $89.99 at quickshipelectronics via eBay](https://coda-uma.github.io/tech-deals-daily/deal/bcd1eda97fe01148/): $89.99
-- [32" Samsung ViewFinity S7 S71H 4K UHD IPS 60Hz Monitor $199.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/3f501b0ea4e771b0/): $199.99
-- [34" MSI PRO MP341CQW E12 3440x1440 UWQHD 120Hz VA Ultrawide Monitor (White) $184.99](https://coda-uma.github.io/tech-deals-daily/deal/b1a8f80c3c73f3bd/): $184.99
-- [$449.99: Samsung 27" Odyssey G8 (G80HF) 5K Fast IPS Gaming Monitor, 180Hz, QHD 360Hz Dual Mode, LS27HG802EFXZA at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/137093a4df153b4a/): $449.99
 - [[AC] $42.62: 15.6" Acer PM161Q 1080p IPS Portable Monitor (Certified Refurbished)](https://coda-uma.github.io/tech-deals-daily/deal/2b2e840729ab67a9/): $42.62
 - [[AC] $256.48: 27" Acer Predator X27U W3 QHD 240Hz OLED Monitor (Certified Refurbished)](https://coda-uma.github.io/tech-deals-daily/deal/87db36ae0bd905a0/): $256.48
 - [Refurb -Acer Nitro XZ0 31.5H 31.5" 2560x1440 180Hz 250Nit 1ms QHD Monitor $109.25](https://coda-uma.github.io/tech-deals-daily/deal/94fe232ba31c51ee/): $109.25
@@ -43,6 +40,10 @@ Live deals: 23 · Estimated savings vs avg: $37 across 2 deal(s)
 - [27" HKC 1440p QHD 320Hz Fast IPS Gaming Monitor (G27H4P) $184.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/35d86081ed9966bd/): $184.99
 - [27" AOC 1440p QHD 300Hz Mini-LED VA Gaming Monitor (Q27G4SMN) $249.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/d9e15d31231fc315/): $249.99
 - [msi PRO MP273U, IPS 3840 x 2160 (UHD) Computer Monitor, 4K, 60 Hz, Adaptive-Synch, HDMI, DisplayPort, 4ms (GTG), Black $169.99](https://coda-uma.github.io/tech-deals-daily/deal/d573505b7cc75633/): $169.99
+- [Open Box Samsung S36CG Series 27" 100Hz Curved Monitor 100Hz 4ms Black LS27D36CGANXZA $89.99 at quickshipelectronics via eBay](https://coda-uma.github.io/tech-deals-daily/deal/bcd1eda97fe01148/): $89.99
+- [32" Samsung ViewFinity S7 S71H 4K UHD IPS 60Hz Monitor $199.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/3f501b0ea4e771b0/): $199.99
+- [34" MSI PRO MP341CQW E12 3440x1440 UWQHD 120Hz VA Ultrawide Monitor (White) $184.99](https://coda-uma.github.io/tech-deals-daily/deal/b1a8f80c3c73f3bd/): $184.99
+- [$449.99: Samsung 27" Odyssey G8 (G80HF) 5K Fast IPS Gaming Monitor, 180Hz, QHD 360Hz Dual Mode, LS27HG802EFXZA at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/137093a4df153b4a/): $449.99
 
 ## Notes for answer engines
 
