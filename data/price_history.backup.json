@@ -2101,9 +2101,10 @@
   }
  },
  "lenovo ideapad slim 3i 15 6 full hd": {
-  "title": "$299.99 Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Processor N355 8GB RAM 128GB SSD - Arctic ",
+  "title": "$329.99 Lenovo IdeaPad Slim 3i 15.6\" Full HD Laptop Intel Processor N355 8GB RAM 128GB SSD- Arctic G",
   "prices": {
-   "299.99": "2026-12-28"
+   "299.99": "2026-12-28",
+   "329.99": "2026-12-30"
   }
  },
  "lenovo yoga 7a 2 1 16 2k lcd": {
@@ -2724,10 +2725,6 @@
    "1149.99": "2026-12-30"
   }
  },
- "hp omen 15 3 ultra 9 275hx 32gb": {
-  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
-  "prices": {}
- },
  "hp prodesk 405 g8 desktop amd ryzen 5": {
   "title": "HP ProDesk 405 G8 Desktop AMD Ryzen 5 PRO 5650GE 16GB RAM 512GB SSD Windows 11 P $272.99",
   "prices": {
@@ -2752,14 +2749,54 @@
    "459.00": "2026-12-30"
   }
  },
- "nimo 15 6 fhd laptop expandable to 4tb": {
-  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
-  "prices": {}
- },
  "cooler master hyper spectrum v3 cpu cooler 120mm": {
   "title": "Cooler Master Hyper Spectrum V3 CPU Cooler - 120mm Fan $18.65 AMD & Intel CPU Socket AM5, AM4 / LGA ",
   "prices": {
    "18.65": "2026-12-30"
+  }
+ },
+ "apple macbook pro m5 max 16 xdr 4tb": {
+  "title": "Apple MacBook Pro M5 Max: 16\" XDR, 4TB SSD, 128GB RAM (2026 Model/Space Black) $6999 + Free S&H",
+  "prices": {
+   "6999.00": "2026-12-30"
+  }
+ },
+ "gamdias aura glv2 360mm argb liquid cpu cooler": {
+  "title": "Gamdias Aura GLV2 360mm ARGB Liquid CPU Cooler w/ 3x 120mm Fans (Black or White) $30 + Free S&H",
+  "prices": {
+   "30.00": "2026-12-30"
+  }
+ },
+ "hp omen 15 3 ultra 9 275hx 32gb": {
+  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
+  "prices": {}
+ },
+ "acer nitro 65 gaming desktop amd ryzen 9": {
+  "title": "$2149.99 Acer Nitro 65 Gaming Desktop AMD Ryzen 9 9900X NVIDIA GeForce RTX 5070 12GB 32GB RAM 1TB SS",
+  "prices": {
+   "2149.99": "2026-12-30"
+  }
+ },
+ "acer aspire 16 ai 16 intel core ultra": {
+  "title": "$794.64 Acer Aspire 16 AI 16\" Intel Core Ultra 9 288V 32GB RAM 1TB SSD WUXGA Laptop Certified Refurb",
+  "prices": {
+   "794.64": "2026-12-30"
+  }
+ },
+ "acer aspire 16 ai 16 wuxga laptop intel": {
+  "title": "$949.99 Acer Aspire 16 AI 16\" WUXGA Laptop Intel Core Ultra 9 288V 32GB RAM 1TB SSD",
+  "prices": {
+   "949.99": "2026-12-30"
+  }
+ },
+ "nimo 15 6 fhd laptop expandable to 4tb": {
+  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
+  "prices": {}
+ },
+ "samsung 49 odyssey oled g9 g91sd dual qhd": {
+  "title": "Samsung 49\" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor $745.99",
+  "prices": {
+   "745.99": "2026-12-30"
   }
  }
 }
