@@ -2888,10 +2888,6 @@
    "299.99": "2026-12-31"
   }
  },
- "hp omen 15 3 ultra 9 275hx 32gb": {
-  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
-  "prices": {}
- },
  "msi codex z2 gaming desktop pc r7 8700f": {
   "title": "MSI Codex Z2 Gaming Desktop PC: R7 8700F, RTX 5060, 16GB DDR5, 2TB SSD $1199",
   "prices": {
@@ -2904,14 +2900,6 @@
    "2753.60": "2026-12-31"
   }
  },
- "intel core ultra 7 processor 270k": {
-  "title": "Intel Core Ultra 7 Processor 270K Plus",
-  "prices": {}
- },
- "nimo 15 6 fhd laptop expandable to 4tb": {
-  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
-  "prices": {}
- },
  "fs walmart onn 27 fhd 1920 x 1080p": {
   "title": "$115 FS WALMART onn 27\" FHD (1920 x 1080p) 240Hz 1ms AMD FreeSync Gaming Monitor with Speakers and C",
   "prices": {
@@ -2923,5 +2911,29 @@
   "prices": {
    "80.00": "2026-12-31"
   }
+ },
+ "hp omen 15 3 ultra 9 275hx 32gb": {
+  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
+  "prices": {}
+ },
+ "intel core ultra 7 processor 270k": {
+  "title": "Intel Core Ultra 7 Processor 270K Plus",
+  "prices": {}
+ },
+ "origimagic c3 mini pc core 5005u 8 512gb": {
+  "title": "origimagic C3 Mini PC Core 5005U 8+512GB 8GB RAM 512GB SATA SSD Gigabit Ethernet Dual Screen Display",
+  "prices": {
+   "179.99": "2026-12-31"
+  }
+ },
+ "14 1 inch dopesplay triple laptop screen extender": {
+  "title": "14.1-Inch Dopesplay Triple Laptop Screen Extender $85.99",
+  "prices": {
+   "85.99": "2026-12-31"
+  }
+ },
+ "nimo 15 6 fhd laptop expandable to 4tb": {
+  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
+  "prices": {}
  }
 }
