@@ -2504,9 +2504,10 @@
   }
  },
  "gigabyte b550m k amd b550 am4 micro atx": {
-  "title": "[AC] $64.28* | GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard at Amazon",
+  "title": "GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard $64.30 + Free S&H",
   "prices": {
-   "64.28": "2026-12-30"
+   "64.28": "2026-12-30",
+   "64.30": "2026-12-30"
   }
  },
  "apc be550g uninterruptible power supply": {
@@ -2767,10 +2768,6 @@
    "30.00": "2026-12-30"
   }
  },
- "hp omen 15 3 ultra 9 275hx 32gb": {
-  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
-  "prices": {}
- },
  "acer nitro 65 gaming desktop amd ryzen 9": {
   "title": "$2149.99 Acer Nitro 65 Gaming Desktop AMD Ryzen 9 9900X NVIDIA GeForce RTX 5070 12GB 32GB RAM 1TB SS",
   "prices": {
@@ -2789,14 +2786,66 @@
    "949.99": "2026-12-30"
   }
  },
- "nimo 15 6 fhd laptop expandable to 4tb": {
-  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
-  "prices": {}
- },
  "samsung 49 odyssey oled g9 g91sd dual qhd": {
   "title": "Samsung 49\" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor $745.99",
   "prices": {
    "745.99": "2026-12-30"
   }
+ },
+ "wandering nature puffy quilted tote bag 15 6": {
+  "title": "Wandering Nature Puffy Quilted Tote Bag w/ 15.6\" Laptop Compartment (Black) $12.80",
+  "prices": {
+   "12.80": "2026-12-30"
+  }
+ },
+ "micro center apple macbook pro m5 max 16": {
+  "title": "Micro Center (In-Store) : Apple MacBook Pro M5 MAX 16-inch PROLED XDR Touch, 64GB RAM, 2TB SSD (Late",
+  "prices": {
+   "4999.00": "2026-12-30"
+  }
+ },
+ "gigabyte eagle geforce rtx 5060 oc 8gb": {
+  "title": "GIGABYTE Eagle GeForce RTX 5060 OC 8GB $466",
+  "prices": {
+   "466.00": "2026-12-30"
+  }
+ },
+ "acemagic rx16 intel core ultra x7 358h flagship": {
+  "title": "ACEMAGIC RX16 Intel® Core™ Ultra X7 358H Flagship AI laptop 24GB LPDDR5 + 1TB SSD - $999",
+  "prices": {
+   "999.00": "2026-12-30"
+  }
+ },
+ "apple macbook pro 16 2 m5 max 128gb": {
+  "title": "Apple MacBook Pro 16.2\" M5 Max 128GB 4TB $6999",
+  "prices": {
+   "6999.00": "2026-12-30"
+  }
+ },
+ "hp omen 15 3 ultra 9 275hx 32gb": {
+  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
+  "prices": {}
+ },
+ "dell 16 touchscreen laptop intel core 7 16gb": {
+  "title": "Dell 16” Touchscreen Laptop - Intel Core 7 - 16GB DDR5 $599.99",
+  "prices": {
+   "599.99": "2026-12-30"
+  }
+ },
+ "512gb samsung p9 microsd express memory card amazon": {
+  "title": "$89.99* | 512GB Samsung P9 microSD Express Memory Card at Amazon",
+  "prices": {
+   "89.99": "2026-12-30"
+  }
+ },
+ "msi a850gls mlg edition fully modular compact gaming": {
+  "title": "$99 | MSI A850GLS MLG Edition, Fully Modular Compact Gaming 850W Power Supply, 80+ Gold, ATX 3.1 & P",
+  "prices": {
+   "99.00": "2026-12-30"
+  }
+ },
+ "nimo 15 6 fhd laptop expandable to 4tb": {
+  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
+  "prices": {}
  }
 }

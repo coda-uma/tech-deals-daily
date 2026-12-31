@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2026-12-30T13:28:54-05:00
-Live deals: 28 · Estimated savings vs avg: $37 across 2 deal(s)
+Last data refresh: 2026-12-30T19:28:12-05:00
+Live deals: 25 · Estimated savings vs avg: $37 across 2 deal(s)
 
 ## Machine-readable data
 
@@ -23,23 +23,20 @@ Live deals: 28 · Estimated savings vs avg: $37 across 2 deal(s)
 - [GIGABYTE Eagle GeForce RTX 5060 OC 8GB $466](https://coda-uma.github.io/tech-deals-daily/deal/011b60488e73f30b/): $466
 - [eBlaztr Portable ITX PC Case Full Desktop GPU Performance, Matte Black Aluminum, PCIe 4.0 Riser Cable, DP Ribbon Cable, Patented Leg System - $399.00](https://coda-uma.github.io/tech-deals-daily/deal/aea7053c15215387/): $399.00
 - [$89.99* | 512GB Samsung P9 microSD Express Memory Card at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/6a498d031a7236bf/): $89.99
+- [Sandisk Optimus GX PRO 850X 4TB NVMe SSD, PCIe 4.0, M.2 2280 | Up to 7,300MB/s Read Speeds, Up to 6,600MB/s Write Speeds, Internal Solid State Drive - SDSP81400TAN $699.99](https://coda-uma.github.io/tech-deals-daily/deal/acbb413682866d02/): $699.99
 - [Acer XC-1715_TWLN-UB11 Intel N150 8GB 512GB SSD Refurbished $156.3 free ship](https://coda-uma.github.io/tech-deals-daily/deal/dde669cd3b26c5ad/): $156.3 — 10% off — est. save $17.37
-- [$90 FS Online, $80 In Club: COSTCO Costco Members: 512GB SanDisk GamePLAY microSD Express Card](https://coda-uma.github.io/tech-deals-daily/deal/ae0c987ee3f52040/): $80
 - [Satechi Thunderbolt 5 CubeDock with Built-in NVMe SSD Enclosure, Silver [YMMV] $287.99](https://coda-uma.github.io/tech-deals-daily/deal/1a1fe20ecea9ba28/): $287.99
 - [Amazon - DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure (Black) - $29.24](https://coda-uma.github.io/tech-deals-daily/deal/e675d1bbac07b4fb/): $29.24
+- [GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard $64.30 + Free S&H](https://coda-uma.github.io/tech-deals-daily/deal/8c0f06d1055aebb5/): $64.30
 - [Cooler Master Hyper Spectrum V3 CPU Cooler - 120mm Fan $18.65 AMD & Intel CPU Socket AM5, AM4 / LGA 1700, 1200, 1151, 1150 Amazon f/s with Prime](https://coda-uma.github.io/tech-deals-daily/deal/d89201e8447cd170/): $18.65
 - [$99 | MSI A850GLS MLG Edition, Fully Modular Compact Gaming 850W Power Supply, 80+ Gold, ATX 3.1 & PCIe 5.1 at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/2e9e396dcfae92c8/): $99
-- [GIGABYTE B550M K AMD B550 AM4 Micro-ATX Motherboard $64.30 + Free S&H](https://coda-uma.github.io/tech-deals-daily/deal/8c0f06d1055aebb5/): $64.30
-- [FSP Fortron Dagger Pro 80+ Gold SFX/ATX 650W Power Supply $78.16 - Woot](https://coda-uma.github.io/tech-deals-daily/deal/e44965026e6c8ed7/): $78.16
+- [Intel Core Ultra 7 Processor 270K Plus](https://coda-uma.github.io/tech-deals-daily/deal/cf0136f7e5fdba4c/)
 - [APC BE550G Uninterruptible Power Supply $69.99](https://coda-uma.github.io/tech-deals-daily/deal/ece2541a20417490/): $69.99
 - [Samsung 49" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor $745.99](https://coda-uma.github.io/tech-deals-daily/deal/e416776464ec476d/): $745.99
+- [27" Acer Predator X27U 1440p QD-OLED 240Hz Gaming Monitor $299.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/9ba43f93abb32bca/): $299.99
+- [Samsung 34” ViewFinity (S65TC) Ultra-WQHD 1000R Curved Computer Monitor $407.12](https://coda-uma.github.io/tech-deals-daily/deal/0194debd3c4702cb/): $407.12
+- [49" Deco Gear 5120x1440 120Hz 1ms 32:9 Curved Ultrawide VA Monitor $400 + Free S&H](https://coda-uma.github.io/tech-deals-daily/deal/7b86c9f0d266d0eb/): $400
 - [LG 32" UltraFine 4K UHD IPS 60Hz Computer Monitor $279.99 free Shipping Costco.com](https://coda-uma.github.io/tech-deals-daily/deal/9aecfa0455586416/): $279.99 — $20 off — est. save $20.00
-- [[AC] $42.62: 15.6" Acer PM161Q 1080p IPS Portable Monitor (Certified Refurbished)](https://coda-uma.github.io/tech-deals-daily/deal/2b2e840729ab67a9/): $42.62
-- [[AC] $256.48: 27" Acer Predator X27U W3 QHD 240Hz OLED Monitor (Certified Refurbished)](https://coda-uma.github.io/tech-deals-daily/deal/87db36ae0bd905a0/): $256.48
-- [Refurb -Acer Nitro XZ0 31.5H 31.5" 2560x1440 180Hz 250Nit 1ms QHD Monitor $109.25](https://coda-uma.github.io/tech-deals-daily/deal/94fe232ba31c51ee/): $109.25
-- [[NEW] $189.99 | Samsung 32" Odyssey G5 (G55H) QHD 180Hz Curved Gaming Monitor at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/e7a692fe2a7365ca/): $189.99
-- [$854.99* | 49" Samsung Odyssey G93SC DQHD QD-OLED 240Hz Ultrawide Curved Monitor at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/4698b9665c4b4db5/): $854.99
-- [LG 32G650B-B 32-inch Ultragear QHD IPS 300Hz 1ms USB Type-C Gaming Monitor | (2560 x 1440), DisplayHDR 400 $299.99](https://coda-uma.github.io/tech-deals-daily/deal/294c2e2010b9f877/): $299.99
 - [$86.90: GIGABYTE G25F2A 24.5" FHD IPS Gaming Monitor, 240Hz, 1ms GTG, FreeSync Premium, Height & Tilt Adjustable at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/c7357c9955627cd0/): $86.90
 - [27" HKC 1440p QHD 320Hz Fast IPS Gaming Monitor (G27H4P) $184.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/35d86081ed9966bd/): $184.99
 - [27" AOC 1440p QHD 300Hz Mini-LED VA Gaming Monitor (Q27G4SMN) $249.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/d9e15d31231fc315/): $249.99
