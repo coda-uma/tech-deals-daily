@@ -219,9 +219,10 @@
   }
  },
  "apple macbook pro 2026 14 m6 16gb ram": {
-  "title": "Apple MacBook Pro (2026): 14\", M6, 16GB RAM, 1TB SSD, w/ 96W Power Adapter $1719",
+  "title": "Apple MacBook Pro (2026): 14\", M6, 16GB RAM, 1TB SSD (1-year AppleCare+ Included) $1799.99",
   "prices": {
-   "1719.00": "2026-12-19"
+   "1719.00": "2026-12-19",
+   "1799.99": "2027-01-01"
   }
  },
  "apple macbook pro 2026 14 2 m6 32gb": {
@@ -1112,9 +1113,9 @@
   }
  },
  "hp omnidesk slim desktop amd ryzen 7 7445hs": {
-  "title": "$499.99 HP OmniDesk Slim Desktop AMD Ryzen 7 7445HS 8GB DDR5 512GB SSD - Meteor Silver",
+  "title": "$499.99 HP OmniDesk Slim Desktop AMD Ryzen 7 7445HS - 8GB RAM 512GB SSD - Meteor Silver",
   "prices": {
-   "499.99": "2026-12-23"
+   "499.99": "2027-01-01"
   }
  },
  "cert refurb msi aegis rs2 ai desktop pc": {
@@ -1137,9 +1138,9 @@
   }
  },
  "hp omnidesk desktop intel core ultra 5 225": {
-  "title": "$549.99 HP OmniDesk Desktop Intel Core Ultra 5 225 8GB DDR5 512GB SSD - Dark Wood",
+  "title": "$549.99 HP OmniDesk Desktop Intel Core Ultra 5 225 8GB DDR5 RAM 512GB SSD - Dark Wood",
   "prices": {
-   "549.99": "2026-12-21"
+   "549.99": "2027-01-01"
   }
  },
  "cyberpowerpc gaming desktop amd ryzen 7 8700f amd": {
@@ -1980,9 +1981,10 @@
   }
  },
  "apple macbook neo 13 a18 pro 8gb ram": {
-  "title": "Apple MacBook Neo: 13\", A18 Pro, 8GB RAM, 256GB SSD $629.99",
+  "title": "Apple MacBook Neo: 13\", A18 Pro, 8GB RAM, 256GB SSD $629",
   "prices": {
-   "629.99": "2026-12-27"
+   "629.99": "2026-12-27",
+   "629.00": "2027-01-01"
   }
  },
  "lenovo loq 15 3 fhd ips 165hz ryzen": {
@@ -2192,9 +2194,10 @@
   }
  },
  "hp omnibook x flip 2 1 14 2k": {
-  "title": "$1099.99 HP OmniBook X Flip 2-in-1 14\" 2K OLED Touchscreen Laptop AMD Ryzen AI 7 445 24GB RAM 1TB SS",
+  "title": "HP - OmniBook X Flip 2-in-1 - 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 7 445 (2026) - 24GB, 1TB",
   "prices": {
-   "1099.99": "2026-12-27"
+   "1099.99": "2026-12-27",
+   "1100.00": "2027-01-01"
   }
  },
  "staples hp omnidesk desktop computer intel core i5": {
@@ -2348,9 +2351,10 @@
   }
  },
  "open box apple macbook air 13 m5 16gb": {
-  "title": "Open Box: Apple Macbook Air: 13\", M5, 16GB RAM, 1TB SSD, Midnight $1079.1",
+  "title": "Open Box: Apple MacBook Air: 13\", M5, 16GB RAM, 1TB SSD, Midnight $1099",
   "prices": {
-   "1079.10": "2026-12-31"
+   "1079.10": "2026-12-31",
+   "1099.00": "2027-01-01"
   }
  },
  "open box macbook neo a18 pro 13 2408x1506": {
@@ -3039,10 +3043,6 @@
    "999.99": "2027-01-01"
   }
  },
- "hp omen 15 3 ultra 9 275hx 32gb": {
-  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
-  "prices": {}
- },
  "cert refurb msi codex r2 ai gaming desktop": {
   "title": "(Cert. Refurb) MSI Codex R2 AI Gaming Desktop PC: Intel Ultra 7 265, RTX 5070, 32GB DDR5, 1TB SSD, W",
   "prices": {
@@ -3073,10 +3073,6 @@
    "999.99": "2027-01-01"
   }
  },
- "lenovo ideapad slim 3 15 touch laptop amd": {
-  "title": "Lenovo IdeaPad Slim 3 15\" Touch Laptop, AMD Ryzen 5, 8GB RAM, 512GB SSD, Luna Grey, 3 Month Microsof",
-  "prices": {}
- },
  "asus z790 max gaming wifi7 intel z790 lga": {
   "title": "$149.99 | ASUS Z790 MAX Gaming WIFI7 Intel Z790 (LGA 1700) ATX Motherboard at Amazon",
   "prices": {
@@ -3106,5 +3102,97 @@
   "prices": {
    "179.00": "2027-01-01"
   }
+ },
+ "costco 13 macbook air laptop apple m5 chip": {
+  "title": "Costco: 13\" MacBook Air Laptop: Apple M5 Chip, 16GB RAM, 512GB SSD $1000 & More + Free S&H",
+  "prices": {
+   "1000.00": "2027-01-01"
+  }
+ },
+ "philips norelco all one 7000 22 1 trimmer": {
+  "title": "Philips Norelco All-in-One 7000 22-in-1 Trimmer $54 + Free S&H",
+  "prices": {
+   "54.00": "2027-01-01"
+  }
+ },
+ "lenovo v17 17 3 fhd ips intel core": {
+  "title": "Lenovo V17: 17.3\" FHD IPS, Intel Core 3 304, 8GB DDR5, 512GB SSD $449.99",
+  "prices": {
+   "449.99": "2027-01-01"
+  }
+ },
+ "ibuypower element se gaming pc desktop amd ryzen": {
+  "title": "iBUYPOWER Element SE Gaming PC Desktop, AMD Ryzen 7 9700F, NVIDIA GeForce RTX 5060Ti 8GB, 16GB DDR5 ",
+  "prices": {
+   "1299.00": "2027-01-01"
+  }
+ },
+ "costco members 512gb sandisk gameplay microsd express card": {
+  "title": "Costco Members: 512GB SanDisk GamePLAY microSD Express Card $69.99",
+  "prices": {
+   "69.99": "2027-01-01"
+  }
+ },
+ "cyberpowerpc gamer xtreme gaming desktop intel ultra 5": {
+  "title": "CyberPowerPC Gamer Xtreme Gaming Desktop: Intel Ultra 5 250KF Plus, RTX 5060 Ti (8GB), 16GB DDR5, 1T",
+  "prices": {
+   "1199.00": "2027-01-01"
+  }
+ },
+ "apple macbook pro 2026 14 m6 32gb ram": {
+  "title": "Apple MacBook Pro (2026): 14\", M6, 32GB RAM, 1TB SSD (1-year AppleCare+ Included) $2199.99",
+  "prices": {
+   "2199.99": "2027-01-01"
+  }
+ },
+ "asus vivobook s16 16 fhd ips snapdragon x1": {
+  "title": "ASUS VivoBook S16: 16\" FHD+ IPS, Snapdragon X1 26 101, 8GB LPDDR5, 256GB SSD $399.99",
+  "prices": {
+   "399.99": "2027-01-01"
+  }
+ },
+ "apple mac studio m3 ultra 28 core cpu": {
+  "title": "Apple Mac Studio (M3 Ultra, 28-Core CPU, 96GB RAM, 1TB SSD) $4499 + Free Shipping",
+  "prices": {
+   "4499.00": "2027-01-01"
+  }
+ },
+ "hp omnistudio x 27 qhd 2560x1440 all one": {
+  "title": "$1399.99 HP OmniStudio X 27\" QHD (2560x1440) All-in-One Intel Core Ultra 7 356H 16GB RAM 1TB SSD - C",
+  "prices": {
+   "1399.99": "2027-01-01"
+  }
+ },
+ "hp omnistudio x all one desktop next gen": {
+  "title": "$949.99 HP OmniStudio X All-in-One Desktop Next Gen AI 27 27\" PC Intel Core Ultra 5 226V 16GB RAM 51",
+  "prices": {
+   "949.99": "2027-01-01"
+  }
+ },
+ "mac mini apple m6 chip 16gb ram 256gb": {
+  "title": "Mac Mini Apple M6 chip, 16GB RAM, 256GB SSD $699.00",
+  "prices": {
+   "699.00": "2027-01-01"
+  }
+ },
+ "apple mac mini desktop 2026 m6 chip 24gb": {
+  "title": "$1099.99* | Apple Mac mini Desktop (2026): M6 Chip, 24GB RAM, 512GB SSD at Amazon",
+  "prices": {
+   "1099.99": "2027-01-01"
+  }
+ },
+ "nimo laptop 16 qhd 165hz ips ryzen ai": {
+  "title": "NIMO Laptop: 16\" QHD+ 165Hz IPS, Ryzen AI Max+ 395, 128GB LPDDR5x, 4TB SSD, Win 11 Pro $4499.99",
+  "prices": {
+   "4499.99": "2027-01-01"
+  }
+ },
+ "lenovo ideapad slim 3 15 touch laptop amd": {
+  "title": "Lenovo IdeaPad Slim 3 15\" Touch Laptop, AMD Ryzen 5, 8GB RAM, 512GB SSD, Luna Grey, 3 Month Microsof",
+  "prices": {}
+ },
+ "samsung 27 odyssey g5 g50f qhd fast ips": {
+  "title": "Samsung - 27\" Odyssey G5 (G50F) QHD Fast IPS 180Hz 1ms G-Sync & FreeSync Compatible Gaming Monitor (",
+  "prices": {}
  }
 }

@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2027-01-01T07:35:08-05:00
-Live deals: 27 · Estimated savings vs avg: $20 across 1 deal(s)
+Last data refresh: 2027-01-01T13:24:15-05:00
+Live deals: 29 · Estimated savings vs avg: $20 across 1 deal(s)
 
 ## Machine-readable data
 
@@ -22,6 +22,7 @@ Live deals: 27 · Estimated savings vs avg: $20 across 1 deal(s)
 
 - [GIGABYTE Eagle GeForce RTX 5060 OC 8GB $466](https://coda-uma.github.io/tech-deals-daily/deal/011b60488e73f30b/): $466
 - [Prime Members: ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer $16.23 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/ca1c5c2710e248b4/): $16.23
+- [Costco Members: 512GB SanDisk GamePLAY microSD Express Card $69.99](https://coda-uma.github.io/tech-deals-daily/deal/9dcb385cecc6b310/): $69.99
 - [Amazon - DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure (Black) - $29.24](https://coda-uma.github.io/tech-deals-daily/deal/e675d1bbac07b4fb/): $29.24
 - [Sandisk Optimus GX PRO 850X 4TB NVMe SSD, PCIe 4.0, M.2 2280 | Up to 7,300MB/s Read Speeds, Up to 6,600MB/s Write Speeds, Internal Solid State Drive - SDSP81400TAN $699.99](https://coda-uma.github.io/tech-deals-daily/deal/acbb413682866d02/): $699.99
 - [Intel Core Ultra 5 225F Desktop Processor $81.99](https://coda-uma.github.io/tech-deals-daily/deal/2f0e7e51eeb56c6c/): $81.99
@@ -40,6 +41,7 @@ Live deals: 27 · Estimated savings vs avg: $20 across 1 deal(s)
 - [$79.99 Samsung 24" G3 (G31H) IPS FHD 144Hz 1ms AMD FreeSync Monitor - Black](https://coda-uma.github.io/tech-deals-daily/deal/901f19904a1b2563/): $79.99
 - [$119.99 Samsung - 27" S39GD Series Curved FHD 100Hz Monitor with Built-in Speakers - Black](https://coda-uma.github.io/tech-deals-daily/deal/f70c21ea6d30fdea/): $119.99
 - [$99.99 Samsung Odyssey G30D 24" LED FHD AMD FreeSync Premium 180Hz 1ms Gaming Monitor (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/f6248f090f767d7d/): $99.99
+- [Samsung - 27" Odyssey G5 (G50F) QHD Fast IPS 180Hz 1ms G-Sync & FreeSync Compatible Gaming Monitor (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/7541d857a33213a8/)
 - [Samsung 49" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor $745.99](https://coda-uma.github.io/tech-deals-daily/deal/e416776464ec476d/): $745.99
 - [27" Acer Predator X27U 1440p QD-OLED 240Hz Gaming Monitor $299.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/9ba43f93abb32bca/): $299.99
 - [Samsung 34” ViewFinity (S65TC) Ultra-WQHD 1000R Curved Computer Monitor $407.12](https://coda-uma.github.io/tech-deals-daily/deal/0194debd3c4702cb/): $407.12
