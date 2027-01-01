@@ -2942,10 +2942,6 @@
    "1049.00": "2026-12-31"
   }
  },
- "hp omen 15 3 ultra 9 275hx 32gb": {
-  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
-  "prices": {}
- },
  "asus rog strix x870 a gaming wifi amd": {
   "title": "ASUS ROG Strix X870-A Gaming WiFi AMD AM5 ATX Motherboard $209.99",
   "prices": {
@@ -2958,10 +2954,6 @@
    "250.00": "2026-12-31"
   }
  },
- "nimo 15 6 fhd laptop expandable to 4tb": {
-  "title": "NIMO 15.6'' FHD Laptop, Expandable to 4TB, AMD Ryzen 5(4-Core up to 3.7GHz), Win 11 Computer Backlit",
-  "prices": {}
- },
  "asrock b850m pro rs wifi am5 micro atx": {
   "title": "ASRock B850M Pro RS WiFi AM5 Micro ATX Motherboard (White) $124.99 + Free Shipping",
   "prices": {
@@ -2972,6 +2964,52 @@
   "title": "32\" MSI MPG 322UR QD-OLED X24 3840x2160 UHD 240Hz OLED Gaming Monitor $891.99 + Free Shipping",
   "prices": {
    "891.99": "2026-12-31"
+  }
+ },
+ "27l north face vault laptop backpack anthracite grey": {
+  "title": "27L The North Face Vault Laptop Backpack (Anthracite Grey) $39.20 + Free S&H",
+  "prices": {
+   "39.20": "2026-12-31"
+  }
+ },
+ "hp omnidesk slim desktop intel processor 300 8gb": {
+  "title": "HP - OmniDesk Slim Desktop - Intel Processor 300 - 8GB DDR5, 256GB SSD $400",
+  "prices": {
+   "400.00": "2026-12-31"
+  }
+ },
+ "hp omnidesk desktop amd ryzen 5 8500g 8gb": {
+  "title": "HP - OmniDesk Desktop - AMD Ryzen 5 8500G - 8GB DDR5, 512GB SSD $500",
+  "prices": {
+   "500.00": "2026-12-31"
+  }
+ },
+ "intel core ultra 5 225f 10 core 6p": {
+  "title": "Intel Core Ultra 5 225F 10-Core (6P+4E) up to 4.9GHz LGA 1851 Desktop Processor $81.99",
+  "prices": {
+   "81.99": "2026-12-31"
+  }
+ },
+ "hp omen 15 3 ultra 9 275hx 32gb": {
+  "title": "HP OMEN 15.3\" Ultra 9 275HX 32GB 1TB RTX 5070 Laptop",
+  "prices": {}
+ },
+ "27 samsung viewfinity s80hf 5120x2880 5k ips monitor": {
+  "title": "27\" Samsung ViewFinity S80HF 5120x2880 5K IPS Monitor w/ 90W USB-C & KVM $499.99 + Free Shipping w/ ",
+  "prices": {
+   "6.00": "2026-12-31"
+  }
+ },
+ "sudokoo sk700 single tower am5 cpu air cooler": {
+  "title": "[Prime] Sudokoo SK700 Single Tower AM5 CPU Air Cooler w/ 120mm PWM Fan $30 + Free Shipping",
+  "prices": {
+   "30.00": "2026-12-31"
+  }
+ },
+ "1000w gamdias helios p2 1000g fully modular 80": {
+  "title": "1000W GAMDIAS HELIOS P2-1000G Fully Modular 80+ Gold Power Supply (Black) $69.99 + Free Shipping",
+  "prices": {
+   "69.99": "2026-12-31"
   }
  }
 }
