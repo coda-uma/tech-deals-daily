@@ -20,7 +20,7 @@
  "cert refurb msi crosshair 16 hx 16 qhd": {
   "title": "Cert. Refurb: MSI Crosshair 16 HX: 16\" QHD+ IPS 240Hz, i9-14900HX, RTX 5070, 16GB DDR5, 512GB SSD $1",
   "prices": {
-   "1299.99": "2026-12-19"
+   "1299.99": "2027-01-02"
   }
  },
  "cert refurb msi crosshair 16 max hx 16": {
@@ -32,8 +32,8 @@
  "cert refurb msi raider 16 max hx 2026": {
   "title": "Cert. Refurb: MSI Raider 16 Max HX (2026): 16\" QHD+ 240Hz OLED, Intel Ultra 9 290HX Plus, RTX 5070Ti",
   "prices": {
-   "1849.99": "2027-01-01",
-   "2899.99": "2027-01-01"
+   "1849.99": "2027-01-02",
+   "2899.99": "2027-01-02"
   }
  },
  "cyberpowerpc gamer supreme gaming pc intel ultra 9": {
@@ -222,7 +222,7 @@
   "title": "Apple MacBook Pro (2026): 14\", M6, 16GB RAM, 1TB SSD (1-year AppleCare+ Included) $1799.99",
   "prices": {
    "1719.00": "2026-12-19",
-   "1799.99": "2027-01-01"
+   "1799.99": "2027-01-02"
   }
  },
  "apple macbook pro 2026 14 2 m6 32gb": {
@@ -830,7 +830,7 @@
   "prices": {
    "1279.99": "2026-12-19",
    "1499.99": "2026-12-21",
-   "2099.99": "2027-01-01"
+   "2099.99": "2027-01-02"
   }
  },
  "msi mag 341cqp qd oled x28 34 2": {
@@ -1116,7 +1116,7 @@
  "hp omnidesk slim desktop amd ryzen 7 7445hs": {
   "title": "$499.99 HP OmniDesk Slim Desktop AMD Ryzen 7 7445HS - 8GB RAM 512GB SSD - Meteor Silver",
   "prices": {
-   "499.99": "2027-01-01"
+   "499.99": "2027-01-02"
   }
  },
  "cert refurb msi aegis rs2 ai desktop pc": {
@@ -1129,7 +1129,7 @@
   "title": "(Cert. Refurb) MSI Codex Z2 Gaming Desktop PC: R5-8400F, RTX 5050, 16GB DDR5, 1TB SSD $799.99",
   "prices": {
    "1699.99": "2026-12-23",
-   "799.99": "2027-01-01"
+   "799.99": "2027-01-02"
   }
  },
  "acer 15 6 laptop core i7 13th gen": {
@@ -1141,7 +1141,7 @@
  "hp omnidesk desktop intel core ultra 5 225": {
   "title": "$549.99 HP OmniDesk Desktop Intel Core Ultra 5 225 8GB DDR5 RAM 512GB SSD - Dark Wood",
   "prices": {
-   "549.99": "2027-01-01"
+   "549.99": "2027-01-02"
   }
  },
  "cyberpowerpc gaming desktop amd ryzen 7 8700f amd": {
@@ -1505,7 +1505,7 @@
   "title": "Apple 2026 MacBook Air 15-inch Laptop w/ M5 chip, 16GB RAM, 512GB SSD, 15.3\" Display $1200 $1199.99",
   "prices": {
    "1699.00": "2026-12-24",
-   "1199.99": "2027-01-01"
+   "1199.99": "2027-01-02"
   }
  },
  "apple macbook air 15 inch laptop m5 chip": {
@@ -1542,7 +1542,7 @@
   "title": "$899.99: Apple 2026 Mac mini Desktop Computer M6 chip | 12‑core CPU and 12‑core GPU, 16GB, 512GB SSD",
   "prices": {
    "779.00": "2026-12-24",
-   "899.99": "2027-01-01"
+   "899.99": "2027-01-02"
   }
  },
  "acer aspire lite 14 wuxga laptop snapdragon x": {
@@ -1634,7 +1634,7 @@
   "title": "$379.99 Acer Aspire Go 15 Laptop 15.6\" Full HD IPS Display 2k AMD Ryzen 5 40 8GB RAM 512GB SSD - Pur",
   "prices": {
    "369.99": "2026-12-23",
-   "379.99": "2027-01-01"
+   "379.99": "2027-01-02"
   }
  },
  "refurbished cyber power st625u r 625va 360w desktop": {
@@ -1688,7 +1688,7 @@
  "fs walmart lg 27 inch ips gaming monitor": {
   "title": "$89 FS WALMART LG 27 inch IPS Gaming Monitor FHD 155Hz 1ms G-Sync FreeSync, 27G41WB",
   "prices": {
-   "89.00": "2027-01-01"
+   "89.00": "2027-01-02"
   }
  },
  "sceptre 27 inch gaming monitor 100hz 1ms displayport": {
@@ -1768,14 +1768,14 @@
   "title": "MSI - Codex R2 Gaming Desktop - Intel i5-14400F 2024 - 16GB Memory - NVIDIA GeForce RTX 5060 - 1TB S",
   "prices": {
    "1099.96": "2026-12-26",
-   "1249.00": "2027-01-01"
+   "1249.00": "2027-01-02"
   }
  },
  "hp omnibook 5 14 2k oled touchscreen laptop": {
   "title": "$499.99 HP Omnibook 5 14” 2K OLED Touchscreen Laptop Intel Core 5 Series 3 8GB RAM 512GB SSD Backlit",
   "prices": {
    "449.99": "2026-12-25",
-   "499.99": "2027-01-01"
+   "499.99": "2027-01-02"
   }
  },
  "lg gram 14 light laptop intel core ultra": {
@@ -1986,7 +1986,7 @@
   "title": "Apple MacBook Neo: 13\", A18 Pro, 8GB RAM, 256GB SSD $629",
   "prices": {
    "629.99": "2026-12-27",
-   "629.00": "2027-01-01"
+   "629.00": "2027-01-02"
   }
  },
  "lenovo loq 15 3 fhd ips 165hz ryzen": {
@@ -2199,7 +2199,7 @@
   "title": "HP - OmniBook X Flip 2-in-1 - 14\" 2K OLED Touchscreen Laptop - AMD Ryzen AI 7 445 (2026) - 24GB, 1TB",
   "prices": {
    "1099.99": "2026-12-27",
-   "1100.00": "2027-01-01"
+   "1100.00": "2027-01-02"
   }
  },
  "staples hp omnidesk desktop computer intel core i5": {
@@ -2356,7 +2356,7 @@
   "title": "Open Box: Apple MacBook Air: 13\", M5, 16GB RAM, 1TB SSD, Midnight $1099",
   "prices": {
    "1079.10": "2026-12-31",
-   "1099.00": "2027-01-01"
+   "1099.00": "2027-01-02"
   }
  },
  "open box macbook neo a18 pro 13 2408x1506": {
@@ -2783,7 +2783,7 @@
  "acer nitro 65 gaming desktop amd ryzen 9": {
   "title": "$2149.99 Acer Nitro 65 Gaming Desktop AMD Ryzen 9 9900X NVIDIA GeForce RTX 5070 12GB 32GB RAM 1TB SS",
   "prices": {
-   "2149.99": "2027-01-01"
+   "2149.99": "2027-01-02"
   }
  },
  "acer aspire 16 ai 16 intel core ultra": {
@@ -2801,7 +2801,7 @@
  "samsung 49 odyssey oled g9 g91sd dual qhd": {
   "title": "Samsung 49\" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor $745.99",
   "prices": {
-   "745.99": "2027-01-01"
+   "745.99": "2027-01-02"
   }
  },
  "wandering nature puffy quilted tote bag 15 6": {
@@ -2813,19 +2813,19 @@
  "micro center apple macbook pro m5 max 16": {
   "title": "Micro Center (In-Store) : Apple MacBook Pro M5 MAX 16-inch PROLED XDR Touch, 64GB RAM, 2TB SSD (Late",
   "prices": {
-   "4999.00": "2027-01-01"
+   "4999.00": "2027-01-02"
   }
  },
  "gigabyte eagle geforce rtx 5060 oc 8gb": {
   "title": "GIGABYTE Eagle GeForce RTX 5060 OC 8GB $466",
   "prices": {
-   "466.00": "2027-01-01"
+   "466.00": "2027-01-02"
   }
  },
  "acemagic rx16 intel core ultra x7 358h flagship": {
   "title": "ACEMAGIC RX16 Intel® Core™ Ultra X7 358H Flagship AI laptop 24GB LPDDR5 + 1TB SSD - $999",
   "prices": {
-   "999.00": "2027-01-01"
+   "999.00": "2027-01-02"
   }
  },
  "apple macbook pro 16 2 m5 max 128gb": {
@@ -2849,7 +2849,7 @@
  "msi a850gls mlg edition fully modular compact gaming": {
   "title": "$99 | MSI A850GLS MLG Edition, Fully Modular Compact Gaming 850W Power Supply, 80+ Gold, ATX 3.1 & P",
   "prices": {
-   "99.00": "2027-01-01"
+   "99.00": "2027-01-02"
   }
  },
  "32l hotor travel luggage backpack laptop compartment black": {
@@ -2861,19 +2861,19 @@
  "hzg m500 prebuilt gaming desktop pc amd ryzen": {
   "title": "HZG M500 Prebuilt Gaming Desktop PC, AMD Ryzen 5 5600 6-Core, Radeon RX 6600 8GB, 16GB DDR4, 1TB NVM",
   "prices": {
-   "864.00": "2027-01-01"
+   "864.00": "2027-01-02"
   }
  },
  "acer aspire lite 15 6 fhd ips laptop": {
   "title": "Acer Aspire Lite 15.6” FHD IPS Laptop, Ryzen 5 3500U, 8GB RAM, 512GB SSD – $399.99 + Free Shipping a",
   "prices": {
-   "399.99": "2027-01-01"
+   "399.99": "2027-01-02"
   }
  },
  "sandisk optimus gx pro 850x 4tb nvme ssd": {
   "title": "Sandisk Optimus GX PRO 850X 4TB NVMe SSD, PCIe 4.0, M.2 2280 | Up to 7,300MB/s Read Speeds, Up to 6,",
   "prices": {
-   "699.99": "2027-01-01"
+   "699.99": "2027-01-02"
   }
  },
  "hp omnistudio x 27 inch all one desktop": {
@@ -2885,43 +2885,43 @@
  "49 deco gear 5120x1440 120hz 1ms 32 9": {
   "title": "49\" Deco Gear 5120x1440 120Hz 1ms 32:9 Curved Ultrawide VA Monitor $400 + Free S&H",
   "prices": {
-   "400.00": "2027-01-01"
+   "400.00": "2027-01-02"
   }
  },
  "samsung 34 viewfinity s65tc ultra wqhd 1000r curved": {
   "title": "Samsung 34” ViewFinity (S65TC) Ultra-WQHD 1000R Curved Computer Monitor $407.12",
   "prices": {
-   "407.12": "2027-01-01"
+   "407.12": "2027-01-02"
   }
  },
  "27 acer predator x27u 1440p qd oled 240hz": {
   "title": "27\" Acer Predator X27U 1440p QD-OLED 240Hz Gaming Monitor $299.99 + Free Shipping",
   "prices": {
-   "299.99": "2027-01-01"
+   "299.99": "2027-01-02"
   }
  },
  "msi codex z2 gaming desktop pc r7 8700f": {
   "title": "MSI Codex Z2 Gaming Desktop PC: R7 8700F, RTX 5060, 16GB DDR5, 1TB SSD $1199",
   "prices": {
-   "1199.00": "2027-01-01"
+   "1199.00": "2027-01-02"
   }
  },
  "rog nuc 2025 gaming mini pc intel ultra": {
   "title": "ROG NUC (2025) Gaming Mini PC Intel Ultra 9 (Series 2) ARL-HX CPU, NVIDIA RTX 5070 MobileGPU, 32GB D",
   "prices": {
-   "2753.60": "2027-01-01"
+   "2753.60": "2027-01-02"
   }
  },
  "fs walmart onn 27 fhd 1920 x 1080p": {
   "title": "$115 FS WALMART onn 27\" FHD (1920 x 1080p) 240Hz 1ms AMD FreeSync Gaming Monitor with Speakers and C",
   "prices": {
-   "115.00": "2027-01-01"
+   "115.00": "2027-01-02"
   }
  },
  "montech century ii 850w atx power supply 80": {
   "title": "MONTECH CENTURY II - 850W ATX Power Supply - 80 Plus Gold & Cybenetics Platinum - Fully Modular - AT",
   "prices": {
-   "80.00": "2027-01-01"
+   "80.00": "2027-01-02"
   }
  },
  "origimagic c3 mini pc core 5005u 8 512gb": {
@@ -2945,37 +2945,37 @@
  "apple macbook pro 16 laptop proled xdr touch": {
   "title": "Apple MacBook Pro 16\" Laptop with PROLED XDR Touch Display (M5 Pro 18-Core CPU / 48GB / 1TB) $3499.9",
   "prices": {
-   "3499.99": "2027-01-01"
+   "3499.99": "2027-01-02"
   }
  },
  "asus tuf gaming a16 16 2 5k 16": {
   "title": "ASUS TUF Gaming A16 16” 2.5K 16:10 Laptop, AMD Ryzen 7 260 Processor, NVIDIA GeForce RTX 5050 Laptop",
   "prices": {
-   "1049.00": "2027-01-01"
+   "1049.00": "2027-01-02"
   }
  },
  "asus rog strix x870 a gaming wifi amd": {
   "title": "ASUS ROG Strix X870-A Gaming WiFi AMD AM5 ATX Motherboard $209.99",
   "prices": {
-   "209.99": "2027-01-01"
+   "209.99": "2027-01-02"
   }
  },
  "intel core ultra 7 processor 270k": {
   "title": "$300 -> $250 Intel Core Ultra 7 Processor 270K Plus",
   "prices": {
-   "250.00": "2027-01-01"
+   "250.00": "2027-01-02"
   }
  },
  "asrock b850m pro rs wifi am5 micro atx": {
   "title": "ASRock B850M Pro RS WiFi AM5 Micro ATX Motherboard (White) $124.99 + Free Shipping",
   "prices": {
-   "124.99": "2027-01-01"
+   "124.99": "2027-01-02"
   }
  },
  "32 msi mpg 322ur qd oled x24 3840x2160": {
   "title": "32\" MSI MPG 322UR QD-OLED X24 3840x2160 UHD 240Hz OLED Gaming Monitor $891.99 + Free Shipping",
   "prices": {
-   "891.99": "2027-01-01"
+   "891.99": "2027-01-02"
   }
  },
  "27l north face vault laptop backpack anthracite grey": {
@@ -2987,80 +2987,81 @@
  "hp omnidesk slim desktop intel processor 300 8gb": {
   "title": "HP - OmniDesk Slim Desktop - Intel Processor 300 - 8GB DDR5, 256GB SSD $400",
   "prices": {
-   "400.00": "2027-01-01"
+   "400.00": "2027-01-02"
   }
  },
  "hp omnidesk desktop amd ryzen 5 8500g 8gb": {
   "title": "HP - OmniDesk Desktop - AMD Ryzen 5 8500G - 8GB DDR5, 512GB SSD $500",
   "prices": {
-   "500.00": "2027-01-01"
+   "500.00": "2027-01-02"
   }
  },
  "intel core ultra 5 225f 10 core 6p": {
   "title": "Intel Core Ultra 5 225F 10-Core (6P+4E) up to 4.9GHz LGA 1851 Desktop Processor $81.99",
   "prices": {
-   "81.99": "2027-01-01"
+   "81.99": "2027-01-02"
   }
  },
  "27 samsung viewfinity s80hf 5120x2880 5k ips monitor": {
   "title": "27\" Samsung ViewFinity S80HF 5120x2880 5K IPS Monitor w/ 90W USB-C & KVM $499.99 + Free Shipping w/ ",
   "prices": {
-   "6.00": "2027-01-01"
+   "6.00": "2027-01-02"
   }
  },
  "sudokoo sk700 single tower am5 cpu air cooler": {
   "title": "[Prime] Sudokoo SK700 Single Tower AM5 CPU Air Cooler w/ 120mm PWM Fan $30 + Free Shipping",
   "prices": {
-   "30.00": "2027-01-01"
+   "30.00": "2027-01-02"
   }
  },
  "1000w gamdias helios p2 1000g fully modular 80": {
   "title": "1000W GAMDIAS HELIOS P2-1000G Fully Modular 80+ Gold Power Supply (Black) $69.99 + Free Shipping",
   "prices": {
-   "69.99": "2027-01-01"
+   "69.99": "2027-01-02"
   }
  },
  "cert refurb msi cyborg 15 15 6 fhd": {
   "title": "(Cert. Refurb) MSI Cyborg 15: 15.6\" FHD IPS 144Hz, i5-13420H, RTX 5050, 16GB DDR5, 512GB SSD $699.99",
   "prices": {
-   "869.99": "2027-01-01",
-   "699.99": "2027-01-01"
+   "869.99": "2027-01-02",
+   "699.99": "2027-01-02"
   }
  },
  "cert refurb msi aegis rs2 ai gaming desktop": {
   "title": "(Cert. Refurb) MSI Aegis RS2 AI Gaming Desktop: Intel Ultra 7 270K, RTX 5070, 16GB DDR5, 1TB SSD $15",
   "prices": {
-   "1599.99": "2027-01-01"
+   "1599.99": "2027-01-02"
   }
  },
  "intel core ultra 5 225f desktop processor": {
-  "title": "Intel Core Ultra 5 225F Desktop Processor $81.99",
+  "title": "Intel Core Ultra 5 225F Desktop Processor $80 + Free S&H",
   "prices": {
-   "81.99": "2027-01-01"
+   "81.99": "2027-01-01",
+   "80.00": "2027-01-02"
   }
  },
  "apple 2026 macbook air 13 inch laptop m5": {
   "title": "Apple 2026 MacBook Air 13-inch Laptop w/ M5 chip, 16GB RAM, 512GB SSD, 13.6\" Display $1000 $999.99",
   "prices": {
-   "999.99": "2027-01-01"
+   "999.99": "2027-01-02"
   }
  },
  "cert refurb msi codex r2 ai gaming desktop": {
   "title": "(Cert. Refurb) MSI Codex R2 AI Gaming Desktop PC: Intel Ultra 7 265, RTX 5070, 32GB DDR5, 1TB SSD, W",
   "prices": {
-   "1899.99": "2027-01-01"
+   "1899.99": "2027-01-02"
   }
  },
  "apple mac studio desktop computer apple m3 ultra": {
   "title": "Apple Mac Studio Desktop Computer: Apple M3 Ultra, 96GB RAM, 1TB SSD $4599",
   "prices": {
-   "4599.00": "2027-01-01"
+   "4599.00": "2027-01-02"
   }
  },
  "members orico magnetic m 2 nvme ssd enclosure": {
   "title": "Prime Members: ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer $16.",
   "prices": {
-   "16.23": "2027-01-01"
+   "16.23": "2027-01-02"
   }
  },
  "costco members macbook air laptop 15 inch apple": {
@@ -3078,31 +3079,31 @@
  "asus z790 max gaming wifi7 intel z790 lga": {
   "title": "$149.99 | ASUS Z790 MAX Gaming WIFI7 Intel Z790 (LGA 1700) ATX Motherboard at Amazon",
   "prices": {
-   "149.99": "2027-01-01"
+   "149.99": "2027-01-02"
   }
  },
  "samsung odyssey g30d 24 led fhd amd freesync": {
   "title": "$99.99 Samsung Odyssey G30D 24\" LED FHD AMD FreeSync Premium 180Hz 1ms Gaming Monitor (DisplayPort, ",
   "prices": {
-   "99.99": "2027-01-01"
+   "99.99": "2027-01-02"
   }
  },
  "samsung 27 s39gd series curved fhd 100hz monitor": {
   "title": "$119.99 Samsung - 27\" S39GD Series Curved FHD 100Hz Monitor with Built-in Speakers - Black",
   "prices": {
-   "119.99": "2027-01-01"
+   "119.99": "2027-01-02"
   }
  },
  "samsung 24 g3 g31h ips fhd 144hz 1ms": {
   "title": "$79.99 Samsung 24\" G3 (G31H) IPS FHD 144Hz 1ms AMD FreeSync Monitor - Black",
   "prices": {
-   "79.99": "2027-01-01"
+   "79.99": "2027-01-02"
   }
  },
  "lg ultragear 32g600a b 32 qhd 180hz curved": {
   "title": "LG UltraGear 32G600A-B 32\" QHD 180Hz Curved Gaming Monitor $179.00",
   "prices": {
-   "179.00": "2027-01-01"
+   "179.00": "2027-01-02"
   }
  },
  "costco 13 macbook air laptop apple m5 chip": {
@@ -3120,55 +3121,55 @@
  "lenovo v17 17 3 fhd ips intel core": {
   "title": "Lenovo V17: 17.3\" FHD IPS, Intel Core 3 304, 8GB DDR5, 512GB SSD $449.99",
   "prices": {
-   "449.99": "2027-01-01"
+   "449.99": "2027-01-02"
   }
  },
  "ibuypower element se gaming pc desktop amd ryzen": {
   "title": "iBUYPOWER Element SE Gaming PC Desktop, AMD Ryzen 7 9700F, NVIDIA GeForce RTX 5060Ti 8GB, 16GB DDR5 ",
   "prices": {
-   "1299.00": "2027-01-01"
+   "1299.00": "2027-01-02"
   }
  },
  "costco members 512gb sandisk gameplay microsd express card": {
   "title": "Costco Members: 512GB SanDisk GamePLAY microSD Express Card $69.99",
   "prices": {
-   "69.99": "2027-01-01"
+   "69.99": "2027-01-02"
   }
  },
  "cyberpowerpc gamer xtreme gaming desktop intel ultra 5": {
   "title": "CyberPowerPC Gamer Xtreme Gaming Desktop: Intel Ultra 5 250KF Plus, RTX 5060 Ti (8GB), 16GB DDR5, 1T",
   "prices": {
-   "1199.00": "2027-01-01"
+   "1199.00": "2027-01-02"
   }
  },
  "apple macbook pro 2026 14 m6 32gb ram": {
   "title": "Apple MacBook Pro (2026): 14\", M6, 32GB RAM, 1TB SSD (1-year AppleCare+ Included) $2199.99",
   "prices": {
-   "2199.99": "2027-01-01"
+   "2199.99": "2027-01-02"
   }
  },
  "asus vivobook s16 16 fhd ips snapdragon x1": {
   "title": "ASUS VivoBook S16: 16\" FHD+ IPS, Snapdragon X1 26 101, 8GB LPDDR5, 256GB SSD $399.99",
   "prices": {
-   "399.99": "2027-01-01"
+   "399.99": "2027-01-02"
   }
  },
  "apple mac studio m3 ultra 28 core cpu": {
   "title": "Apple Mac Studio (M3 Ultra, 28-Core CPU, 96GB RAM, 1TB SSD) $4499 + Free Shipping",
   "prices": {
-   "4499.00": "2027-01-01"
+   "4499.00": "2027-01-02"
   }
  },
  "hp omnistudio x 27 qhd 2560x1440 all one": {
   "title": "$1399.99 HP OmniStudio X 27\" QHD (2560x1440) All-in-One Intel Core Ultra 7 356H 16GB RAM 1TB SSD - C",
   "prices": {
-   "1399.99": "2027-01-01"
+   "1399.99": "2027-01-02"
   }
  },
  "hp omnistudio x all one desktop next gen": {
   "title": "$949.99 HP OmniStudio X All-in-One Desktop Next Gen AI 27 27\" PC Intel Core Ultra 5 226V 16GB RAM 51",
   "prices": {
-   "949.99": "2027-01-01"
+   "949.99": "2027-01-02"
   }
  },
  "mac mini apple m6 chip 16gb ram 256gb": {
@@ -3186,37 +3187,37 @@
  "nimo laptop 16 qhd 165hz ips ryzen ai": {
   "title": "NIMO Laptop: 16\" QHD+ 165Hz IPS, Ryzen AI Max+ 395, 128GB LPDDR5x, 4TB SSD, Win 11 Pro $4499.99",
   "prices": {
-   "4499.99": "2027-01-01"
+   "4499.99": "2027-01-02"
   }
  },
  "amd ryzen 5 7600x 6 core 12 thread": {
   "title": "AMD - Ryzen 5 7600X 6-core - 12-Thread 4.7GHz (5.3 GHz Max Boost) Socket AM5 Desktop Processor - Sil",
   "prices": {
-   "229.00": "2027-01-01"
+   "229.00": "2027-01-02"
   }
  },
  "msi codex r2 ultra 7 32 gb ddr5": {
   "title": "MSI Codex R2 Ultra 7, 32 GB DDR5, 2TB M.2 NVMe, RTX 5060Ti - Refurb $1499.99",
   "prices": {
-   "1499.99": "2027-01-01"
+   "1499.99": "2027-01-02"
   }
  },
  "macbook pro 14 proled regularly includes 1 year": {
   "title": "MacBook Pro 14\" PROLED $2599, regularly $2899, includes 1 year Apple care - Costco online only - Jan",
   "prices": {
-   "2899.00": "2027-01-01"
+   "2899.00": "2027-01-02"
   }
  },
  "lenovo 2027 essential 15 6 fhd laptop": {
   "title": "Lenovo 2027 Essential 15.6\" FHD Laptop $439.98",
   "prices": {
-   "439.98": "2027-01-01"
+   "439.98": "2027-01-02"
   }
  },
  "msi aegis z2 gaming desktop amd r5 8400f": {
   "title": "MSI - Aegis Z2 Gaming Desktop - AMD R5-8400F 2024 - 16GB Memory - NVIDIA GeForce RTX 5060 - 1TB SSD ",
   "prices": {
-   "1399.99": "2027-01-01"
+   "1399.99": "2027-01-02"
   }
  },
  "costco com asus zenbook duo 14 dual touchscreen": {
@@ -3228,18 +3229,50 @@
  "hp omnibook 5 16 2k touchscreen copilot pc": {
   "title": "HP OmniBook 5 16\" 2K Touchscreen Copilot+ PC Laptop - Intel Core Ultra 5 Series 3 - 16GB RAM - 1TB S",
   "prices": {
-   "799.99": "2027-01-01"
+   "799.99": "2027-01-02"
+  }
+ },
+ "aoc 27 qd oled qhd 240hz gaming monitor": {
+  "title": "$299.99: AOC 27\" QD-OLED QHD 240Hz Gaming Monitor, Black",
+  "prices": {
+   "299.99": "2027-01-02"
+  }
+ },
+ "costco members apple mac mini desktop m6 12": {
+  "title": "Costco Members: Apple Mac mini Desktop: M6 12-Core, 16GB RAM, 256GB SSD $700 + Free S&H",
+  "prices": {
+   "700.00": "2027-01-02"
+  }
+ },
+ "costco asus zenbook duo laptop dual 14 oled": {
+  "title": "Costco: ASUS Zenbook DUO Laptop: Dual 14\" OLED, Core Ultra X9 388H, 32GB, 1TB $2000 + $15 S&H",
+  "prices": {
+   "2000.00": "2027-01-02"
+  }
+ },
+ "hp omnibook x 14 3k up to 120hz": {
+  "title": "HP OmniBook X 14\" 3K up to 120Hz OLED Laptop NVIDIA RTX Spark N1X 20-core Processor; 64GB LPDDR5x-94",
+  "prices": {}
+ },
+ "minisforum 139d7 barebone mini pc i9 13900hx rx": {
+  "title": "MINISFORUM 139D7 Barebone Mini PC: i9-13900HX, RX 9060 XT (16GB), No RAM/SSD/OS $1065",
+  "prices": {
+   "1065.00": "2027-01-02"
+  }
+ },
+ "minisforum um750 neo mini pc ryzen z1 processor": {
+  "title": "MINISFORUM UM750 Neo Mini PC: Ryzen Z1 Processor, 16GB LPDDR5, 1TB SSD $489",
+  "prices": {
+   "489.00": "2027-01-02"
   }
  },
  "samsung 27 odyssey g5 g50f qhd fast ips": {
   "title": "Samsung - 27\" Odyssey G5 (G50F) QHD Fast IPS 180Hz 1ms G-Sync & FreeSync Compatible Gaming Monitor (",
   "prices": {}
  },
- "aoc 27 qd oled qhd 240hz gaming monitor": {
-  "title": "$299.99: AOC 27\" QD-OLED QHD 240Hz Gaming Monitor, Black",
-  "prices": {
-   "299.99": "2027-01-01"
-  }
+ "open box asus proart px13 13 3 3k": {
+  "title": "Open Box: ASUS - ProArt PX13 13.3\" 3K OLED Touchscreen 2-in-1 - AMD Ryzen AI Max+ 388 2026 - 32GB Me",
+  "prices": {}
  },
  "lenovo ideapad slim 3 15 touch laptop amd": {
   "title": "Lenovo IdeaPad Slim 3 15\" Touch Laptop, AMD Ryzen 5, 8GB RAM, 512GB SSD, Luna Grey, 3 Month Microsof",

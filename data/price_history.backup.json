@@ -826,10 +826,11 @@
   }
  },
  "acer predator orion gaming desktop intel core ultra": {
-  "title": "$1499.99 Acer Predator Orion Gaming Desktop Intel Core Ultra 7 265KF GeForce RTX 5060 Ti 16GB DDR5 1",
+  "title": "Acer - Predator Orion Gaming Desktop - Intel Core Ultra 7 265KF 2024 - GeForce RTX 5070 - 32GB DDR5 ",
   "prices": {
    "1279.99": "2026-12-19",
-   "1499.99": "2026-12-21"
+   "1499.99": "2026-12-21",
+   "2099.99": "2027-01-01"
   }
  },
  "msi mag 341cqp qd oled x28 34 2": {
@@ -1764,9 +1765,10 @@
   }
  },
  "msi codex r2 gaming desktop intel i5 14400f": {
-  "title": "$1099.99 MSI Codex R2 Gaming Desktop Intel i5-14400F 16GB RAM NVIDIA GeForce RTX 5060 1TB SSD - Blac",
+  "title": "MSI - Codex R2 Gaming Desktop - Intel i5-14400F 2024 - 16GB Memory - NVIDIA GeForce RTX 5060 - 1TB S",
   "prices": {
-   "1099.96": "2026-12-26"
+   "1099.96": "2026-12-26",
+   "1249.00": "2027-01-01"
   }
  },
  "hp omnibook 5 14 2k oled touchscreen laptop": {
@@ -3187,12 +3189,60 @@
    "4499.99": "2027-01-01"
   }
  },
- "lenovo ideapad slim 3 15 touch laptop amd": {
-  "title": "Lenovo IdeaPad Slim 3 15\" Touch Laptop, AMD Ryzen 5, 8GB RAM, 512GB SSD, Luna Grey, 3 Month Microsof",
-  "prices": {}
+ "amd ryzen 5 7600x 6 core 12 thread": {
+  "title": "AMD - Ryzen 5 7600X 6-core - 12-Thread 4.7GHz (5.3 GHz Max Boost) Socket AM5 Desktop Processor - Sil",
+  "prices": {
+   "229.00": "2027-01-01"
+  }
+ },
+ "msi codex r2 ultra 7 32 gb ddr5": {
+  "title": "MSI Codex R2 Ultra 7, 32 GB DDR5, 2TB M.2 NVMe, RTX 5060Ti - Refurb $1499.99",
+  "prices": {
+   "1499.99": "2027-01-01"
+  }
+ },
+ "macbook pro 14 proled regularly includes 1 year": {
+  "title": "MacBook Pro 14\" PROLED $2599, regularly $2899, includes 1 year Apple care - Costco online only - Jan",
+  "prices": {
+   "2899.00": "2027-01-01"
+  }
+ },
+ "lenovo 2027 essential 15 6 fhd laptop": {
+  "title": "Lenovo 2027 Essential 15.6\" FHD Laptop $439.98",
+  "prices": {
+   "439.98": "2027-01-01"
+  }
+ },
+ "msi aegis z2 gaming desktop amd r5 8400f": {
+  "title": "MSI - Aegis Z2 Gaming Desktop - AMD R5-8400F 2024 - 16GB Memory - NVIDIA GeForce RTX 5060 - 1TB SSD ",
+  "prices": {
+   "1399.99": "2027-01-01"
+  }
+ },
+ "costco com asus zenbook duo 14 dual touchscreen": {
+  "title": "Costco.com - ASUS Zenbook DUO 14\" Dual Touchscreen Displays Copilot+ PC Laptop - Intel Core Ultra X9",
+  "prices": {
+   "1999.99": "2027-01-01"
+  }
+ },
+ "hp omnibook 5 16 2k touchscreen copilot pc": {
+  "title": "HP OmniBook 5 16\" 2K Touchscreen Copilot+ PC Laptop - Intel Core Ultra 5 Series 3 - 16GB RAM - 1TB S",
+  "prices": {
+   "799.99": "2027-01-01"
+  }
  },
  "samsung 27 odyssey g5 g50f qhd fast ips": {
   "title": "Samsung - 27\" Odyssey G5 (G50F) QHD Fast IPS 180Hz 1ms G-Sync & FreeSync Compatible Gaming Monitor (",
+  "prices": {}
+ },
+ "aoc 27 qd oled qhd 240hz gaming monitor": {
+  "title": "$299.99: AOC 27\" QD-OLED QHD 240Hz Gaming Monitor, Black",
+  "prices": {
+   "299.99": "2027-01-01"
+  }
+ },
+ "lenovo ideapad slim 3 15 touch laptop amd": {
+  "title": "Lenovo IdeaPad Slim 3 15\" Touch Laptop, AMD Ryzen 5, 8GB RAM, 512GB SSD, Luna Grey, 3 Month Microsof",
   "prices": {}
  }
 }
