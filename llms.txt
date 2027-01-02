@@ -2,8 +2,8 @@
 
 > Independent PC-deals roundup tracking RAM, GPUs, CPUs, SSDs, monitors, and prebuilt PCs/laptops from public deal feeds (Slickdeals). Deals refresh every 6 hours; prices are USD. Always confirm price and availability on the retailer page.
 
-Last data refresh: 2027-01-01T13:24:15-05:00
-Live deals: 29 · Estimated savings vs avg: $20 across 1 deal(s)
+Last data refresh: 2027-01-01T19:27:37-05:00
+Live deals: 32 · Estimated savings vs avg: $20 across 1 deal(s)
 
 ## Machine-readable data
 
@@ -23,10 +23,11 @@ Live deals: 29 · Estimated savings vs avg: $20 across 1 deal(s)
 - [GIGABYTE Eagle GeForce RTX 5060 OC 8GB $466](https://coda-uma.github.io/tech-deals-daily/deal/011b60488e73f30b/): $466
 - [Prime Members: ORICO Magnetic M.2 NVMe SSD Enclosure w/ PD 100W Charging Port & 10Gbps Transfer $16.23 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/ca1c5c2710e248b4/): $16.23
 - [Costco Members: 512GB SanDisk GamePLAY microSD Express Card $69.99](https://coda-uma.github.io/tech-deals-daily/deal/9dcb385cecc6b310/): $69.99
-- [Amazon - DOCKCASE Pocket M.2 2230 NVMe SSD Enclosure (Black) - $29.24](https://coda-uma.github.io/tech-deals-daily/deal/e675d1bbac07b4fb/): $29.24
+- [MSI Codex R2 Ultra 7, 32 GB DDR5, 2TB M.2 NVMe, RTX 5060Ti - Refurb $1499.99](https://coda-uma.github.io/tech-deals-daily/deal/f729c4cab6fc236d/): $1499.99
 - [Sandisk Optimus GX PRO 850X 4TB NVMe SSD, PCIe 4.0, M.2 2280 | Up to 7,300MB/s Read Speeds, Up to 6,600MB/s Write Speeds, Internal Solid State Drive - SDSP81400TAN $699.99](https://coda-uma.github.io/tech-deals-daily/deal/acbb413682866d02/): $699.99
 - [Intel Core Ultra 5 225F Desktop Processor $81.99](https://coda-uma.github.io/tech-deals-daily/deal/2f0e7e51eeb56c6c/): $81.99
 - [$149.99 | ASUS Z790 MAX Gaming WIFI7 Intel Z790 (LGA 1700) ATX Motherboard at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/bc44c746b1bb7d65/): $149.99
+- [AMD - Ryzen 5 7600X 6-core - 12-Thread 4.7GHz (5.3 GHz Max Boost) Socket AM5 Desktop Processor - Silver $229](https://coda-uma.github.io/tech-deals-daily/deal/fcaf6a1a0eaf3993/): $229
 - [1000W GAMDIAS HELIOS P2-1000G Fully Modular 80+ Gold Power Supply (Black) $69.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/62058c3ebfa2a40b/): $69.99 — $20 off — est. save $20.00
 - [Cooler Master Hyper Spectrum V3 CPU Cooler - 120mm Fan $18.65 AMD & Intel CPU Socket AM5, AM4 / LGA 1700, 1200, 1151, 1150 Amazon f/s with Prime](https://coda-uma.github.io/tech-deals-daily/deal/d89201e8447cd170/): $18.65
 - [$99 | MSI A850GLS MLG Edition, Fully Modular Compact Gaming 850W Power Supply, 80+ Gold, ATX 3.1 & PCIe 5.1 at Amazon](https://coda-uma.github.io/tech-deals-daily/deal/2e9e396dcfae92c8/): $99
@@ -42,6 +43,8 @@ Live deals: 29 · Estimated savings vs avg: $20 across 1 deal(s)
 - [$119.99 Samsung - 27" S39GD Series Curved FHD 100Hz Monitor with Built-in Speakers - Black](https://coda-uma.github.io/tech-deals-daily/deal/f70c21ea6d30fdea/): $119.99
 - [$99.99 Samsung Odyssey G30D 24" LED FHD AMD FreeSync Premium 180Hz 1ms Gaming Monitor (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/f6248f090f767d7d/): $99.99
 - [Samsung - 27" Odyssey G5 (G50F) QHD Fast IPS 180Hz 1ms G-Sync & FreeSync Compatible Gaming Monitor (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/7541d857a33213a8/)
+- [$299.99: AOC 27" QD-OLED QHD 240Hz Gaming Monitor, Black](https://coda-uma.github.io/tech-deals-daily/deal/f109912eb69c4ace/): $299.99
+- [Samsung - 27" Odyssey G5 (G50F) QHD Fast IPS 180Hz 1ms G-Sync & FreeSync Compatible Gaming Monitor (DisplayPort, HDMI) - Black](https://coda-uma.github.io/tech-deals-daily/deal/ab48f5e519b0d286/)
 - [Samsung 49" Odyssey OLED G9 (G91SD) Dual QHD 144Hz QD-OLED Curved Gaming Monitor $745.99](https://coda-uma.github.io/tech-deals-daily/deal/e416776464ec476d/): $745.99
 - [27" Acer Predator X27U 1440p QD-OLED 240Hz Gaming Monitor $299.99 + Free Shipping](https://coda-uma.github.io/tech-deals-daily/deal/9ba43f93abb32bca/): $299.99
 - [Samsung 34” ViewFinity (S65TC) Ultra-WQHD 1000R Curved Computer Monitor $407.12](https://coda-uma.github.io/tech-deals-daily/deal/0194debd3c4702cb/): $407.12
